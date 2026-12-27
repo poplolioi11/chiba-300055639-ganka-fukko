@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科復古」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055639">2012080583</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標訓點或夾注，〔右｜左〕標兩側訓點或雙行。〖 〗為暫讀，□ 為未辨。Each ab represents one transcription unit. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科復古</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.2.1</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科復古」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055639">2012080583</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標訓點或夾注，〔右｜左〕標兩側訓點或雙行。〖 〗為暫讀，□ 為未辨。Each ab represents one transcription unit. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科復古</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/2"/>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/3"/>
@@ -544,7 +544,7 @@
 <ab xml:id="c032L05" type="column" n="L05">未<hi rend="bracketed">タ</hi><hi rend="bracketed">レ</hi>盡終攻<hi rend="bracketed">二</hi>充眼目<hi rend="bracketed">一</hi>或腫痛或赤爛或生<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c032L06" type="column" n="L06">瞖<hi rend="bracketed">一</hi>者解毒湯或返風湯主<hi rend="bracketed">レ</hi>之兼<hi rend="bracketed">二</hi>七宝丸<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c032L07" type="column" n="L07">治<hi rend="bracketed">レ</hi>之或紫丹時々下<hi rend="bracketed">レ</hi>之或薫藥主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c032L08" type="column" n="L08">又濕氣上攻而頭痛經<hi rend="bracketed">二</hi>數年<hi rend="bracketed">一</hi>毒不<hi rend="bracketed">レ</hi>去<hi rend="bracketed">二</hi>上攻</ab>
+<ab xml:id="c032L08" type="column" n="L08">又濕氣上攻而頭痛經<hi rend="bracketed">二</hi>數年<hi rend="bracketed">一</hi>毒不<hi rend="bracketed">レ</hi>去上<hi rend="bracketed">二</hi>攻</ab>
 <ab xml:id="c032L09" type="column" n="L09">眼目<hi rend="bracketed">一</hi>外無<hi rend="bracketed">二</hi>赤腫疼痛瞖膜等之外障<hi rend="bracketed">一</hi></ab>
 <pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/32"/>
 <ab xml:id="c033R01" type="column" n="R01">之證<hi rend="bracketed">一</hi>又<hi rend="bracketed">無</hi>口鼻玉莖潰爛之證<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>之但瞳人</ab>
@@ -601,9 +601,9 @@
 <ab xml:id="c035L03" type="column" n="L03">瘦<hi rend="bracketed">テ</hi>腹脹<hi rend="bracketed">フク</hi>滿<hi rend="bracketed"><unclear>レ</unclear>シ</hi>如<hi rend="bracketed">二</hi>鼓狀<hi rend="bracketed">一</hi>乳食不<hi rend="bracketed">レ</hi>收<hi rend="bracketed">ヲサメ<unclear>テ</unclear></hi>經<hi rend="bracketed">レ</hi>日頭髮<hi rend="bracketed"><unclear>ケ</unclear></hi>稀疎</ab>
 <ab xml:id="c035L04" type="column" n="L04">轉作<hi rend="bracketed">二</hi>泄<hi rend="bracketed"><unclear>ク</unclear>タリ</hi>泻<hi rend="bracketed">一</hi>日三行或十行<unclear>欲</unclear>然反<hi rend="bracketed">二</hi>充眼目<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c035L05" type="column" n="L05">但見白珠先帶<hi rend="bracketed">レ</hi>黄兼<hi rend="bracketed">二</hi>白色<hi rend="bracketed">一</hi>皺<hi rend="bracketed">シハ</hi>起<hi rend="bracketed">リ</hi>後微紅</ab>
-<ab xml:id="c035L06" type="column" n="L06">生<hi rend="bracketed">レ</hi>眵上下胞臉頻<hi rend="bracketed">ニ</hi>振動而不<hi rend="bracketed">レ</hi>定黑珠上<hi rend="bracketed">二</hi>有<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c035L06" type="column" n="L06">生<hi rend="bracketed">レ</hi>眵上下胞臉頻<hi rend="bracketed">ニ</hi>振動而不<hi rend="bracketed">レ</hi>定黒珠上<hi rend="bracketed">二</hi>有<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c035L07" type="column" n="L07">白膜<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>散粉<hi rend="bracketed">一</hi>羞<hi rend="bracketed">レ</hi>明怕<hi rend="bracketed">レ</hi>日慘<hi rend="bracketed"><unclear>コ</unclear>ラツク</hi>渋不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開漸々</ab>
-<ab xml:id="c035L08" type="column" n="L08">生<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>甚者生<hi rend="bracketed">二</hi>月輪<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi>蔽黑珠<hi rend="bracketed">一</hi>者</ab>
+<ab xml:id="c035L08" type="column" n="L08">生<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>甚者生<hi rend="bracketed">二</hi>月輪<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi>蔽黒珠<hi rend="bracketed">一</hi>者</ab>
 <ab xml:id="c035L09" type="column" n="L09">其急如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">レ</hi>掌消疳湯加<hi rend="bracketed">二</hi>雞肝<hi rend="bracketed">一</hi>梔仁<hi rend="bracketed">一</hi>主<hi rend="bracketed">レ</hi>之</ab>
 <ab xml:id="c035L10" type="column" n="L10">兼<hi rend="bracketed">二</hi>雞肝丸<hi rend="bracketed">一</hi>治之或其児壮堅者宜<hi rend="bracketed">レ</hi>兼<hi rend="bracketed">二</hi></ab>
 <pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/35"/>
@@ -687,7 +687,7 @@
 <ab xml:id="c040R02" type="column" n="R02">動<hi rend="bracketed">レ</hi>鍼一度二度目者動<hi rend="bracketed">レ</hi>鍼二度三度目三度四度目ハ</ab>
 <ab xml:id="c040R03" type="column" n="R03">四ト五度六ト七ト是ヨリ後ハ動鍼五度不<hi rend="bracketed">レ</hi>然有<hi rend="bracketed">レ</hi><unclear>害</unclear></ab>
 <ab xml:id="c040R04" type="column" n="R04">一鍼而内障不<hi rend="bracketed">レ</hi>退者經<hi rend="bracketed">二</hi>十日以上<hi rend="bracketed">一</hi>而又行</ab>
-<ab xml:id="c040R05" type="column" n="R05">鍼内障以<hi rend="bracketed">レ</hi>退為<hi rend="bracketed">レ</hi>度鍼數無<hi rend="bracketed">レ</hi>限也</ab>
+<ab xml:id="c040R05" type="column" n="R05"><hi rend="bracketed">レ</hi>鍼内障以<hi rend="bracketed">レ</hi>退為<hi rend="bracketed">レ</hi>度鍼數無<hi rend="bracketed">レ</hi>限也</ab>
 <ab xml:id="c040R06" type="column" n="R06">投<hi rend="bracketed">レ</hi>鍼直如<hi rend="bracketed">二</hi>白水<hi rend="bracketed">一</hi>者溢<hi rend="bracketed">ヲホレ<unclear>ル</unclear></hi>出者急可<hi rend="bracketed">レ</hi>出<hi rend="bracketed">レ</hi>鍼発<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>而開大</ab>
 <ab xml:id="c040R07" type="column" n="R07">是惡膿也然不<hi rend="bracketed">レ</hi>開大者軽々行<hi rend="bracketed">二</hi>數鍼<hi rend="bracketed">一</hi>則可<hi rend="bracketed">レ</hi>治</ab>
 <ab xml:id="c040R08" type="column" n="R08">也又開大而自然膿退発明者有之</ab>
