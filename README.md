@@ -2,13 +2,13 @@
 
 《眼科復古》是赤松則明編纂的日本眼科抄本，現藏千葉大學附屬圖書館亥鼻分館。編者在凡例中討論如何讀古方，也對《龍木論》《審視瑤函》等書的眼病分類提出異議。目錄分列三十六項，從青盲、內障、眼瞼疾患到眼部外傷。書中朱筆讀點及行間小字，為研究眼科史、漢文醫籍在日本的傳讀與疾病命名提供線索。
 
-一冊 64 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。另附三十六項目次、正文與圖題的原字對照表，連回各幅。
+一冊 64 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。另附三十六項目次、正文與圖題的原字對照表，連回各幅。
 
 Ganka fukko is a Japanese manuscript on eye diseases compiled by 赤松則明 and held at the Inohana Branch of Chiba University Library. The opening remarks question classifications in earlier Chinese ophthalmic works, including the Longmu lun and Shenshi yaohan. The thirty-six entries in the contents include loss of vision, disorders of the eyelids and eye injuries. Small annotations and red reading marks offer evidence for the study of medical reading practices and the history of ophthalmology in Japan.
 
-All 64 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation. A 36-entry concordance links the contents, text and numbered captions to their source images.
+All 64 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation. A 36-entry concordance links the contents, text and numbered captions to their source images.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055639) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055639/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055639-ganka-fukko)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055639) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055639/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055639-ganka-fukko)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -33,20 +33,20 @@ The diplomatic files preserve the marked text. In the reading files, only short 
 - The concordance aligns 36 contents entries with the text and numbered captions by position and number, without equating diagnoses. Item 6 has a damaged caption, 18 has a second plate, 34 follows sequence and 36 quotes the opening column. Blank plate fields indicate that no numbered match was identified.
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 2212 段欄內成對的〔 〕，包括小標題、夾注及小字。單獨的原書括號照錄，不跨欄補配。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
+- [small-text.tsv](small-text.tsv) 列 2266 段欄內成對的〔 〕，包括小標題、夾注及小字。單獨的原書括號照錄，不跨欄補配。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
 - This index covers paired brackets within a column, including short headings and annotations. Unpaired manuscript brackets remain literal. The offsets include the brackets and count Unicode code points from zero with an exclusive end. Nested notes have greater depth. Column positions do not specify individual glyph coordinates.
 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標欄內成對的〔 〕、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 16 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 96 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 253 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 229 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300055639-ganka-fukko/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。以影幅、半面及直欄定位。目錄同欄上下兩目照原序排列，訓點、返點及小字以〔〕標記，雙行夾注用｜分隔，印記、透字及破損見幅註。</p><p>Initial AI transcription from the images. Each column is located by frame and side. Paired contents entries are read top to bottom. Brackets 〔〕 indicate small annotations or reading aids, with ｜ between parallel lines. Frame notes document seals, show-through and damage.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。以影幅、半面及直欄定位。目錄同欄上下兩目照原序排列，訓點、返點及小字以〔〕標記，雙行夾注用｜分隔，印記、透字及破損見幅註。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. Each column is located by frame and side. Paired contents entries are read top to bottom. Brackets 〔〕 indicate small annotations or reading aids, with ｜ between parallel lines. Frame notes document seals, show-through and damage.</p>
 
 ## Notes
 
@@ -56,6 +56,6 @@ The diplomatic files preserve the marked text. In the reading files, only short 
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055639-ganka-fukko/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).

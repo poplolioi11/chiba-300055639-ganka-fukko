@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科復古」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055639">2012080583</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標訓點或夾注，〔右｜左〕標兩側訓點或雙行。〖 〗為暫讀，□ 為未辨。Each ab represents one transcription unit. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科復古</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科復古》（赤松則明編，千葉大學附屬圖書館亥鼻分館，國書 300055639） / Ganka fukko — A Japanese Manuscript on Eye Diseases</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055639-ganka-fukko/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科復古」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055639">2012080583</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標訓點或夾注，〔右｜左〕標兩側訓點或雙行。〖 〗為暫讀，□ 為未辨。Each ab represents one transcription unit. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科復古</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/2"/>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/3"/>
 <ab xml:id="c004L01" type="label" n="L01">眼科復古凡例</ab>
 <ab xml:id="c004L02" type="column" n="L02">一傷寒雜病論者。古今醫家所<hi rend="bracketed">二</hi>祖述憲</ab>
-<ab xml:id="c004L03" type="column" n="L03">章<hi rend="bracketed">一</hi>莫<hi rend="bracketed">レ</hi>不<hi rend="bracketed">二</hi>少講究<hi rend="bracketed">一</hi>焉雖<hi rend="bracketed">レ</hi>眼科亦然<unclear>履</unclear><hi rend="bracketed">二</hi>仲景子</ab>
-<ab xml:id="c004L04" type="column" n="L04">之法方<hi rend="bracketed">一</hi>而何法方乎絶<hi rend="bracketed">二</hi>能治<hi rend="bracketed">レ</hi>眼疾<hi rend="bracketed">一</hi>哉然方無</ab>
-<ab xml:id="c004L05" type="column" n="L05">古今以<hi rend="bracketed">レ</hi>治疾爲<hi rend="bracketed">レ</hi>貴夫好<hi rend="bracketed">レ</hi>古法而惡<hi rend="bracketed">二</hi>後世之法<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c004L06" type="column" n="L06">非<hi rend="bracketed">二</hi>方之謂<hi rend="bracketed">一</hi>也故雖<hi rend="bracketed">二</hi>後世之方<hi rend="bracketed">一</hi>既施用有<hi rend="bracketed">レ</hi>驗<unclear>者</unclear></ab>
-<ab xml:id="c004L07" type="column" n="L07">又奚容<hi rend="bracketed">レ</hi>疑焉取以輔<hi rend="bracketed">二</hi>其術<hi rend="bracketed">一</hi>兼以<hi rend="bracketed">二</hi>金鍼温<unclear>罨</unclear></ab>
-<ab xml:id="c004L08" type="column" n="L08">金放血<hi rend="bracketed">テニ</hi>點洗灸治之諸術<hi rend="bracketed">一</hi>而無<hi rend="bracketed">レ</hi>有<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>治</ab>
-<ab xml:id="c004L09" type="column" n="L09"><unclear>乎</unclear></ab>
+<ab xml:id="c004L03" type="column" n="L03">章<hi rend="bracketed">一</hi>莫<hi rend="bracketed">レ</hi>不<hi rend="bracketed">二</hi>必講究<hi rend="bracketed">一</hi>焉雖<hi rend="bracketed">レ</hi>眼科亦然屢<hi rend="bracketed">二</hi>仲景子</ab>
+<ab xml:id="c004L04" type="column" n="L04">之法方<hi rend="bracketed">一</hi>而何法方乎絶<hi rend="bracketed">二</hi>能治<hi rend="bracketed">レ</hi>眼疾<hi rend="bracketed">一</hi>哉然方無<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c004L05" type="column" n="L05">古今以<hi rend="bracketed">レ</hi>治疾爲<hi rend="bracketed">レ</hi>貴夫好<hi rend="bracketed">レ</hi>古法而惡<hi rend="bracketed">二レ</hi>後世之法<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c004L06" type="column" n="L06">非<hi rend="bracketed">二</hi>方之謂<hi rend="bracketed">一</hi>也故雖<hi rend="bracketed">二</hi>後世之方<hi rend="bracketed">一</hi>既施用有<hi rend="bracketed">レ</hi>驗者<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c004L07" type="column" n="L07">又奚容<hi rend="bracketed">レ</hi>疑焉取以輔<hi rend="bracketed">二</hi>其術<hi rend="bracketed">一</hi>兼以<hi rend="bracketed">二</hi>金鍼温<unclear>鍼</unclear></ab>
+<ab xml:id="c004L08" type="column" n="L08">金放血点<hi rend="bracketed">テン</hi>洗灸治之諸術<hi rend="bracketed">一</hi>而無<hi rend="bracketed">レ</hi>有<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>治</ab>
+<ab xml:id="c004L09" type="column" n="L09"><unclear>年</unclear></ab>
 <pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/4"/>
-<ab xml:id="c005R01" type="column" n="R01">一世有<hi rend="bracketed">二</hi>龍木論審視瑤函銀海精微等之</ab>
-<ab xml:id="c005R02" type="column" n="R02">數書<hi rend="bracketed">一</hi>其<hi rend="bracketed">書</hi>本<hi rend="bracketed">二</hi>陰陽五行補虚益氣安<unclear>神</unclear></ab>
+<ab xml:id="c005R01" type="column" n="R01">一世有<hi rend="bracketed">二</hi>竜木論審視瑶函銀海精微等之</ab>
+<ab xml:id="c005R02" type="column" n="R02">數書<hi rend="bracketed">一</hi>其<hi rend="bracketed">書</hi>本<hi rend="bracketed">二</hi>陰陽五行補虚益氣安<gap reason="illegible"/></ab>
 <ab xml:id="c005R03" type="column" n="R03">不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>勝<hi rend="bracketed">テ</hi>計<hi rend="bracketed">一</hi>其説曰眼者五臟之精花<gap reason="illegible"/></ab>
 <ab xml:id="c005R04" type="column" n="R04">五臟分<hi rend="bracketed">レ</hi>五輪八卦名<hi rend="bracketed">レ</hi>八廓或曰肝虚則<gap reason="illegible"/></ab>
 <ab xml:id="c005R05" type="column" n="R05">眩<hi rend="bracketed">ス</hi>腎虚則生花<hi rend="bracketed">ス</hi>或曰五臟既虚爲<hi rend="bracketed">レ</hi>内障</ab>
-<ab xml:id="c005R06" type="column" n="R06">或曰目病無<hi rend="bracketed">レ</hi>非<hi rend="bracketed">レ</hi>屬<hi rend="bracketed">ゾクスル</hi><hi rend="bracketed">レ</hi>火<hi rend="bracketed">一</hi>或曰陰虚則瞳人散</ab>
+<ab xml:id="c005R06" type="column" n="R06">或曰目病無<hi rend="bracketed">レ</hi>非<hi rend="bracketed">レ</hi>屬<hi rend="bracketed"><unclear>ソ</unclear>クスルレ</hi>火<hi rend="bracketed">一</hi>或曰陰虚則瞳人散</ab>
 <ab xml:id="c005R07" type="column" n="R07">大陽虚則倒睫拳毛或曰夜學雕鏤散</ab>
-<ab xml:id="c005R08" type="column" n="R08">明之本也或曰補神或曰浮或曰寒熱是非<hi rend="bracketed">二</hi>病</ab>
-<ab xml:id="c005R09" type="column" n="R09">疾醫之言<hi rend="bracketed">一</hi>大<hi rend="bracketed">ニ</hi>失<hi rend="bracketed">レ</hi>經義矣如<hi rend="bracketed">レ</hi>是書則不必</ab>
+<ab xml:id="c005R08" type="column" n="R08">明之本也或曰神或曰<unclear>浮</unclear>或曰寒熱是非<hi rend="bracketed">二</hi>病</ab>
+<ab xml:id="c005R09" type="column" n="R09">疾醫之言<hi rend="bracketed">一</hi>大<hi rend="bracketed">ニ</hi>失<hi rend="bracketed">レ</hi>經義矣如<hi rend="bracketed">レ</hi>是書則不然</ab>
 <ab xml:id="c005L01" type="column" n="L01">論<hi rend="bracketed">二</hi>其既然者<hi rend="bracketed">一</hi>而未<hi rend="bracketed">レ</hi>論<hi rend="bracketed">二</hi>其不<hi rend="bracketed">レ</hi>然者<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c005L02" type="column" n="L02">一眼科之術固<hi rend="bracketed">ヨリ</hi>不<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">レ</hi>脉不<hi rend="bracketed">レ</hi>診而可<hi rend="bracketed">ナリ</hi>矣又腹</ab>
 <ab xml:id="c005L03" type="column" n="L03">者有生之本故百病根<hi rend="bracketed">二</hi>於此<hi rend="bracketed">一</hi>焉是以診<hi rend="bracketed">レ</hi>病</ab>
-<ab xml:id="c005L04" type="column" n="L04">必候<hi rend="bracketed">ウカ</hi>ヽ<hi rend="bracketed">二</hi>其腹<hi rend="bracketed">一</hi>雖<hi rend="bracketed">レ</hi>眼疾亦然苟欲<hi rend="bracketed">レ</hi>行<hi rend="bracketed">二</hi>吐下<hi rend="bracketed">一</hi>候<hi rend="bracketed">二</hi>其</ab>
-<ab xml:id="c005L05" type="column" n="L05">腹<hi rend="bracketed">一</hi>知<hi rend="bracketed">二</hi>病之所在<hi rend="bracketed">一</hi>矣是所以下支子之盡<hi rend="bracketed">レ</hi>丁寧也</ab>
-<ab xml:id="c005L06" type="column" n="L06">世醫不<hi rend="bracketed">レ</hi>知而屢<hi rend="bracketed">二</hi>腹候<hi rend="bracketed">一</hi>處<hi rend="bracketed">レ</hi>方是不<hi rend="bracketed">レ</hi>由<hi rend="bracketed">二</hi>規矩<hi rend="bracketed">一</hi>以擬<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c005L04" type="column" n="L04">必候<hi rend="bracketed">ウカ<unclear>ヽ</unclear></hi><hi rend="bracketed">二</hi>其腹<hi rend="bracketed">一</hi>雖<hi rend="bracketed">レ</hi>眼疾亦然苟欲<hi rend="bracketed">レ</hi>行<hi rend="bracketed">二</hi>吐下<hi rend="bracketed">一</hi>候<hi rend="bracketed">二</hi>其</ab>
+<ab xml:id="c005L05" type="column" n="L05">腹<hi rend="bracketed">一</hi>知<hi rend="bracketed">二</hi>病之所在<hi rend="bracketed">一</hi>矣是所以<hi rend="bracketed">二</hi>支子之盡<hi rend="bracketed">レ</hi>丁寧<hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c005L06" type="column" n="L06">世醫不<hi rend="bracketed">レ</hi>知而廢<hi rend="bracketed">二</hi>腹候<hi rend="bracketed">一</hi>處<hi rend="bracketed">レ</hi>方是不<hi rend="bracketed">レ</hi>由<hi rend="bracketed">二</hi>規矩<hi rend="bracketed">一</hi>以擬<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c005L07" type="column" n="L07">方圓<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>用<hi rend="bracketed">二</hi>準繩<hi rend="bracketed">一</hi>而置<hi rend="bracketed">レ</hi>曲直如<hi rend="bracketed">レ</hi>此而不<hi rend="bracketed">レ</hi>差者</ab>
 <ab xml:id="c005L08" type="column" n="L08">幾希也矣</ab>
 <ab xml:id="c005L09" type="column" n="L09">一昔人載<hi rend="bracketed">二</hi>七十二症<hi rend="bracketed">一</hi>增補<hi rend="bracketed">シ</hi>之而爲<hi rend="bracketed">二</hi>一百八證<hi rend="bracketed">一</hi></ab>
@@ -39,36 +39,36 @@
 <ab xml:id="c006R05" type="column" n="R05">病一方惟其於<hi rend="bracketed">レ</hi>變也一毒萬方隨<hi rend="bracketed">二</hi>毒之所</ab>
 <ab xml:id="c006R06" type="column" n="R06">在<hi rend="bracketed">一</hi>量<hi rend="bracketed">二</hi>證之淺深緩急<hi rend="bracketed">一</hi>而攻<hi rend="bracketed">レ</hi>之以爲<hi rend="bracketed">二</hi>規矩</ab>
 <ab xml:id="c006R07" type="column" n="R07">準繩<hi rend="bracketed">一</hi>是張氏之爲也故此編不論<hi rend="bracketed">二</hi>因<hi rend="bracketed">ト</hi></ab>
-<ab xml:id="c006R08" type="column" n="R08">與名<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>假<hi rend="bracketed">二</hi>顧<hi rend="bracketed">二</hi>三十有余之證<hi rend="bracketed">一</hi>以爲<hi rend="bracketed">レ</hi>紀也已</ab>
-<ab xml:id="c006R09" type="column" n="R09">恐眩<hi rend="bracketed">レ</hi>因名失<hi rend="bracketed">レ</hi>治也嗚呼天下之廣也人</ab>
+<ab xml:id="c006R08" type="column" n="R08">与名<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>假<hi rend="bracketed">二</hi><unclear>顧</unclear><hi rend="bracketed">二</hi>三十有余之證<hi rend="bracketed">一</hi>以爲<hi rend="bracketed">レ</hi>紀也已</ab>
+<ab xml:id="c006R09" type="column" n="R09">恐眩<hi rend="bracketed">レ</hi>因名失<hi rend="bracketed">レ</hi>治也嗚呼天下之度也人</ab>
 <ab xml:id="c006L01" type="column" n="L01">才之衆<hi rend="bracketed">キ</hi>也孰不欲<hi rend="bracketed">二</hi>治盲<hi rend="bracketed">一</hi>欲<hi rend="bracketed">三</hi>苟治<hi rend="bracketed">二</hi>盲瞽<hi rend="bracketed">一</hi>則</ab>
 <ab xml:id="c006L02" type="column" n="L02">非<hi rend="bracketed">二</hi>真眼科<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>可矣</ab>
 <ab xml:id="c006L03" type="column" n="L03">一夫金鍼之爲<hi rend="bracketed">レ</hi>奇也治<hi rend="bracketed">二</hi>累年之盲<hi rend="bracketed">ヲ</hi>於頃刻<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c006L04" type="column" n="L04">之神術也世醫知<hi rend="bracketed">レ</hi>有<hi rend="bracketed">二</hi>此術<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>知<hi rend="bracketed">二</hi>行之法<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c006L05" type="column" n="L05">鑿推妄行而刺<hi rend="bracketed">二</hi>傷於眼珠<hi rend="bracketed">一</hi>使<hi rend="bracketed">レ</hi>人絶<hi rend="bracketed">二</hi>痛楚<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c006L06" type="column" n="L06">加<hi rend="bracketed">レ</hi>之至<hi rend="bracketed">二</hi>於終身之癈病<hi rend="bracketed">一</hi>矣雖<hi rend="bracketed">二</hi>離婁輪子<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c006L05" type="column" n="L05"><unclear>鏧</unclear>推妄行而刺<hi rend="bracketed">二</hi>傷於眼珠<hi rend="bracketed">一</hi>使<hi rend="bracketed">レ</hi>人絶<hi rend="bracketed">二</hi>痛楚<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c006L06" type="column" n="L06">加<hi rend="bracketed">レ</hi>之至<hi rend="bracketed">二</hi>於終身之癈病<hi rend="bracketed">一</hi>矣雖<hi rend="bracketed">レ</hi>離<hi rend="bracketed">二</hi>婁輪子<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c006L07" type="column" n="L07">不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>無<hi rend="bracketed">レ</hi>敗矣豈仁人之所<hi rend="bracketed">レ</hi>爲乎先生有<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c006L08" type="column" n="L08">激<hi rend="bracketed">二</hi>于此<hi rend="bracketed">一</hi>朝考夕識終得<hi rend="bracketed">二</hi>其法<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>差矣</ab>
-<ab xml:id="c006L09" type="column" n="L09">真昔人之大幸哉又登<hi rend="bracketed">二</hi>其堂<hi rend="bracketed">一</hi>受<hi rend="bracketed">二</hi>其鍼法<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c006L08" type="column" n="L08">激<hi rend="bracketed">二</hi>于此<hi rend="bracketed">一</hi>朝考夕試終得<hi rend="bracketed">二</hi>其法<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>差矣</ab>
+<ab xml:id="c006L09" type="column" n="L09">真盲人之大幸哉又登<hi rend="bracketed">二</hi>其堂<hi rend="bracketed">一</hi>受<hi rend="bracketed">二</hi>其鍼<unclear>法</unclear><hi rend="bracketed">一</hi></ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/6"/>
-<ab xml:id="c007R01" type="column" n="R01">勉力究<hi rend="bracketed">レ</hi>歳月一旦豁然至<hi rend="bracketed">二</hi>於治<hi rend="bracketed">レ</hi>盲瞽之域<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c007R01" type="column" n="R01">勉力究<hi rend="bracketed">レ</hi>歳月一旦<unclear>豁</unclear>然至<hi rend="bracketed">二</hi>於治<hi rend="bracketed">レ</hi>盲瞽之域<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c007R02" type="column" n="R02">矣是何幸哉然其術其法神遇妙契不<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c007R03" type="column" n="R03">可<hi rend="bracketed">二</hi>言論<hi rend="bracketed">一</hi>也不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>筆而傳<hi rend="bracketed">一</hi>也此非<hi rend="bracketed">三</hi>入<hi rend="bracketed">レ</hi>門同<hi rend="bracketed">メ</hi><hi rend="bracketed">レ</hi>道</ab>
+<ab xml:id="c007R03" type="column" n="R03">可<hi rend="bracketed">二</hi>言論<hi rend="bracketed">一</hi>也不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>筆而傳<hi rend="bracketed">一</hi>也此非<hi rend="bracketed">三</hi>入<hi rend="bracketed">レ</hi>門同<hi rend="bracketed"><unclear>メ</unclear>レ</hi>道</ab>
 <ab xml:id="c007R04" type="column" n="R04">而自徴<hi rend="bracketed">二</hi>於事實<hi rend="bracketed">一</hi>則不<hi rend="bracketed">レ</hi>易<hi rend="bracketed">レ</hi>得焉故如<hi rend="bracketed">二</hi>此編</ab>
 <ab xml:id="c007R05" type="column" n="R05">所<hi rend="bracketed">レ</hi>載鍼法<hi rend="bracketed">一</hi>則其大低而已勿<hi rend="bracketed">三</hi>認<hi rend="bracketed">レ</hi>題響失<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c007R06" type="column" n="R06">其實<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c007R07" type="column" n="R07">一後世修治之法甚煩也夫藥者草木偏性者</ab>
-<ab xml:id="c007R08" type="column" n="R08">也偏性之氣皆有<hi rend="bracketed">レ</hi>毒以<hi rend="bracketed">二</hi>此毒<hi rend="bracketed">一</hi>除<hi rend="bracketed">二</hi>彼毒<hi rend="bracketed">一</hi>苟修治<hi rend="bracketed">シ</hi><hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c007R09" type="column" n="R09">之而奪<hi rend="bracketed">二</hi>酷烈之毒<hi rend="bracketed">一</hi>以爲<hi rend="bracketed">二</hi>可<hi rend="bracketed">レ</hi>狎<hi rend="bracketed">ル</hi>之物<hi rend="bracketed">一</hi>何除<hi rend="bracketed">レ</hi>病</ab>
+<ab xml:id="c007R08" type="column" n="R08">也偏性之氣皆有<hi rend="bracketed">レ</hi>毒以<hi rend="bracketed">二</hi>此毒<hi rend="bracketed">一</hi>除<hi rend="bracketed">二</hi>彼毒<hi rend="bracketed">一</hi>有修治<hi rend="bracketed">シレ</hi></ab>
+<ab xml:id="c007R09" type="column" n="R09">之而去<hi rend="bracketed">二</hi>酷烈之毒<hi rend="bracketed">一</hi>以爲<hi rend="bracketed">二</hi>可<hi rend="bracketed">レ</hi><unclear>狎</unclear><hi rend="bracketed">ル</hi>之物<hi rend="bracketed">一</hi>何除<hi rend="bracketed">レ</hi>病</ab>
 <ab xml:id="c007L01" type="column" n="L01">哉益<hi rend="bracketed">レ</hi>毒則可也殺<hi rend="bracketed">レ</hi>毒則不可<hi rend="bracketed">ナリ</hi>矣名藥之下</ab>
-<ab xml:id="c007L02" type="column" n="L02">制則言不<hi rend="bracketed">レ</hi>制則不<hi rend="bracketed">レ</hi>言古人不<hi rend="bracketed">レ</hi>言乎攻<hi rend="bracketed">レ</hi>疾以<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c007L02" type="column" n="L02">製則言不<hi rend="bracketed">レ</hi>製則不<hi rend="bracketed">レ</hi>言古人不<hi rend="bracketed">レ</hi>言乎攻<hi rend="bracketed">レ</hi>疾以<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c007L03" type="column" n="L03">毒藥<hi rend="bracketed">一</hi>豈謂<hi rend="bracketed">二</hi>無毒上品<hi rend="bracketed">一</hi>乎故不拘<hi rend="bracketed">二</hi>有毒無毒<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c007L04" type="column" n="L04">唯有<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>用<hi rend="bracketed">二</hi>此藥<hi rend="bracketed">一</hi>莫<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>中一々則瞑眩瞑眩</ab>
+<ab xml:id="c007L04" type="column" n="L04">唯有<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>用<hi rend="bracketed">二</hi>此藥<hi rend="bracketed">一</hi>莫<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>中々則瞑眩瞑眩</ab>
 <ab xml:id="c007L05" type="column" n="L05">疾則瘳矣是扁鵲仲景之醫法也凡</ab>
-<ab xml:id="c007L06" type="column" n="L06">藥最須<hi rend="bracketed">レ</hi>惡<hi rend="bracketed">二</hi>陳久敗壞蟲食者<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>堪<hi rend="bracketed">レ</hi>用也</ab>
-<ab xml:id="c007L07" type="column" n="L07">唯以<hi rend="bracketed">レ</hi>水洗剉用</ab>
-<ab xml:id="c007L08" type="column" n="L08">一圖<hi rend="bracketed">二</hi>畫見證三十有三證之形狀<hi rend="bracketed">一</hi>盡采<hi rend="bracketed">二</hi>色之</ab>
-<ab xml:id="c007L09" type="column" n="L09">而辨内障外障之別<hi rend="bracketed">二</hi>眚膜之異病證之</ab>
+<ab xml:id="c007L06" type="column" n="L06">藥最須<hi rend="bracketed">レ</hi>惡<hi rend="bracketed">二</hi>陳久敗壞虫食者<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>堪<hi rend="bracketed">レ</hi>用也</ab>
+<ab xml:id="c007L07" type="column" n="L07">唯以<hi rend="bracketed">レ</hi>水洗判用</ab>
+<ab xml:id="c007L08" type="column" n="L08">一圖<hi rend="bracketed">二</hi>畫見證三十有三證之形狀<hi rend="bracketed">一</hi>盡<unclear>采</unclear><hi rend="bracketed">二</hi>色之</ab>
+<ab xml:id="c007L09" type="column" n="L09">而辨内障外障之別<hi rend="bracketed">二</hi><unclear>瞖</unclear>膜之異病證之</ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/7"/>
 <ab xml:id="c008R01" type="column" n="R01">緩急輕重<hi rend="bracketed">一</hi>爲<hi rend="bracketed">二</hi>以治術之規矩準繩<hi rend="bracketed">一</hi>也以<hi rend="bracketed">二</hi>此</ab>
 <ab xml:id="c008R02" type="column" n="R02">圖<hi rend="bracketed">一</hi>臨<hi rend="bracketed">二</hi>真眼疾<hi rend="bracketed">一</hi>如<hi rend="bracketed">三</hi>鏡之分<hi rend="bracketed">二</hi>妍媸<hi rend="bracketed">一</hi>然治不治明</ab>
@@ -78,29 +78,29 @@
 <ab xml:id="c008R06" type="column" n="R06">希矣</ab>
 <ab xml:id="c008R07" type="label" n="R07">赤松則明記</ab>
 <ab xml:id="c008L01" type="column" n="L01">青盲内障　一　開大内障　二</ab>
-<ab xml:id="c008L02" type="column" n="L02">縮小内障　三　卒暴内障　四</ab>
-<ab xml:id="c008L03" type="column" n="L03">白膿内障　五　月輪翳　六</ab>
-<ab xml:id="c008L04" type="column" n="L04">紫赤肉翳　七　努肉蔽睛　八</ab>
-<ab xml:id="c008L05" type="column" n="L05">白睛紫翳　九　簾膜翳　十</ab>
-<ab xml:id="c008L06" type="column" n="L06">白雲縷翳　十一　白陷翳　十二</ab>
-<ab xml:id="c008L07" type="column" n="L07">睫毛刺珠　十三　暴發生翳　十四</ab>
-<ab xml:id="c008L08" type="column" n="L08">黑翳　十五　熱病後惡眼　十六</ab>
+<ab xml:id="c008L02" type="column" n="L02">縮少内障　三　卒暴内障　四</ab>
+<ab xml:id="c008L03" type="column" n="L03">白膿内障　五　月輪瞖　六</ab>
+<ab xml:id="c008L04" type="column" n="L04">紫赤肉瞖　七　努肉<unclear>蔽</unclear>睛　八</ab>
+<ab xml:id="c008L05" type="column" n="L05">白睛紫瞖　九　<unclear>簾</unclear>膜瞖　十</ab>
+<ab xml:id="c008L06" type="column" n="L06">白雲<unclear>綾</unclear>瞖　十一　白陷瞖　十二</ab>
+<ab xml:id="c008L07" type="column" n="L07">睫毛刺珠　十三　暴發生瞖　十四</ab>
+<ab xml:id="c008L08" type="column" n="L08">黑瞖　十五　熱病後惡眼　十六</ab>
 <ab xml:id="c008L09" type="column" n="L09">涙膿眼　十七　胞瞼腐爛　十八</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/8"/>
-<ab xml:id="c009R01" type="column" n="R01">胞瞼肉開　十九　赤膜侵睛　廿</ab>
+<ab xml:id="c009R01" type="column" n="R01">胞瞼肉<unclear>開</unclear>　十九　赤膜侵睛　廿</ab>
 <ab xml:id="c009R02" type="column" n="R02">胞瞼瘤瘻　廿一　胞瞼腫痛　廿二</ab>
 <ab xml:id="c009R03" type="column" n="R03">終夜不明　廿三　天行赤眼　廿四</ab>
-<ab xml:id="c009R04" type="column" n="R04">眼中黃色　廿五　頭痛攻目　廿六</ab>
-<ab xml:id="c009R05" type="column" n="R05">眼目唱針　廿七　花黴毒眼　廿八</ab>
+<ab xml:id="c009R04" type="column" n="R04">眼中黄色　廿五　頭痛攻目　廿六</ab>
+<ab xml:id="c009R05" type="column" n="R05">眼目唱針　廿七　<unclear>山</unclear>黴毒眼　廿八</ab>
 <ab xml:id="c009R06" type="column" n="R06">頭瘡攻目　廿九　痘毒攻目　卅</ab>
-<ab xml:id="c009R07" type="column" n="R07">疳眼　卅一　胎毒眼　卅二</ab>
+<ab xml:id="c009R07" type="column" n="R07"><unclear>疳</unclear>眼　卅一　胎毒眼　卅二</ab>
 <ab xml:id="c009R08" type="column" n="R08">撞刺眼目　卅三　金鍼手法　卅四</ab>
 <ab xml:id="c009R09" type="column" n="R09">察眼疾之法　卅五　灸穴　三十六</ab>
 <ab xml:id="c009L01" type="label" n="L01">眼科復古</ab>
-<ab xml:id="c009L02" type="label" n="L02">青<hi rend="bracketed"><hi rend="bracketed">セイ</hi>｜<hi rend="bracketed">スミ</hi></hi>盲<hi rend="bracketed"><hi rend="bracketed">ボウ</hi>｜<hi rend="bracketed">ソコヒ</hi></hi>内障　一</ab>
-<ab xml:id="c009L03" type="column" n="L03">此證外不<hi rend="bracketed">二</hi>赤渋<hi rend="bracketed"><hi rend="bracketed">ジウ</hi>｜<hi rend="bracketed">シブル</hi></hi>腫<hi rend="bracketed">シュ</hi>痛<hi rend="bracketed">一</hi>内無<hi rend="bracketed">二</hi>膿結之證候<hi rend="bracketed">一</hi>又無<hi rend="bracketed">二</hi>開</ab>
-<ab xml:id="c009L04" type="column" n="L04">大縮<hi rend="bracketed"><hi rend="bracketed">チ</hi>ヾ</hi>小<hi rend="bracketed"><hi rend="bracketed">マル</hi></hi>之患<hi rend="bracketed">一</hi>但瞳子青黑色<hi rend="bracketed">ヲ</hi><unclear>晥</unclear><hi rend="bracketed"><hi rend="bracketed">クラウ</hi>々</hi>々<hi rend="bracketed">ト</hi>而不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">セ</hi><hi rend="bracketed">二</hi>人物<hi rend="bracketed">ヲ</hi><hi rend="bracketed">一</hi>也</ab>
-<ab xml:id="c009L05" type="column" n="L05">甚者盲<hi rend="bracketed"><hi rend="bracketed">ボウ</hi>｜<hi rend="bracketed">メクラ</hi></hi>瞽<hi rend="bracketed">カツ</hi>而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見矣是證新<hi rend="bracketed">ニ</hi>發者易<hi rend="bracketed">シ</hi><hi rend="bracketed">レ</hi>治也</ab>
+<ab xml:id="c009L02" type="label" n="L02">青<hi rend="bracketed">セイ｜スミ</hi>盲<hi rend="bracketed">ボウ｜ソコヒ</hi>内障　一</ab>
+<ab xml:id="c009L03" type="column" n="L03">此證外不<hi rend="bracketed">二</hi>赤渋<hi rend="bracketed">ジウ｜シブ<unclear>ク</unclear></hi>腫<hi rend="bracketed">シユ</hi>痛<hi rend="bracketed">一</hi>内無<hi rend="bracketed">二</hi>膿<hi rend="bracketed">ウミ</hi>結之證候<hi rend="bracketed">一</hi>又無<hi rend="bracketed">二</hi>開</ab>
+<ab xml:id="c009L04" type="column" n="L04">大縮<hi rend="bracketed">チヾ</hi>少<hi rend="bracketed">マル</hi>之患<hi rend="bracketed">一</hi>但瞳子青黑色<hi rend="bracketed">ニ<unclear>シテ</unclear></hi>皎<hi rend="bracketed"><unclear>カ</unclear>ウ</hi>々<hi rend="bracketed">ト</hi>而不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">セ</hi><hi rend="bracketed">二</hi>人物<hi rend="bracketed">ヲ</hi><hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c009L05" type="column" n="L05">甚者盲<hi rend="bracketed">ボウ｜メクラ</hi>瞎<hi rend="bracketed">カツ</hi>而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見矣是證新<hi rend="bracketed">ニ</hi>發者易<hi rend="bracketed">シ</hi><hi rend="bracketed">レ</hi>治也</ab>
 <ab xml:id="c009L06" type="column" n="L06">六味泻心湯防風湯之類審<hi rend="bracketed">レ</hi>證而治<hi rend="bracketed">レ</hi>之是證經<hi rend="bracketed">ル</hi><hi rend="bracketed">二</hi></ab>
 <ab xml:id="c009L07" type="column" n="L07">久年<hi rend="bracketed">一</hi>者難<hi rend="bracketed">レ</hi>治也又難<hi rend="bracketed">レ</hi>動<hi rend="bracketed">レ</hi>鍼矣</ab>
 <ab xml:id="c009L08" type="column" n="L08">六味泻心湯</ab>
@@ -111,17 +111,17 @@
 <ab xml:id="c010R03" type="column" n="R03">大黄　芒硝　荊芥　黄柏　川芎</ab>
 <ab xml:id="c010R04" type="column" n="R04">石膏　當帰　防風　右水煎服之</ab>
 <ab xml:id="c010R05" type="label" n="R05">開大内障　二有圖</ab>
-<ab xml:id="c010R06" type="column" n="R06">瞳人開大而不<hi rend="bracketed">レ</hi>收<hi rend="bracketed">ヲサマル</hi>如<hi rend="bracketed">二</hi><hi rend="bracketed"><hi rend="bracketed">カ</hi></hi>雞鳴<hi rend="bracketed">ノ</hi>卵<hi rend="bracketed">ノ</hi>中<hi rend="bracketed">ノ</hi>黄<hi rend="bracketed">一</hi>烏睛反<hi rend="bracketed">テ</hi>爲<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c010R07" type="column" n="R07">窄<hi rend="bracketed"><hi rend="bracketed">ホソクナル</hi></hi><hi rend="bracketed">ヲ</hi>々一周甚如<hi rend="bracketed">レ</hi>線<hi rend="bracketed"><hi rend="bracketed">セン</hi>｜<hi rend="bracketed">イトスヂ</hi></hi>而不<hi rend="bracketed">レ</hi>運動漸々昏朦者</ab>
+<ab xml:id="c010R06" type="column" n="R06">瞳人開大而不<hi rend="bracketed">レ</hi>依<hi rend="bracketed"><unclear>ヨカ</unclear></hi>如<hi rend="bracketed">二</hi>雞鳴<hi rend="bracketed">ノ</hi>卵<hi rend="bracketed">二</hi>中<hi rend="bracketed">ノ</hi>黄<hi rend="bracketed">一</hi>烏睛反<hi rend="bracketed">テ</hi>爲<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010R07" type="column" n="R07">窄<hi rend="bracketed">シ｜ホソクナル</hi>々一周甚如<hi rend="bracketed">レ</hi>線<hi rend="bracketed">セン｜イトスヂ</hi>而不<hi rend="bracketed">レ</hi>運動漸<hi rend="bracketed"><unclear>ゼ</unclear>ン〱</hi>々昏朦者</ab>
 <ab xml:id="c010R08" type="column" n="R08">輕證者易<hi rend="bracketed">レ</hi>治也歷年歷日<hi rend="bracketed">ニシテ</hi>而不<hi rend="bracketed">レ</hi>赤不<hi rend="bracketed">レ</hi>痛盲</ab>
-<ab xml:id="c010R09" type="column" n="R09">瞽者難<hi rend="bracketed">レ</hi>治矣是證因<hi rend="bracketed">二</hi>痰飲<hi rend="bracketed">一</hi>者多有<hi rend="bracketed">レ</hi>之青袋</ab>
+<ab xml:id="c010R09" type="column" n="R09">暗者難<hi rend="bracketed">レ</hi>治矣是證因<hi rend="bracketed">二</hi>痰飲<hi rend="bracketed">一</hi>者多有<hi rend="bracketed">レ</hi>之青袋</ab>
 <ab xml:id="c010L01" type="column" n="L01">湯茯苓飲主<hi rend="bracketed">レ</hi>之心下痞鞕者六味泻心湯</ab>
-<ab xml:id="c010L02" type="column" n="L02">主<hi rend="bracketed">レ</hi>之是證失<hi rend="bracketed">レ</hi>治<hi rend="bracketed">メ</hi>於在昔<hi rend="bracketed">ゼン</hi><hi rend="bracketed"><hi rend="bracketed">トメ</hi></hi>而引日則烏睛湮<hi rend="bracketed"><hi rend="bracketed">イン</hi>｜<hi rend="bracketed">キユ</hi></hi></ab>
-<ab xml:id="c010L03" type="column" n="L03">滅<hi rend="bracketed"><hi rend="bracketed">メツ</hi>｜<hi rend="bracketed">ホロフ</hi></hi>而盲<hi rend="bracketed">メクラ</hi>瞽定<hi rend="bracketed">ル</hi>矣</ab>
-<ab xml:id="c010L04" type="column" n="L04">又白睛紅赤<hi rend="bracketed">ニテ</hi>毒血灌<hi rend="bracketed">ク</hi><hi rend="bracketed">二</hi>烏睛瞳<hi rend="bracketed">シトミ</hi>人<hi rend="bracketed">一</hi>而童人</ab>
-<ab xml:id="c010L05" type="column" n="L05">渺<hi rend="bracketed">セン</hi>々<hi rend="bracketed">ニ</hi>散開<hi rend="bracketed">シ</hi>視<hi rend="bracketed">ルニ</hi><hi rend="bracketed">レ</hi>物疏<hi rend="bracketed">ソウ</hi>々<hi rend="bracketed">ト</hi>若<hi rend="bracketed">二</hi>烟霧中<hi rend="bracketed">一</hi>者血急<hi rend="bracketed">ニ</hi></ab>
+<ab xml:id="c010L02" type="column" n="L02">主<hi rend="bracketed">レ</hi>之是證失<hi rend="bracketed">メ</hi><hi rend="bracketed">レ</hi>治治荏苒<hi rend="bracketed"><unclear>ジ</unclear>ンゼント</hi>而引日則烏睛湮<hi rend="bracketed">イン｜キユ</hi></ab>
+<ab xml:id="c010L03" type="column" n="L03">滅<hi rend="bracketed">メツ｜ホロフ</hi>而盲<hi rend="bracketed">メクラ</hi>瞽定<hi rend="bracketed">ル</hi>矣</ab>
+<ab xml:id="c010L04" type="column" n="L04">又白睛紅赤<hi rend="bracketed">ニ<unclear>シ</unclear>テ</hi>毒血灌<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>烏睛瞳<hi rend="bracketed">ヒトミ</hi>人<hi rend="bracketed">一</hi>而童人</ab>
+<ab xml:id="c010L05" type="column" n="L05"><unclear>淅</unclear><hi rend="bracketed">セン〱</hi>々<hi rend="bracketed">ニ</hi>散開<hi rend="bracketed">メ</hi>視<hi rend="bracketed">ル<unclear>ヲ</unclear></hi><hi rend="bracketed">レ</hi>物<unclear>疏</unclear><hi rend="bracketed">ソウ</hi>々<hi rend="bracketed">ト</hi>若<hi rend="bracketed">二</hi>烟雨霧中<hi rend="bracketed">一</hi>者血急<hi rend="bracketed">ニ</hi></ab>
 <ab xml:id="c010L06" type="column" n="L06">難<hi rend="bracketed">レ</hi>退也防風湯六味泻心湯之類可下之</ab>
-<ab xml:id="c010L07" type="column" n="L07">然施<hi rend="bracketed">スニ</hi><hi rend="bracketed">レ</hi>治不<hi rend="bracketed"><hi rend="bracketed">ハ</hi></hi><hi rend="bracketed">レ</hi>久不<hi rend="bracketed">レ</hi>復<hi rend="bracketed">レ</hi>本也</ab>
+<ab xml:id="c010L07" type="column" n="L07">然施<hi rend="bracketed">ス<unclear>ヲ</unclear></hi><hi rend="bracketed">レ</hi>治不<hi rend="bracketed">ハ</hi><hi rend="bracketed">レ</hi>久不<hi rend="bracketed">レ</hi>復<hi rend="bracketed">レ</hi>本也</ab>
 <ab xml:id="c010L08" type="column" n="L08">青黛湯</ab>
 <ab xml:id="c010L09" type="column" n="L09">陳皮　半夏　天花　梔子　石膏</ab>
 <pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/10"/>
@@ -131,229 +131,229 @@
 <ab xml:id="c011R04" type="column" n="R04">茯苓　人參　朮　枳實　陳皮</ab>
 <ab xml:id="c011R05" type="column" n="R05">生姜　加梔子</ab>
 <ab xml:id="c011R06" type="column" n="R06">右水煎服之</ab>
-<ab xml:id="c011R07" type="column" n="R07">六味泻心湯　在青盲内障</ab>
+<ab xml:id="c011R07" type="column" n="R07">六味泻心湯　左青盲内障</ab>
 <ab xml:id="c011R08" type="column" n="R08">防風湯　同　同</ab>
-<ab xml:id="c011R09" type="label" n="R09">縮<hi rend="bracketed"><hi rend="bracketed">シユク</hi>｜<hi rend="bracketed">シトマリナル</hi></hi>小内障　三</ab>
+<ab xml:id="c011R09" type="label" n="R09">縮<hi rend="bracketed">シク｜シトミ</hi>少<hi rend="bracketed"><unclear>ホ</unclear>ソクナル</hi>内障　三</ab>
 <ab xml:id="c011L01" type="column" n="L01">瞳子漸<hi rend="bracketed">セン</hi>々縮小而如<hi rend="bracketed">レ</hi>芥子甚則細小如<hi rend="bracketed">レ</hi>鍼</ab>
-<ab xml:id="c011L02" type="column" n="L02">或瞳人外圍相類<hi rend="bracketed">二</hi><hi rend="bracketed"><hi rend="bracketed">チウ</hi></hi>蟲蝕<hi rend="bracketed">シヨク</hi><hi rend="bracketed">一</hi>者然其始皆能視</ab>
-<ab xml:id="c011L03" type="column" n="L03">而不<hi rend="bracketed">レ</hi>昏<hi rend="bracketed">コン</hi>昧<hi rend="bracketed">マイ</hi>但<hi rend="bracketed">シ</hi>微<hi rend="bracketed">ニ</hi>覺<hi rend="bracketed">レ</hi>眵<hi rend="bracketed"><hi rend="bracketed">モウ</hi>｜<hi rend="bracketed">ヤニ</hi></hi>噪<hi rend="bracketed">ソウ</hi>耳<hi rend="bracketed">ノミ</hi>是證極難<hi rend="bracketed">ナン</hi>治<hi rend="bracketed">ジウ</hi>之</ab>
-<ab xml:id="c011L04" type="column" n="L04">症也然早治則有下幸而免<hi rend="bracketed">マヌカル</hi><hi rend="bracketed">二</hi>終身盲瞽<hi rend="bracketed">一</hi>者上</ab>
+<ab xml:id="c011L02" type="column" n="L02">或瞳人外圍相<hi rend="bracketed">二</hi>類類蟲<hi rend="bracketed">チウ</hi>蝕<hi rend="bracketed">シヨク</hi><hi rend="bracketed">一</hi>者然其始皆能視</ab>
+<ab xml:id="c011L03" type="column" n="L03">而不<hi rend="bracketed">レ</hi>昏<hi rend="bracketed">コン</hi>昧<hi rend="bracketed">マイ</hi>但<hi rend="bracketed"><unclear>シ</unclear></hi>微<hi rend="bracketed">ニ</hi>覺<hi rend="bracketed">レ</hi>眊<hi rend="bracketed">モウ｜カスミ</hi><unclear>矂</unclear><hi rend="bracketed">ソウ</hi>耳<hi rend="bracketed">ノミ</hi>是證極難<hi rend="bracketed">ナン</hi>治<hi rend="bracketed">ジウ</hi>之</ab>
+<ab xml:id="c011L04" type="column" n="L04">症也然早治則有<hi rend="bracketed">下</hi>幸而免<hi rend="bracketed">マヌカル</hi><hi rend="bracketed">二</hi>終身盲瞽<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi></ab>
 <ab xml:id="c011L05" type="column" n="L05">也六味泻心湯或防風湯大柴胡湯主之</ab>
-<ab xml:id="c011L06" type="column" n="L06">又濕<hi rend="bracketed">シツ</hi>毒之有下患<hi rend="bracketed">二</hi>是證<hi rend="bracketed">一</hi>者上治法在<hi rend="bracketed">二</hi>黴<hi rend="bracketed">カイ</hi>毒攻目</ab>
+<ab xml:id="c011L06" type="column" n="L06">又濕<hi rend="bracketed">シツ</hi>毒之有<hi rend="bracketed">下</hi>患<hi rend="bracketed">二</hi>是證<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>治法在<hi rend="bracketed">二</hi><unclear>黴</unclear><hi rend="bracketed"><unclear>カ</unclear>イ</hi>毒攻目</ab>
 <ab xml:id="c011L07" type="column" n="L07">之條下<hi rend="bracketed">一</hi>故不<hi rend="bracketed">二</hi>復<hi rend="bracketed">タ</hi>贅<hi rend="bracketed">セイ</hi><hi rend="bracketed">一</hi>焉</ab>
-<ab xml:id="c011L08" type="column" n="L08">凡眸<hi rend="bracketed"><hi rend="bracketed">ボウ</hi>｜<hi rend="bracketed">ヒトミ</hi></hi>子細小之證經<hi rend="bracketed">レ</hi>年久而不<hi rend="bracketed">レ</hi>治漸<hi rend="bracketed">セン</hi>々縮小</ab>
-<ab xml:id="c011L09" type="column" n="L09">而如<hi rend="bracketed">レ</hi>鍼矇<hi rend="bracketed">モウ</hi>朧<hi rend="bracketed"><hi rend="bracketed">ロウ</hi>｜<hi rend="bracketed">クラシ</hi></hi>而不<hi rend="bracketed">レ</hi>見<hi rend="bracketed">レ</hi>三光或盡陷<hi rend="bracketed">カン</hi>沒<hi rend="bracketed">エキ</hi>而無<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c011L08" type="column" n="L08">凡眸<hi rend="bracketed">ボウ｜ヒトミ</hi>子細少之證經<hi rend="bracketed">レ</hi>年久而不<hi rend="bracketed">レ</hi>治漸<hi rend="bracketed">セン</hi>々縮少</ab>
+<ab xml:id="c011L09" type="column" n="L09">而如<hi rend="bracketed">レ</hi>鍼<unclear>朦</unclear><hi rend="bracketed">モウ｜クラシ</hi>朧<hi rend="bracketed">ロウ</hi>而不<hi rend="bracketed">レ</hi>見<hi rend="bracketed">レ</hi>三光或盡陷<hi rend="bracketed">カン</hi>没<hi rend="bracketed">エキ</hi>而無<hi rend="bracketed">二</hi></ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/11"/>
 <ab xml:id="c012R01" type="column" n="R01">瞳子<hi rend="bracketed">一</hi>者終身不<hi rend="bracketed">レ</hi>治矣眼疾<hi rend="bracketed">シツ</hi>中之惡證可<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c012R02" type="column" n="R02">察<hi rend="bracketed">サツニ</hi>知<hi rend="bracketed">ル</hi><hi rend="bracketed">一</hi>也患<hi rend="bracketed">フ</hi><hi rend="bracketed">レ</hi>癩<hi rend="bracketed">ライ</hi>之人多有<hi rend="bracketed">二</hi>是症<hi rend="bracketed">一</hi>治法同</ab>
+<ab xml:id="c012R02" type="column" n="R02">察<hi rend="bracketed">サツシ</hi>知<hi rend="bracketed">ル</hi><hi rend="bracketed">一</hi>也患<hi rend="bracketed">フ</hi><hi rend="bracketed">レ</hi><unclear>癩</unclear><hi rend="bracketed">ライ</hi>之人多有<hi rend="bracketed">二</hi>是症<hi rend="bracketed">一</hi>治法同</ab>
 <ab xml:id="c012R03" type="column" n="R03">大柴胡湯</ab>
 <ab xml:id="c012R04" type="column" n="R04">柴胡　芍藥　半夏　大黄　大棗</ab>
 <ab xml:id="c012R05" type="column" n="R05">枳實　生姜　右水煎服之</ab>
 <ab xml:id="c012R06" type="column" n="R06">六味泻心湯</ab>
 <ab xml:id="c012R07" type="column" n="R07">防風湯　以上二方在青盲</ab>
-<ab xml:id="c012R08" type="label" n="R08">卒<hi rend="bracketed">ツ</hi>暴<hi rend="bracketed">ボウ</hi><hi rend="bracketed"><hi rend="bracketed">ニワカ</hi></hi>内障　四</ab>
-<ab xml:id="c012R09" type="column" n="R09">眼目平<hi rend="bracketed">ヘイ</hi>素<hi rend="bracketed">ソ</hi><hi rend="bracketed"><hi rend="bracketed">セイ</hi></hi>別<hi rend="bracketed">ニ</hi>無<hi rend="bracketed">レ</hi>他證外不<hi rend="bracketed">レ</hi>赤腫又不<hi rend="bracketed">レ</hi>痛痒<hi rend="bracketed"><hi rend="bracketed">シヨウ</hi>｜<hi rend="bracketed">カユク</hi></hi></ab>
-<ab xml:id="c012L01" type="column" n="L01">内不<hi rend="bracketed">レ</hi>損<hi rend="bracketed">ソン</hi><hi rend="bracketed">二</hi>於瞳人<hi rend="bracketed">一</hi>忽<hi rend="bracketed">コツ</hi>然<hi rend="bracketed">タチマチ</hi>昏<hi rend="bracketed">コン</hi>矇<hi rend="bracketed">モウ</hi>而不<hi rend="bracketed">レ</hi>分三光<hi rend="bracketed">ヲ</hi>劇</ab>
+<ab xml:id="c012R08" type="label" n="R08">卒<hi rend="bracketed"><unclear>ソ</unclear>ツ｜ニワカ</hi>暴<hi rend="bracketed">ホウ</hi>内障<hi rend="bracketed">ソコヒ</hi>　四</ab>
+<ab xml:id="c012R09" type="column" n="R09">眼目平<hi rend="bracketed">ヘイ</hi>素<hi rend="bracketed">ソ｜セイ</hi>別<hi rend="bracketed">ノ</hi>無<hi rend="bracketed">レ</hi>他證外不<hi rend="bracketed">レ</hi>赤腫又不<hi rend="bracketed">レ</hi>痛痒<hi rend="bracketed">シヨウ｜カユ<unclear>ク</unclear></hi></ab>
+<ab xml:id="c012L01" type="column" n="L01">内不<hi rend="bracketed">レ</hi>損<hi rend="bracketed">ソン</hi><hi rend="bracketed">二</hi>於瞳人<hi rend="bracketed">一</hi>倏<hi rend="bracketed"><unclear>ユ</unclear>ツ</hi>然<hi rend="bracketed">カ</hi>昏<hi rend="bracketed">コン</hi>曚<hi rend="bracketed">モウ</hi>而不<hi rend="bracketed">レ</hi>分三光<hi rend="bracketed">ヲ</hi>劇</ab>
 <ab xml:id="c012L02" type="column" n="L02">者盲瞽<hi rend="bracketed">ス</hi>而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見者是毒氣上攻<hi rend="bracketed">ス</hi>甚也六味</ab>
-<ab xml:id="c012L03" type="column" n="L03">泻心湯防風湯主之寛<hi rend="bracketed">クワン</hi>々攻<hi rend="bracketed">セ</hi><hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c012L04" type="column" n="L04">是證與青盲内障大同而小異也青盲者</ab>
+<ab xml:id="c012L03" type="column" n="L03">泻心湯防風湯主之寛<hi rend="bracketed"><unclear>ユル</unclear></hi>々攻<hi rend="bracketed">セ</hi><hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c012L04" type="column" n="L04">是證與青盲内障大同而少異也青盲者</ab>
 <ab xml:id="c012L05" type="column" n="L05">緩々而發是證者急々而發卒暴者雖<hi rend="bracketed">二</hi>盲</ab>
-<ab xml:id="c012L06" type="column" n="L06">瞽<hi rend="bracketed">カツ</hi>而無<hi rend="bracketed">一<hi rend="bracketed">レ</hi></hi>所<hi rend="bracketed">レ</hi>見然久服<hi rend="bracketed">レ</hi>藥而可<hi rend="bracketed">レ</hi>治毒盲者</ab>
-<ab xml:id="c012L07" type="column" n="L07">至<hi rend="bracketed">レ</hi>盲瞽<hi rend="bracketed">カツ</hi>則决然<hi rend="bracketed">ト</hi>不<hi rend="bracketed">レ</hi>治也是證甚少<hi rend="bracketed">キ</hi>證也</ab>
+<ab xml:id="c012L06" type="column" n="L06">瞎<hi rend="bracketed">カツ</hi>而無<hi rend="bracketed">一レ</hi>所<hi rend="bracketed">レ</hi>見然久服<hi rend="bracketed">レ</hi>藥而可<hi rend="bracketed">レ</hi>治靑盲者</ab>
+<ab xml:id="c012L07" type="column" n="L07">至<hi rend="bracketed">レ</hi>盲瞎<hi rend="bracketed">カツ</hi>則決然<hi rend="bracketed">ト<unclear>メ</unclear></hi>不<hi rend="bracketed">レ</hi>治也是證甚少<hi rend="bracketed">キ</hi>證也</ab>
 <ab xml:id="c012L08" type="column" n="L08">六味瀉心湯</ab>
-<ab xml:id="c012L09" type="column" n="L09">防風湯　以上二方在毒盲</ab>
+<ab xml:id="c012L09" type="column" n="L09">防風湯　以上二方在靑盲</ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/12"/>
-<ab xml:id="c013R01" type="label" n="R01">白膜内障　五</ab>
+<ab xml:id="c013R01" type="label" n="R01">白膿内障　五</ab>
 <ab xml:id="c013R02" type="column" n="R02">初起<hi rend="bracketed">ル</hi>時不<hi rend="bracketed">レ</hi>痛不<hi rend="bracketed">レ</hi>痒<hi rend="bracketed">カユ</hi>目外無<hi rend="bracketed">レ</hi>症候漸<hi rend="bracketed">セン</hi>々昏<hi rend="bracketed">コン</hi></ab>
 <ab xml:id="c013R03" type="column" n="R03">朦<hi rend="bracketed">モウ</hi>而不<hi rend="bracketed">レ</hi>清明如<hi rend="bracketed">二</hi>薄雨霧輕烟<hi rend="bracketed">一</hi>或如<hi rend="bracketed">レ</hi>雲霧或黑</ab>
-<ab xml:id="c013R04" type="column" n="R04">花散乱<hi rend="bracketed">シ</hi>或瞻<hi rend="bracketed">セン｜ミ</hi>視<hi rend="bracketed">スルニ</hi>如<hi rend="bracketed">レ</hi>水波或如<hi rend="bracketed">二</hi>蝿<hi rend="bracketed">ヨウ</hi>蛇<hi rend="bracketed">ジヤ</hi>飛伏<hi rend="bracketed">スルカ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c013R05" type="column" n="R05">旗<hi rend="bracketed">キ</hi>旆<hi rend="bracketed">ハイノ</hi>飄<hi rend="bracketed">ヒヨウ</hi>揚<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi>螢<hi rend="bracketed">ケイ</hi>星繚<hi rend="bracketed">リヨウ</hi>乱<hi rend="bracketed">スルカ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi>雷火電<hi rend="bracketed">テン</hi>光<hi rend="bracketed">一</hi>或</ab>
-<ab xml:id="c013R06" type="column" n="R06">見<hi rend="bracketed">レ</hi>一爲<hi rend="bracketed">二</hi>二三<hi rend="bracketed">一</hi>或見<hi rend="bracketed">レ</hi>正反<hi rend="bracketed">テ</hi>如<hi rend="bracketed">レ</hi>斜<hi rend="bracketed">ナ</hi>ヽ<hi rend="bracketed">メ</hi>或見<hi rend="bracketed">レ</hi>定反<hi rend="bracketed">テ</hi>動搖<hi rend="bracketed">ス</hi></ab>
+<ab xml:id="c013R04" type="column" n="R04">花散乱<hi rend="bracketed">シ</hi>或瞻<hi rend="bracketed">セン｜ミ</hi>視<hi rend="bracketed">ニ｜スル</hi>如<hi rend="bracketed">レ</hi>水波或如<hi rend="bracketed">二</hi>蠅<hi rend="bracketed">ヨウ</hi>蛇<hi rend="bracketed">ジヤ</hi>飛伏<hi rend="bracketed">スルカ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c013R05" type="column" n="R05">旗<hi rend="bracketed">キ</hi>旆<hi rend="bracketed">ハイノ</hi>飄<hi rend="bracketed">ヒヨウ</hi>揚<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi>螢<hi rend="bracketed">ケイ</hi>星繚<hi rend="bracketed"><unclear>リ</unclear>ヨ</hi>乱<hi rend="bracketed">スルカ</hi><hi rend="bracketed">一</hi>或如<hi rend="bracketed">二</hi>雷火電<hi rend="bracketed">テン</hi>光<hi rend="bracketed">一</hi>或</ab>
+<ab xml:id="c013R06" type="column" n="R06">見<hi rend="bracketed">レ</hi>一爲<hi rend="bracketed">二</hi>二三<hi rend="bracketed">一</hi>或見<hi rend="bracketed">レ</hi>正反<hi rend="bracketed">テ</hi>如<hi rend="bracketed">レ</hi>斜<hi rend="bracketed">ナヽメ</hi>或見<hi rend="bracketed">レ</hi>定反<hi rend="bracketed">テ</hi>動<unclear>遙</unclear><hi rend="bracketed"><unclear>ヨ</unclear>ウシ</hi></ab>
 <ab xml:id="c013R07" type="column" n="R07">或見<hi rend="bracketed">テ</hi>非<hi rend="bracketed">レ</hi>本色或目眩轉動<hi rend="bracketed">シ</hi>是皆毒氣上攻<hi rend="bracketed">コウ</hi></ab>
-<ab xml:id="c013R08" type="column" n="R08">而欲<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>内障之萌<hi rend="bracketed">ホウ</hi>薛也人不<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>慮經<hi rend="bracketed">ヘテ</hi>久<hi rend="bracketed">シ</hi></ab>
+<ab xml:id="c013R08" type="column" n="R08">而欲<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>内障之萌<hi rend="bracketed">ホウ</hi><unclear>薛</unclear><hi rend="bracketed"><unclear>ケツ</unclear></hi>也人不<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>慮經<hi rend="bracketed">ヘル<unclear>テ</unclear></hi>久<hi rend="bracketed">ス</hi></ab>
 <ab xml:id="c013R09" type="column" n="R09">則瞳人水内有<hi rend="bracketed">二</hi>白青氣色<hi rend="bracketed">一</hi>漸々凝結爲<hi rend="bracketed">二</hi>白</ab>
-<ab xml:id="c013L01" type="column" n="L01">膜内障<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見而盲瞽定矣宜度<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>其始<hi rend="bracketed">一</hi>而</ab>
-<ab xml:id="c013L02" type="column" n="L02">治<hi rend="bracketed">レ</hi>之也六味瀉心湯大小柴胡豬苓湯苓桂</ab>
+<ab xml:id="c013L01" type="column" n="L01">膿内障<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見而盲瞽定矣宜度<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>其始<hi rend="bracketed">一</hi>而</ab>
+<ab xml:id="c013L02" type="column" n="L02">治<hi rend="bracketed">レ</hi>之也六味泻心湯大小柴胡豬苓湯苓桂</ab>
 <ab xml:id="c013L03" type="column" n="L03">朮甘湯防風湯中和湯之類詳<hi rend="bracketed">レ</hi>症而主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c013L04" type="column" n="L04">項背<hi rend="bracketed">ハイ</hi>拘急者加葛根其目乾<hi rend="bracketed">カワク</hi>燥者加石膏主</ab>
-<ab xml:id="c013L05" type="column" n="L05">之心下痞堅者瓜蒂散吐之</ab>
-<ab xml:id="c013L06" type="column" n="L06">又有<hi rend="bracketed">レ</hi>一症卒然一夜之内白膜凝<hi rend="bracketed">ギ</hi>結者是證</ab>
+<ab xml:id="c013L04" type="column" n="L04">項背<hi rend="bracketed">ハイ</hi>拘<hi rend="bracketed"><unclear>コウ</unclear></hi>急者加葛根其目乾<hi rend="bracketed"><unclear>カハ</unclear>ク｜<unclear>カワ</unclear>ク</hi>燥者加石膏主</ab>
+<ab xml:id="c013L05" type="column" n="L05">之心下痞堅者瓜蔕散吐之</ab>
+<ab xml:id="c013L06" type="column" n="L06">又有<hi rend="bracketed">レ</hi>一症卒然一夜之内白膿凝<hi rend="bracketed">ギ</hi>結者是證</ab>
 <ab xml:id="c013L07" type="column" n="L07">鍼切速<hi rend="bracketed">スミヤカ</hi>也</ab>
 <ab xml:id="c013L08" type="column" n="L08">又有<hi rend="bracketed">レ</hi>一證頭痛甚如刺或久頭痛者黑花</ab>
-<ab xml:id="c013L09" type="column" n="L09">散乱<hi rend="bracketed">シ</hi>或疏<hi rend="bracketed">ソ</hi>々如<hi rend="bracketed">レ</hi>隔<hi rend="bracketed">ヘタタル</hi><hi rend="bracketed">二</hi>絹紙<hi rend="bracketed">一</hi>者防風湯或泻心</ab>
+<ab xml:id="c013L09" type="column" n="L09">散乱<hi rend="bracketed">シ</hi>或疏<hi rend="bracketed"><unclear>ソウ</unclear>〱</hi>々如<hi rend="bracketed">レ</hi>隔<hi rend="bracketed">ヘタ<unclear>タ</unclear>ル二</hi>絹紙<hi rend="bracketed">一</hi>者防風湯或泻心</ab>
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/13"/>
 <ab xml:id="c014R01" type="column" n="R01">湯主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c014R02" type="column" n="R02">又有<hi rend="bracketed">二</hi>生<hi rend="bracketed">ナカラニシテ</hi>而白膜内障<hi rend="bracketed">一</hi>者待<hi rend="bracketed">テ</hi><hi rend="bracketed">レ</hi>五十有五六歳<hi rend="bracketed">一</hi>而後</ab>
+<ab xml:id="c014R02" type="column" n="R02">又有<hi rend="bracketed">二</hi>生<hi rend="bracketed">ナカラニ<unclear>メ</unclear></hi>而白膿内障<hi rend="bracketed">一</hi>者待<hi rend="bracketed">テ</hi><hi rend="bracketed">レ</hi>五<hi rend="bracketed">二</hi>十有五六歳<hi rend="bracketed">一</hi>而後</ab>
 <ab xml:id="c014R03" type="column" n="R03">行<hi rend="bracketed">レ</hi>金鍼而治<hi rend="bracketed">レ</hi>之俗曰胎内内障者是也</ab>
-<ab xml:id="c014R04" type="column" n="R04">又黑花散乱<hi rend="bracketed">ノミニシテ</hi>而已<hi rend="bracketed">有レ</hi>無<hi rend="bracketed">二</hi>結膜之患<hi rend="bracketed">一</hi>者然其</ab>
+<ab xml:id="c014R04" type="column" n="R04">又黑花散乱<hi rend="bracketed">ノミニ<unclear>メ</unclear></hi>而已<hi rend="bracketed">有</hi><hi rend="bracketed">レ</hi>無<hi rend="bracketed">二</hi>結膿之患<hi rend="bracketed">一</hi>者然其</ab>
 <ab xml:id="c014R05" type="column" n="R05">始難<hi rend="bracketed">レ</hi>辨別焉</ab>
-<ab xml:id="c014R06" type="column" n="R06">又其膜有<hi rend="bracketed">二</hi>半月一月而結者<hi rend="bracketed">一</hi><hi rend="bracketed">有</hi>又半年一年而</ab>
+<ab xml:id="c014R06" type="column" n="R06">又其膿有<hi rend="bracketed">二</hi>半月一月而結者<hi rend="bracketed">一</hi><hi rend="bracketed">有</hi>又半年一年而</ab>
 <ab xml:id="c014R07" type="column" n="R07">結者<hi rend="bracketed">一</hi>又有<hi rend="bracketed">二</hi>三年五年而結者<hi rend="bracketed">一</hi>又有<hi rend="bracketed">二</hi>十年二</ab>
-<ab xml:id="c014R08" type="column" n="R08">十年而結者<hi rend="bracketed">一</hi>及<hi rend="bracketed">二</hi>白膜既結<hi rend="bracketed">一</hi>則非<hi rend="bracketed">ナンハ</hi><hi rend="bracketed">二</hi>金鍼之奇</ab>
-<ab xml:id="c014R09" type="column" n="R09">術<hi rend="bracketed">一</hi>難<hi rend="bracketed">レ</hi>成<hi rend="bracketed">レ</hi>功矣黄仁活<hi rend="bracketed">メ</hi>而運<hi rend="bracketed">シテ</hi>動<hi rend="bracketed">ウゴク</hi>如<hi rend="bracketed">レ</hi>常其膜<hi rend="bracketed">カミ</hi>色</ab>
+<ab xml:id="c014R08" type="column" n="R08">十年而結者<hi rend="bracketed">一</hi>及<hi rend="bracketed">二</hi>白膿既結<hi rend="bracketed">一</hi>則非<hi rend="bracketed"><unclear>ナン</unclear>ハ</hi><hi rend="bracketed">二</hi>金鍼之奇</ab>
+<ab xml:id="c014R09" type="column" n="R09">術<hi rend="bracketed">一</hi>難<hi rend="bracketed">レ</hi>成<hi rend="bracketed">レ</hi>功矣黄仁活<hi rend="bracketed">メ</hi>而運<hi rend="bracketed">メクリ</hi>動<hi rend="bracketed">ウゴク</hi><hi rend="bracketed">ニ</hi>如<hi rend="bracketed">レ</hi>常其膿<hi rend="bracketed">ウミ</hi>色</ab>
 <ab xml:id="c014L01" type="column" n="L01">白<hi rend="bracketed">シロク</hi>亮<hi rend="bracketed">ヒカル</hi>者尤易<hi rend="bracketed">レ</hi>動<hi rend="bracketed">二</hi>金鍼<hi rend="bracketed">一</hi>也</ab>
 <ab xml:id="c014L02" type="column" n="L02">醫學六要曰至<hi rend="bracketed">レ</hi>内障非<hi rend="bracketed">二</hi>眼科之妙手<hi rend="bracketed">一</hi>難<hi rend="bracketed">レ</hi>治</ab>
-<ab xml:id="c014L03" type="column" n="L03">也至<hi rend="bracketed">レ</hi>内障者非<hi rend="bracketed">二</hi>眼科鍼術<hi rend="bracketed">一</hi>不<hi rend="bracketed">ルハ</hi><hi rend="bracketed">レ</hi>治可以知也</ab>
+<ab xml:id="c014L03" type="column" n="L03">也至<hi rend="bracketed">レ</hi>内障者非<hi rend="bracketed">二</hi>眼科鍼術<hi rend="bracketed">一</hi>不<hi rend="bracketed">ル<unclear>ヲ</unclear></hi><hi rend="bracketed">レ</hi>治可<hi rend="bracketed">二</hi>以知<hi rend="bracketed">一</hi>也</ab>
 <ab xml:id="c014L04" type="column" n="L04">小柴胡湯</ab>
 <ab xml:id="c014L05" type="column" n="L05">柴胡　半夏　黄芩　人參　甘草</ab>
 <ab xml:id="c014L06" type="column" n="L06">大棗　生姜</ab>
 <ab xml:id="c014L07" type="column" n="L07">中和湯</ab>
 <ab xml:id="c014L08" type="column" n="L08">葛根　芍藥　茯苓　羗活　防風</ab>
-<ab xml:id="c014L09" type="column" n="L09">梔子　朮　黄柏　乾姜　五味</ab>
+<ab xml:id="c014L09" type="column" n="L09">杷子　朮　黄柏　乾姜　五味</ab>
 <pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/14"/>
 <ab xml:id="c015R01" type="column" n="R01">右二方水煎服之</ab>
 <ab xml:id="c015R02" type="column" n="R02">猪苓湯</ab>
-<ab xml:id="c015R03" type="column" n="R03">猪苓　木通　大黄　梔子　朮</ab>
+<ab xml:id="c015R03" type="column" n="R03">猪苓　木通　大黄　<unclear>梔</unclear>子　朮</ab>
 <ab xml:id="c015R04" type="column" n="R04">黄柏　車前　滑石</ab>
 <ab xml:id="c015R05" type="column" n="R05">苓桂朮甘湯</ab>
-<ab xml:id="c015R06" type="column" n="R06">茯苓　桂枝　朮　甘草　梔子</ab>
+<ab xml:id="c015R06" type="column" n="R06">茯苓　桂枝　朮　甘草　<unclear>梔</unclear>子</ab>
 <ab xml:id="c015R07" type="column" n="R07">右　同　同</ab>
 <ab xml:id="c015R08" type="column" n="R08">六味泻心湯　在青盲</ab>
 <ab xml:id="c015R09" type="column" n="R09">防風湯　〃　〃</ab>
-<ab xml:id="c015L01" type="label" n="L01">月輪翳　六</ab>
+<ab xml:id="c015L01" type="label" n="L01">月輪瞖　六</ab>
 <ab xml:id="c015L02" type="column" n="L02">白睛紅赤毒血灌<hi rend="bracketed">クワン｜ソヽキ</hi><hi rend="bracketed">二</hi>入睛<hi rend="bracketed">烏睛</hi>瞳<hi rend="bracketed">ヒトミ</hi><hi rend="bracketed">一</hi>見<hi rend="bracketed">レ</hi>物朦々或疼</ab>
-<ab xml:id="c015L03" type="column" n="L03">痛或腫壅<hi rend="bracketed">ヨウ｜フサカル</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開暴<hi rend="bracketed">ボウ</hi>然<hi rend="bracketed">トシテ</hi>烏睛<hi rend="bracketed">ノ</hi>下<hi rend="bracketed">メ</hi>白睛之境<hi rend="bracketed">ニ</hi></ab>
-<ab xml:id="c015L04" type="column" n="L04">生<hi rend="bracketed">レ</hi>翳<hi rend="bracketed">エイ｜カスミ</hi>始<hi rend="bracketed">メ</hi>如<hi rend="bracketed">二</hi>二日三日之月<hi rend="bracketed">一</hi>其翳或退<hi rend="bracketed">シリソキ</hi>或進<hi rend="bracketed">ス</hi>ヽ<hi rend="bracketed">ミ</hi>退<hi rend="bracketed">ハ</hi>則</ab>
+<ab xml:id="c015L03" type="column" n="L03">痛或腫<hi rend="bracketed">ハレ</hi>壅<hi rend="bracketed">ヨウ｜フサカル</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開暴<hi rend="bracketed">ニワカ</hi>然<hi rend="bracketed">トメ</hi>烏睛<hi rend="bracketed">ノ</hi>下<hi rend="bracketed">メ</hi>白睛之境<hi rend="bracketed">ニ</hi></ab>
+<ab xml:id="c015L04" type="column" n="L04">生<hi rend="bracketed">レ</hi>瞖<hi rend="bracketed">エイ｜ク<unclear>モ</unclear>リモノ</hi>始<hi rend="bracketed">メ</hi>如<hi rend="bracketed">二</hi>二日三日之月<hi rend="bracketed">一</hi>其瞖或退<hi rend="bracketed">シリソキ</hi>或進<hi rend="bracketed">スヽミ</hi>退<hi rend="bracketed">ハ</hi>則</ab>
 <ab xml:id="c015L05" type="column" n="L05">見<hi rend="bracketed">レ</hi>物明也進則不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>三光<hi rend="bracketed">一</hi>也甚者發出而</ab>
-<ab xml:id="c015L06" type="column" n="L06">漸々盛長而遮<hi rend="bracketed">シヤ｜サヘキル</hi><hi rend="bracketed">二</hi>暗瞳睛<hi rend="bracketed">一</hi>至如<hi rend="bracketed">二</hi>半月<hi rend="bracketed">一</hi>者</ab>
-<ab xml:id="c015L07" type="column" n="L07">危<hi rend="bracketed">シ</hi>有<hi rend="bracketed">レ</hi>旦夕<hi rend="bracketed">ニ</hi>旣如<hi rend="bracketed">レ</hi>滿月而壅<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヘイ｜カク</hi>童人<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>退</ab>
+<ab xml:id="c015L06" type="column" n="L06">漸々盛長而遮<hi rend="bracketed">シヤ｜<unclear>ハレフ</unclear></hi><hi rend="bracketed">二</hi><unclear>暗</unclear><hi rend="bracketed">サク</hi>瞳睛<hi rend="bracketed">一</hi>至如<hi rend="bracketed">二</hi>半月<hi rend="bracketed">一</hi>者</ab>
+<ab xml:id="c015L07" type="column" n="L07">危<hi rend="bracketed"><unclear>丁</unclear></hi>有<hi rend="bracketed">レ</hi>旦夕<hi rend="bracketed">ニ</hi>旣如<hi rend="bracketed">レ</hi>滿月而壅<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">二</hi><unclear>蔽</unclear><hi rend="bracketed"><unclear>ヘ</unclear>イ｜<unclear>カ</unclear></hi>童人<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>退</ab>
 <ab xml:id="c015L08" type="column" n="L08">者决然不<hi rend="bracketed">レ</hi>治也大黄硝石湯防風湯主</ab>
 <ab xml:id="c015L09" type="column" n="L09">之甚者用<hi rend="bracketed">レ</hi>紫圓急下<hi rend="bracketed">レ</hi>之或野薔薇大黄湯<hi rend="bracketed">主之</hi></ab>
 <pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/15"/>
-<ab xml:id="c016R01" type="column" n="R01">諸證見<hi rend="bracketed">ス</hi><hi rend="bracketed">二</hi>是證<hi rend="bracketed">一</hi>者皆急症也治不治如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">レ</hi>掌<hi rend="bracketed">タナコ</hi>ヽ<hi rend="bracketed">ロ</hi></ab>
-<ab xml:id="c016R02" type="column" n="R02">醫中暴惡之證也治法一<hi rend="bracketed">ナル</hi><hi rend="bracketed">レ</hi>下<hi rend="bracketed">ニ</hi>而已俗曰<hi rend="bracketed">二</hi>目<hi rend="bracketed">メ</hi>瘡<hi rend="bracketed">カサ</hi><hi rend="bracketed">一</hi></ab>
+<ab xml:id="c016R01" type="column" n="R01">諸證見<hi rend="bracketed">ス</hi><hi rend="bracketed">二</hi>是證<hi rend="bracketed">一</hi>者皆急症也治不治如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">カヘ</hi><hi rend="bracketed">レ</hi>掌<hi rend="bracketed">タナコヽロ</hi></ab>
+<ab xml:id="c016R02" type="column" n="R02">瞖中暴惡之證也治法一<hi rend="bracketed">ナル</hi><hi rend="bracketed">レ</hi>下<hi rend="bracketed">ニ</hi>而已<hi rend="bracketed">ノミ</hi>俗曰<hi rend="bracketed"><unclear>イ</unclear></hi><hi rend="bracketed">二</hi>目<hi rend="bracketed">メノ</hi>瘡<hi rend="bracketed">カサ</hi><hi rend="bracketed">一</hi></ab>
 <ab xml:id="c016R03" type="column" n="R03">者是症也</ab>
 <ab xml:id="c016R04" type="column" n="R04">大黄硝石湯</ab>
 <ab xml:id="c016R05" type="column" n="R05">大黄　消石　黄柏　梔子</ab>
 <ab xml:id="c016R06" type="column" n="R06">先煮諸藥減<hi rend="bracketed">レ</hi>半而入<hi rend="bracketed">レ</hi>消石又煮二三沸服<hi rend="bracketed">ス</hi></ab>
-<ab xml:id="c016R07" type="column" n="R07">之有消石芒硝之諸方煎法皆倣<hi rend="bracketed">フ</hi><hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c016R08" type="label" n="R08">紫<hi rend="bracketed">シ</hi>赤肉翳　七</ab>
-<ab xml:id="c016R09" type="column" n="R09">暴然<hi rend="bracketed">トシテ</hi>發<hi rend="bracketed">シ</hi>赤渋<hi rend="bracketed">ジウ</hi>腫痛涙出<hi rend="bracketed">テ</hi>如<hi rend="bracketed">レ</hi>湯生<hi rend="bracketed">二</hi>肉翳<hi rend="bracketed">ヲ</hi>於眥</ab>
-<ab xml:id="c016L01" type="column" n="L01">中<hi rend="bracketed">一</hi>紫色而漸々長侵<hi rend="bracketed">ヲカシ</hi>至<hi rend="bracketed">二</hi>黑睛<hi rend="bracketed">一</hi>終<hi rend="bracketed">ニ</hi>未<hi rend="bracketed">ル</hi>高大取<hi rend="bracketed">チ</hi></ab>
-<ab xml:id="c016L02" type="column" n="L02">如<hi rend="bracketed">二</hi>雞冠<hi rend="bracketed">一</hi>或蜆<hi rend="bracketed">ケン</hi>肉<hi rend="bracketed">一</hi>而甚者盡<hi rend="bracketed">コトコトク</hi>壅<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヘイシ</hi>睛瞳<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c016L03" type="column" n="L03">見也是證雖<hi rend="bracketed">イヘトモ</hi><hi rend="bracketed">レ</hi>甚然<hi rend="bracketed">ト</hi>易<hi rend="bracketed">レ</hi>治焉此症多風熱之</ab>
-<ab xml:id="c016L04" type="column" n="L04">所<hi rend="bracketed">レ</hi>致也洗肝湯加<hi rend="bracketed">二</hi>葛根<hi rend="bracketed">一</hi>主之此證慎<hi rend="bracketed">ツ</hi>ヽ<hi rend="bracketed">シンテ</hi>而勿<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c016L05" type="column" n="L05">刀割<hi rend="bracketed">キリ</hi><hi rend="bracketed">一</hi>之若誤<hi rend="bracketed">アヤマテ</hi>認<hi rend="bracketed">シタ</hi>ヽ<hi rend="bracketed">メ</hi>割<hi rend="bracketed">キ</hi><hi rend="bracketed">レ</hi>之則直害<hi rend="bracketed">ニス</hi>也學者審<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c016R07" type="column" n="R07">之有消石芒硝之諸方煎法皆傚<hi rend="bracketed">シル<unclear>ヱ</unclear></hi><hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c016R08" type="label" n="R08">紫<hi rend="bracketed">シ</hi>赤肉瞖　七</ab>
+<ab xml:id="c016R09" type="column" n="R09">暴然<hi rend="bracketed">トメ</hi>發<hi rend="bracketed">シ</hi>赤渋<hi rend="bracketed">シウ</hi>腫痛涙<hi rend="bracketed">タ</hi>出<hi rend="bracketed">テ</hi>如<hi rend="bracketed">レ</hi>湯生<hi rend="bracketed">二</hi>肉瞖<hi rend="bracketed">ヲ</hi>於眥</ab>
+<ab xml:id="c016L01" type="column" n="L01">中<hi rend="bracketed">ニ｜一</hi>紫色而漸々長侵<hi rend="bracketed">メ｜ヲカス</hi>至<hi rend="bracketed">二</hi>黒睛<hi rend="bracketed">一</hi><unclear>發</unclear><hi rend="bracketed">キ</hi>來<hi rend="bracketed">ル<unclear>ヲ</unclear></hi>高大形<hi rend="bracketed">チ</hi></ab>
+<ab xml:id="c016L02" type="column" n="L02">如<hi rend="bracketed">二</hi>雞冠或蜆<hi rend="bracketed">ケン</hi>肉<hi rend="bracketed">ニク</hi><hi rend="bracketed">一</hi>而甚者盡<hi rend="bracketed">コト〱<unclear>ク</unclear></hi>壅<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヘイシ</hi>睛瞳<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c016L03" type="column" n="L03">見也是證雖<hi rend="bracketed">イヘモ</hi><hi rend="bracketed">レ</hi>甚<hi rend="bracketed">ト</hi>然<hi rend="bracketed">ト<unclear>モ</unclear></hi>易<hi rend="bracketed">レ</hi>治焉此症多風熱之</ab>
+<ab xml:id="c016L04" type="column" n="L04">所<hi rend="bracketed">レ</hi>致也洗肝湯加<hi rend="bracketed">二</hi>葛根<hi rend="bracketed">一</hi>主之此證慎<hi rend="bracketed">ツヽシンテ</hi>而勿<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c016L05" type="column" n="L05">刀割<hi rend="bracketed">キリ</hi><hi rend="bracketed">一</hi>之若誤<hi rend="bracketed">アヤマテ</hi>認<hi rend="bracketed">シタヽメテ</hi>割<hi rend="bracketed">キ</hi><hi rend="bracketed">レ</hi>之則其害多也學者審<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c016L06" type="column" n="L06">之</ab>
 <ab xml:id="c016L07" type="column" n="L07">洗肝湯</ab>
 <ab xml:id="c016L08" type="column" n="L08">大黄　梔子　防風　吉梗　當歸</ab>
 <ab xml:id="c016L09" type="column" n="L09">川芎　羗活　荊芥　黄柏　水煎</ab>
 <pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/16"/>
 <ab xml:id="c017R01" type="label" n="R01">努<hi rend="bracketed">ト</hi>肉蔽<hi rend="bracketed">ヘイ</hi>睛　八</ab>
-<ab xml:id="c017R02" type="column" n="R02">無<hi rend="bracketed">二</hi>赤渋腫痛<hi rend="bracketed">一</hi>而努肉生<hi rend="bracketed">レ</hi>于眥<hi rend="bracketed">カシラ</hi>如<hi rend="bracketed">レ</hi>黄脂經<hi rend="bracketed">ルヲレ</hi>年</ab>
-<ab xml:id="c017R03" type="column" n="R03">久而漸々厚長而侵<hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヲヽフ</hi>瞳睛<hi rend="bracketed">一</hi>宜<hi rend="bracketed">レ</hi>峻<hi rend="bracketed">ク</hi>伐<hi rend="bracketed">ス</hi>之其</ab>
-<ab xml:id="c017R04" type="column" n="R04">刀法用<hi rend="bracketed">二</hi>鉤<hi rend="bracketed">コウ</hi>鍼<hi rend="bracketed">一</hi>穿<hi rend="bracketed">ウガチ二</hi>入肉中<hi rend="bracketed">一</hi>挑<hi rend="bracketed">カヽケ</hi>上而割<hi rend="bracketed">キルレ</hi>之然珠</ab>
-<ab xml:id="c017R05" type="column" n="R05">尚見<hi rend="bracketed">ル</hi>眥不<hi rend="bracketed">二</hi>必鉤割<hi rend="bracketed">一</hi>之是不得<hi rend="bracketed">レ</hi>止<hi rend="bracketed">トコロ</hi>之治法也洗</ab>
+<ab xml:id="c017R02" type="column" n="R02">無<hi rend="bracketed">二</hi>赤渋腫痛<hi rend="bracketed">一</hi>而努肉生<hi rend="bracketed">レ</hi>于<hi rend="bracketed"><unclear>テ</unclear></hi>眥<hi rend="bracketed">シニ｜<unclear>ニ</unclear>カシラ</hi>如<hi rend="bracketed">レ</hi>黄脂經<hi rend="bracketed">ル<unclear>ヲ</unclear>｜レ</hi>年</ab>
+<ab xml:id="c017R03" type="column" n="R03">久而漸々厚長而侵<hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヲヽ<unclear>フ</unclear></hi>瞳睛<hi rend="bracketed">一</hi>宜<hi rend="bracketed">レ</hi>峻<hi rend="bracketed"><unclear>ク</unclear>シユ<unclear>ン</unclear></hi>伐<hi rend="bracketed"><unclear>ハ</unclear>ツ</hi>之其</ab>
+<ab xml:id="c017R04" type="column" n="R04">刀法用<hi rend="bracketed">二</hi>鉤<hi rend="bracketed">コウ｜ツリハリ</hi>鍼<hi rend="bracketed">一</hi>穿<hi rend="bracketed">ウカチ｜二</hi>入肉中<hi rend="bracketed">一</hi>挑<hi rend="bracketed">カヽケ</hi>上而割<hi rend="bracketed">キル｜レ</hi>之然珠<hi rend="bracketed">タミ</hi></ab>
+<ab xml:id="c017R05" type="column" n="R05">尚見<hi rend="bracketed">ル</hi>眥不<hi rend="bracketed">二</hi>必鉤割<hi rend="bracketed">一</hi>之是不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>止<hi rend="bracketed">トムル<unclear>ヲ</unclear></hi>之治法也洗</ab>
 <ab xml:id="c017R06" type="column" n="R06">肝湯防風湯主之</ab>
-<ab xml:id="c017R07" type="column" n="R07">洗肝湯　在紫赤肉翳</ab>
+<ab xml:id="c017R07" type="column" n="R07">洗肝湯　在紫赤肉瞖</ab>
 <ab xml:id="c017R08" type="column" n="R08">防風湯　在青盲内障</ab>
-<ab xml:id="c017R09" type="label" n="R09">白睛紫<hi rend="bracketed">シ</hi>翳<hi rend="bracketed">エイ</hi>　九</ab>
-<ab xml:id="c017L01" type="column" n="L01">白睛忽<hi rend="bracketed">チ</hi>血灌<hi rend="bracketed">ソヽキ</hi>環<hi rend="bracketed">メクルレ</hi>目<hi rend="bracketed">周</hi>圍<hi rend="bracketed">アタリ</hi>黯<hi rend="bracketed">アン｜クロシ</hi>如<hi rend="bracketed">下</hi>被<hi rend="bracketed">二</hi>物傷<hi rend="bracketed">ヤブラル一</hi>状<hi rend="bracketed">上</hi>重者</ab>
-<ab xml:id="c017L02" type="column" n="L02">白睛如<hi rend="bracketed">二</hi>血貫<hi rend="bracketed">一</hi>或白<hi rend="bracketed">シロ</hi>主青<hi rend="bracketed">アヲ</hi>藍<hi rend="bracketed">アイ</hi>色<hi rend="bracketed">ヲ</hi>輕者成<hi rend="bracketed">二</hi>斑<hi rend="bracketed">ハン</hi>點<hi rend="bracketed">テン一</hi></ab>
-<ab xml:id="c017L03" type="column" n="L03">如胭<hi rend="bracketed">エン</hi>脂<hi rend="bracketed">シ</hi>此證多依<hi rend="bracketed">レ</hi>風邪故兼<hi rend="bracketed">レ</hi>咳嗽者多小</ab>
-<ab xml:id="c017L04" type="column" n="L04">青龍湯主之無<hi rend="bracketed">ヨ</hi>熱症者洗肝散合大黄加</ab>
+<ab xml:id="c017R09" type="label" n="R09">白睛紫<hi rend="bracketed">シ</hi>瞖<hi rend="bracketed">エイ</hi>　九</ab>
+<ab xml:id="c017L01" type="column" n="L01">白睛忽<hi rend="bracketed">チ</hi>血灌<hi rend="bracketed">ソヽイテ</hi>環<hi rend="bracketed">メクル｜レ</hi>目<unclear>青</unclear><hi rend="bracketed">青｜アヲ</hi>黯<hi rend="bracketed">アンニメ｜クロ<unclear>シ</unclear></hi>如<hi rend="bracketed">下</hi>被<hi rend="bracketed">二</hi>物<hi rend="bracketed">ニ</hi>傷<hi rend="bracketed">ヤフラルヽカ｜一</hi>状<hi rend="bracketed">上</hi>重<hi rend="bracketed">キ</hi>者</ab>
+<ab xml:id="c017L02" type="column" n="L02">白睛如<hi rend="bracketed">二</hi>血貫<hi rend="bracketed">一</hi>或白<hi rend="bracketed">シラ</hi>主<hi rend="bracketed">タニ</hi>青<hi rend="bracketed">アヲク</hi>藍<hi rend="bracketed">ツヨク</hi>色輕<hi rend="bracketed"><unclear>ヲ</unclear></hi>者成<hi rend="bracketed">二</hi><unclear>瘀</unclear><hi rend="bracketed">レ</hi>斑<hi rend="bracketed">ハン</hi>點<hi rend="bracketed">テン｜一</hi></ab>
+<ab xml:id="c017L03" type="column" n="L03">如胭<hi rend="bracketed">エン｜アフ<unclear>ラ</unclear></hi>脂<hi rend="bracketed">シ</hi>此證多依<hi rend="bracketed">レ</hi>風邪故兼<hi rend="bracketed">レ</hi>咳嗽者多小</ab>
+<ab xml:id="c017L04" type="column" n="L04">青龍湯主之無<unclear>熱</unclear><hi rend="bracketed">ヨ</hi>症者洗肝散去大黄加</ab>
 <ab xml:id="c017L05" type="column" n="L05">葛根主之</ab>
 <ab xml:id="c017L06" type="column" n="L06">小青龍湯</ab>
 <ab xml:id="c017L07" type="column" n="L07">半夏　麻黄　五味　細辛　乾姜</ab>
 <ab xml:id="c017L08" type="column" n="L08">桂枝　芍藥　甘草　加石膏</ab>
 <ab xml:id="c017L09" type="column" n="L09">右水煎</ab>
 <pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/17"/>
-<ab xml:id="c018R01" type="label" n="R01">簾<hi rend="bracketed">レン｜スダレ</hi>膜<hi rend="bracketed">マク</hi>翳　十</ab>
-<ab xml:id="c018R02" type="column" n="R02">眼目赤渋<hi rend="bracketed">ジウ</hi>腫<hi rend="bracketed">シュ</hi>痛發歇<hi rend="bracketed">エツ</hi>無<hi rend="bracketed">レ</hi>時漸々生<hi rend="bracketed">二</hi>翳膜<hi rend="bracketed">一</hi>而</ab>
-<ab xml:id="c018R03" type="column" n="R03">如<hi rend="bracketed">二</hi>珠<hi rend="bracketed">シユ</hi>垂<hi rend="bracketed">スイ</hi>簾<hi rend="bracketed">レン</hi><hi rend="bracketed">一</hi>從<hi rend="bracketed">レ</hi>上而下<hi rend="bracketed">リ</hi>經<hi rend="bracketed">ルヲ</hi>久<hi rend="bracketed">ク</hi>翳<hi rend="bracketed">カスミ</hi>結而遮<hi rend="bracketed">シヤ｜サヘキル</hi>滿<hi rend="bracketed">マン</hi>瞳</ab>
-<ab xml:id="c018R04" type="column" n="R04">睛<hi rend="bracketed">一</hi>者洗心湯主之甚者<hi rend="bracketed">ニハ</hi>泻心湯其毒甚</ab>
+<ab xml:id="c018R01" type="label" n="R01">簾<hi rend="bracketed">レン｜スタレ</hi>膜<hi rend="bracketed"><unclear>マ</unclear>ク｜<unclear>マク</unclear></hi>瞖　十</ab>
+<ab xml:id="c018R02" type="column" n="R02">眼目赤渋<hi rend="bracketed">シウ</hi>腫<hi rend="bracketed">シユ</hi>痛發歇<hi rend="bracketed">エツ</hi>無<hi rend="bracketed">レ</hi>時漸々生<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>而</ab>
+<ab xml:id="c018R03" type="column" n="R03">如<hi rend="bracketed">二</hi>珠<hi rend="bracketed">タ<unclear>マ</unclear></hi>垂<hi rend="bracketed">スイ</hi>簾<hi rend="bracketed">レン</hi><hi rend="bracketed">一</hi>從<hi rend="bracketed">レ</hi>上而下<hi rend="bracketed">リ</hi>經<hi rend="bracketed">ル<unclear>ヲ</unclear></hi>久<hi rend="bracketed">シ<unclear>テ</unclear></hi>瞖<hi rend="bracketed">カ<unclear>タ</unclear>リモノ</hi>結<hi rend="bracketed"><unclear>ア</unclear>ツマリ</hi>而遮<hi rend="bracketed">シヤ｜フサキ<unclear>タ</unclear>ル</hi>満<hi rend="bracketed">マン</hi><hi rend="bracketed">マン</hi><hi rend="bracketed">二</hi>瞳</ab>
+<ab xml:id="c018R04" type="column" n="R04">睛<hi rend="bracketed">一</hi>者洗心湯主之甚者<hi rend="bracketed">ニ<unclear>至四</unclear>ハ</hi>泻心湯其毒甚</ab>
 <ab xml:id="c018R05" type="column" n="R05">而旣欲<hi rend="bracketed">レ</hi>及<hi rend="bracketed">レ</hi>盲<hi rend="bracketed">メクラ</hi>者大黄硝石湯防風湯主之</ab>
-<ab xml:id="c018R06" type="column" n="R06">或紫丸兼<hi rend="bracketed">レ</hi>之此證胞瞼内蘊<hi rend="bracketed">ウン</hi><hi rend="bracketed">二</hi>蓄<hi rend="bracketed">チク</hi>於血<hi rend="bracketed">一</hi>者多有<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c018R07" type="column" n="R07">此患<hi rend="bracketed">一</hi>宜<hi rend="bracketed">二</hi>數<hi rend="bracketed">シハシハ</hi>放<hi rend="bracketed">血</hi><hi rend="bracketed">一</hi>之也<hi rend="bracketed">或野薔薇大黄湯主之</hi></ab>
+<ab xml:id="c018R06" type="column" n="R06">或紫丸兼<hi rend="bracketed">レ</hi>之此證胞瞼内緼<hi rend="bracketed">ウン</hi><hi rend="bracketed">二</hi>畜<hi rend="bracketed">チクシ</hi>於<hi rend="bracketed"><unclear>マ</unclear></hi>血<hi rend="bracketed">チ<unclear>ツ</unclear></hi><hi rend="bracketed">一</hi>者多有<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c018R07" type="column" n="R07">此患<hi rend="bracketed">一</hi>宜<hi rend="bracketed">二</hi>數<hi rend="bracketed">シハ〱</hi>放<hi rend="bracketed">一</hi><hi rend="bracketed">血</hi>之也　<hi rend="bracketed">或野薔薇湯主之｜大黄</hi></ab>
 <ab xml:id="c018R08" type="column" n="R08">洗心湯</ab>
-<ab xml:id="c018R09" type="column" n="R09">芍藥　山梔　大黄　黄連　當歸</ab>
+<ab xml:id="c018R09" type="column" n="R09">芍藥　山梔　大黄　黄連　當帰</ab>
 <ab xml:id="c018L01" type="column" n="L01">通草　右水煎服之</ab>
-<ab xml:id="c018L02" type="column" n="L02">大黄硝石湯　在月翳</ab>
+<ab xml:id="c018L02" type="column" n="L02">大黄硝石湯　在月瞖</ab>
 <ab xml:id="c018L03" type="column" n="L03">泻心湯</ab>
 <ab xml:id="c018L04" type="column" n="L04">大黄　黄連　黄芩　水煎服之</ab>
-<ab xml:id="c018L05" type="label" n="L05">白雲縷翳　十一</ab>
-<ab xml:id="c018L06" type="column" n="L06">瞳睛生<hi rend="bracketed">レ</hi>白翳如<hi rend="bracketed">二</hi>浮雲之狀<hi rend="bracketed">一</hi>其色玲<hi rend="bracketed">レイ</hi>瓏<hi rend="bracketed">ロウ</hi>日久<hi rend="bracketed">ク</hi>積</ab>
+<ab xml:id="c018L05" type="label" n="L05">白雲<unclear>綬</unclear>瞖　十一</ab>
+<ab xml:id="c018L06" type="column" n="L06">瞳睛生<hi rend="bracketed">レ</hi>白瞖如<hi rend="bracketed">二</hi>浮雲之狀<hi rend="bracketed">一</hi>其色玲<hi rend="bracketed">レイ｜カヽヤキ</hi>瓏<hi rend="bracketed">ロウ｜ヒカ<unclear>ル</unclear></hi>日久<hi rend="bracketed">ク</hi>積</ab>
 <ab xml:id="c018L07" type="column" n="L07">累而不<hi rend="bracketed">レ</hi>散凝結而如<hi rend="bracketed">二</hi>玉色<hi rend="bracketed">一</hi>不<hi rend="bracketed">二</hi>赤腫<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>痛痒</ab>
-<ab xml:id="c018L08" type="column" n="L08">漸々浮<hi rend="bracketed">フ</hi>濁<hi rend="bracketed">ニゴリシ</hi>見<hi rend="bracketed">レ</hi>物如<hi rend="bracketed">レ</hi>隔<hi rend="bracketed">二</hi>絹紙<hi rend="bracketed">一</hi>甚者朦<hi rend="bracketed">モウ</hi>朧<hi rend="bracketed">ロウ</hi></ab>
-<ab xml:id="c018L09" type="column" n="L09">瞳子<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>見<hi rend="bracketed">二</hi>三光<hi rend="bracketed">一</hi>此證始<hi rend="bracketed">メ</hi>微々<hi rend="bracketed">スコシツ</hi>ヽ小々如<hi rend="bracketed">レ</hi>碎<hi rend="bracketed">サイ</hi>米</ab>
+<ab xml:id="c018L08" type="column" n="L08">漸々浮<hi rend="bracketed">フ｜ウカヒ</hi><unclear>脂</unclear><hi rend="bracketed"><unclear>ニシ</unclear>シ｜ニ<unclear>コ</unclear>リテ</hi>見<hi rend="bracketed">レ</hi>物如<hi rend="bracketed">レ</hi>隔<hi rend="bracketed">二</hi>絹紙<hi rend="bracketed">一</hi>甚者朦<hi rend="bracketed">モウ｜<unclear>ヨ</unclear>ウ</hi><hi rend="bracketed">二</hi>朧蔽<hi rend="bracketed">ヘイ｜フサイテ</hi></ab>
+<ab xml:id="c018L09" type="column" n="L09">瞳子<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>見<hi rend="bracketed">二</hi>三光<hi rend="bracketed">一</hi>此證始<hi rend="bracketed">メ</hi>微々小々<hi rend="bracketed">スコシツヽ</hi>如<hi rend="bracketed">レ</hi>碎<hi rend="bracketed">サイ</hi>米</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/18"/>
-<ab xml:id="c019R01" type="column" n="R01">未<hi rend="bracketed">レ</hi>成<hi rend="bracketed">レ</hi>片者新<hi rend="bracketed">二</hi>患者雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>退<hi rend="bracketed">レ</hi>翳而極<hi rend="bracketed">二</hi>治</ab>
-<ab xml:id="c019R02" type="column" n="R02">法<hi rend="bracketed">一</hi>則免<hi rend="bracketed">マヌカル</hi><hi rend="bracketed">下</hi>壅<hi rend="bracketed">ヨウ</hi><hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヘイ</hi>光明<hi rend="bracketed">一</hi>之患<hi rend="bracketed">上</hi>年久而欝結而遮<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c019R01" type="column" n="R01">未<hi rend="bracketed">レ</hi>成<hi rend="bracketed">レ</hi>片者新<hi rend="bracketed">二</hi>患者雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>退<hi rend="bracketed">レ</hi>瞖而極<hi rend="bracketed">二</hi>治</ab>
+<ab xml:id="c019R02" type="column" n="R02">法<hi rend="bracketed">一</hi>則免<hi rend="bracketed">マヌ<unclear>カル</unclear></hi><hi rend="bracketed">下</hi>壅<hi rend="bracketed">ヨウ｜フサカリ</hi><hi rend="bracketed">二</hi>蔽<hi rend="bracketed">ヘイ｜<unclear>カクサ</unclear>レヲヽイ</hi>光明<hi rend="bracketed">一</hi>之患<hi rend="bracketed">上</hi>年久而<unclear>歇</unclear>結而遮<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c019R03" type="column" n="R03">満瞳上<hi rend="bracketed">一</hi>者不治矣六味泻心湯或泻肝</ab>
-<ab xml:id="c019R04" type="column" n="R04">湯之類可擇用之</ab>
+<ab xml:id="c019R04" type="column" n="R04">湯之類可擇<hi rend="bracketed">擇</hi>用之</ab>
 <ab xml:id="c019R05" type="column" n="R05">泻肝湯</ab>
-<ab xml:id="c019R06" type="column" n="R06">黄芩　大黄　龍膽　桔梗　當帰</ab>
-<ab xml:id="c019R07" type="column" n="R07">羗活　梔子　知母　右水煎服之</ab>
+<ab xml:id="c019R06" type="column" n="R06">黄芩　大黄　竜膽　桔梗　當帰</ab>
+<ab xml:id="c019R07" type="column" n="R07">羌活　梔子　知母　右水煎服之</ab>
 <ab xml:id="c019R08" type="column" n="R08">六味泻心湯　在青盲内障</ab>
-<ab xml:id="c019R09" type="label" n="R09">白<hi rend="bracketed">ハク</hi>陷<hi rend="bracketed">ヲツ</hi>翳<hi rend="bracketed">エイ</hi>　十二</ab>
-<ab xml:id="c019L01" type="column" n="L01">黑睛生<hi rend="bracketed">レ</hi>白翳陷入而如<hi rend="bracketed">レ</hi>魚<hi rend="bracketed">キヨ</hi>鱗<hi rend="bracketed">リン</hi>或如<hi rend="bracketed">レ</hi>碎<hi rend="bracketed">サイ</hi>米<hi rend="bracketed">ベイ</hi></ab>
-<ab xml:id="c019L02" type="column" n="L02">發<hi rend="bracketed">オコリ</hi>歇<hi rend="bracketed">ヤミ</hi>無<hi rend="bracketed">レ</hi>時赤渋疼痛涙出難<hi rend="bracketed">レ</hi>開者是</ab>
-<ab xml:id="c019L03" type="column" n="L03">翳生<hi rend="bracketed">二</hi>瞳<hi rend="bracketed">ヒトミ</hi>上<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害尤劇泻肝湯主之疼</ab>
+<ab xml:id="c019R09" type="label" n="R09">白<hi rend="bracketed"><unclear>シ</unclear></hi>陷<hi rend="bracketed">ロ<unclear>ヲ</unclear></hi>瞖<hi rend="bracketed">ト</hi>　十二</ab>
+<ab xml:id="c019L01" type="column" n="L01">黒睛生<hi rend="bracketed">レ</hi>白瞖陷入而如<hi rend="bracketed">レ</hi>魚<hi rend="bracketed">キヨ｜ウロ</hi>鱗<hi rend="bracketed">リン｜コ</hi>或如<hi rend="bracketed">レ</hi>碎<hi rend="bracketed">サイ</hi>米<hi rend="bracketed">ヘイ</hi></ab>
+<ab xml:id="c019L02" type="column" n="L02">發<hi rend="bracketed">ヲコリ</hi>歇<hi rend="bracketed">ヒ<unclear>イ</unclear>タリ</hi>無<hi rend="bracketed">レ</hi>時赤渋疼痛涙出難<hi rend="bracketed">レ</hi>開者是</ab>
+<ab xml:id="c019L03" type="column" n="L03">瞖生<hi rend="bracketed">二</hi>瞳<hi rend="bracketed">ヒトミ</hi>上<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害尤劇泻肝湯主之疼</ab>
 <ab xml:id="c019L04" type="column" n="L04">痛甚如<hi rend="bracketed">レ</hi>刺<hi rend="bracketed">サス</hi>者草龍胆散主之或加<hi rend="bracketed">レ</hi>酒或</ab>
-<ab xml:id="c019L05" type="column" n="L05">加<hi rend="bracketed">レ</hi>砂糖</ab>
+<ab xml:id="c019L05" type="column" n="L05">加<hi rend="bracketed">レ</hi>沙糖</ab>
 <ab xml:id="c019L06" type="column" n="L06">胞瞼<hi rend="bracketed">ケン</hi>有<hi rend="bracketed">レ</hi>瘀血者宜<hi rend="bracketed">レ</hi>放<hi rend="bracketed">レ</hi>血之</ab>
-<ab xml:id="c019L07" type="column" n="L07">白陷翳失<hi rend="bracketed">レ</hi>治漸々醸<hi rend="bracketed">カモシ</hi>成而能至<hi rend="bracketed">レ</hi>瞎<hi rend="bracketed">メクラ</hi>者多有<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c019L08" type="column" n="L08">之常人不<hi rend="bracketed">レ</hi>慮而怠<hi rend="bracketed">レ</hi>治術及<hi rend="bracketed">レ</hi>瞎<hi rend="bracketed">メクラ</hi>始駭<hi rend="bracketed">ヲトロキ</hi>索<hi rend="bracketed">モトム</hi><hi rend="bracketed">レ</hi>醫</ab>
-<ab xml:id="c019L09" type="column" n="L09">治<hi rend="bracketed">レ</hi>之故不<hi rend="bracketed">レ</hi>治間<hi rend="bracketed">ニハ</hi>有<hi rend="bracketed">レ</hi>之又雖<hi rend="bracketed">レ</hi>治有<hi rend="bracketed">レ</hi>翳根不</ab>
+<ab xml:id="c019L07" type="column" n="L07">白陷瞖失<hi rend="bracketed">レ</hi>治漸々醸<hi rend="bracketed">カモシ｜サケ<unclear>ノ</unclear>カモシ</hi>成而能至<hi rend="bracketed">レ</hi>瞎<hi rend="bracketed">メクラ</hi>者多有<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c019L08" type="column" n="L08">之常人不<hi rend="bracketed">レ</hi>慮而怠<hi rend="bracketed">レ</hi>治術及<hi rend="bracketed">レ</hi>瞎<hi rend="bracketed">メクラ</hi>始駭<hi rend="bracketed">ヲトロキ</hi>索<hi rend="bracketed">モトメ</hi><hi rend="bracketed">レ</hi>醫</ab>
+<ab xml:id="c019L09" type="column" n="L09">治<hi rend="bracketed">レ</hi>之故不<hi rend="bracketed">レ</hi>治間<hi rend="bracketed">ニハ</hi>有<hi rend="bracketed">レ</hi>之又雖<hi rend="bracketed">レ</hi>治有<hi rend="bracketed">レ</hi>瞖根不</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/19"/>
-<ab xml:id="c020R01" type="column" n="R01">退者赤渋疼痛治而翳根不<hi rend="bracketed">レ</hi>退如<hi rend="bracketed">二</hi>白浮</ab>
+<ab xml:id="c020R01" type="column" n="R01"><hi rend="bracketed">レ</hi>退者赤渋疼痛治而瞖根不<hi rend="bracketed">レ</hi>退如<hi rend="bracketed">二</hi>白浮</ab>
 <ab xml:id="c020R02" type="column" n="R02">雲<hi rend="bracketed">一</hi>者終身<hi rend="bracketed">不</hi><hi rend="bracketed">レ</hi>治也</ab>
-<ab xml:id="c020R03" type="column" n="R03">世俗多遇<hi rend="bracketed">アハ</hi><hi rend="bracketed">二</hi>於此<hi rend="bracketed">四</hi>證<hi rend="bracketed">四</hi>或胞瞼生瘡之證<hi rend="bracketed">一</hi>則</ab>
+<ab xml:id="c020R03" type="column" n="R03">世俗多遇<hi rend="bracketed">アハ</hi><hi rend="bracketed">二</hi>於此<hi rend="bracketed">○</hi>證<hi rend="bracketed"><unclear>四</unclear></hi>或胞瞼生瘡之證<hi rend="bracketed">一</hi>則</ab>
 <ab xml:id="c020R04" type="column" n="R04">謂<hi rend="bracketed">乙</hi>有<hi rend="bracketed">二</hi>其疾根<hi rend="bracketed">コン</hi>於臂背<hi rend="bracketed">一</hi>而有<hi rend="bracketed">二</hi>蠶食之跡<hi rend="bracketed">一</hi>或</ab>
 <ab xml:id="c020R05" type="column" n="R05">小瘡等之小紅点<hi rend="bracketed">一</hi>則点<hi rend="bracketed">二</hi>火於紙撚<hi rend="bracketed">一</hi>盡燒<hi rend="bracketed">レ</hi>之以</ab>
-<ab xml:id="c020R06" type="column" n="R06">治<hi rend="bracketed">甲</hi><hi rend="bracketed">二</hi>於其本<hi rend="bracketed">一</hi>也又醫學六要曰眼眥初生<hi rend="bracketed">二</hi>小泡<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c020R07" type="column" n="R07">視<hi rend="bracketed">二</hi>其背上<hi rend="bracketed">一</hi>當<hi rend="bracketed">レ</hi>有<hi rend="bracketed">二</hi>小紅点如<hi rend="bracketed">レ</hi>瘡<hi rend="bracketed">一</hi>以<hi rend="bracketed">レ</hi>鍼刺<hi rend="bracketed">サシ</hi>破眼</ab>
+<ab xml:id="c020R06" type="column" n="R06">治<hi rend="bracketed">甲</hi><hi rend="bracketed">二</hi>於其本<hi rend="bracketed">一</hi>也又醫學六要曰眼<unclear>眥</unclear>初生<hi rend="bracketed">二</hi>小泡<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c020R07" type="column" n="R07">視<hi rend="bracketed">二</hi>其背上<hi rend="bracketed">一</hi>當<hi rend="bracketed">レ</hi>有<hi rend="bracketed">二</hi>小紅点如<hi rend="bracketed">レ一</hi>瘡以<hi rend="bracketed">レ</hi>鍼刺<hi rend="bracketed">サシ</hi>破眼</ab>
 <ab xml:id="c020R08" type="column" n="R08">則時瘥故名<hi rend="bracketed">二</hi>偷鍼<hi rend="bracketed">一</hi>余以爲背眥倶屬<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c020R09" type="column" n="R09">太陽經<hi rend="bracketed">一</hi>刺<hi rend="bracketed">レ</hi>背上乃所<hi rend="bracketed">三</hi>以泻<hi rend="bracketed">二</hi>太陽經<hi rend="bracketed">一</hi>也不<hi rend="bracketed">レ</hi>鍼<hi rend="bracketed">二</hi>眼</ab>
-<ab xml:id="c020L01" type="column" n="L01">眥<hi rend="bracketed">一</hi>而鍼<hi rend="bracketed">レ</hi>背偷鍼之義徴矣予有<hi rend="bracketed">レ</hi>其證而試<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c020L01" type="column" n="L01">眥<hi rend="bracketed">一</hi>而鍼<hi rend="bracketed">レ</hi>背偷鍼之義微矣予有<hi rend="bracketed">レ</hi>其證而試<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c020L02" type="column" n="L02">其治法<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>寸効矣是皆陰陽家之浮説欲<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c020L03" type="column" n="L03">爲<hi rend="bracketed">二</hi>真眼科<hi rend="bracketed">一</hi>則不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>從也</ab>
 <ab xml:id="c020L04" type="column" n="L04">草龍膽散</ab>
-<ab xml:id="c020L05" type="column" n="L05">龍胆　川芎　菝根　菊花　草决</ab>
+<ab xml:id="c020L05" type="column" n="L05">竜胆　川芎　<unclear>荻</unclear>根　菊花　草决</ab>
 <ab xml:id="c020L06" type="column" n="L06">梔子　大黄　痛甚者加酒或糖</ab>
 <ab xml:id="c020L07" type="column" n="L07">右水煎服之</ab>
-<ab xml:id="c020L08" type="column" n="L08">泻肝湯　在雲翳</ab>
-<ab xml:id="c020L09" type="label" n="L09">睫<hi rend="bracketed">シヨウ｜マツ</hi>毛<hi rend="bracketed">モウ｜ケ</hi>刺<hi rend="bracketed">シ｜サス</hi>珠<hi rend="bracketed">シユ｜メニ</hi>　十三</ab>
+<ab xml:id="c020L08" type="column" n="L08">泻肝湯　在雲瞖</ab>
+<ab xml:id="c020L09" type="label" n="L09">睫<hi rend="bracketed">シヨウ｜マツ</hi>毛<hi rend="bracketed">モウ｜ケ</hi>刺<hi rend="bracketed">シ｜ツク</hi>珠<hi rend="bracketed">シユ｜メニ</hi>　十三</ab>
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/20"/>
-<ab xml:id="c021R01" type="column" n="R01">睫毛翻<hi rend="bracketed">ヒルカヘル</hi><hi rend="bracketed">レ</hi>裡<hi rend="bracketed">ウラ</hi>面而刺<hi rend="bracketed">ツク</hi><hi rend="bracketed">レ</hi>眼中碍<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>渋腫睛<hi rend="bracketed">一</hi>經<hi rend="bracketed">レ</hi>日</ab>
-<ab xml:id="c021R02" type="column" n="R02">而漸々血凝而生<hi rend="bracketed">レ</hi>翳膜側<hi rend="bracketed">ソク｜カタ</hi>視<hi rend="bracketed">シテ</hi>而不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>正觀<hi rend="bracketed">一</hi>以<hi rend="bracketed">手</hi></ab>
-<ab xml:id="c021R03" type="column" n="R03">摩擦<hi rend="bracketed">レ</hi>之則倒睫<hi rend="bracketed">サカマツケ</hi>刺<hi rend="bracketed">ツク</hi><hi rend="bracketed">二</hi>眼中<hi rend="bracketed">一</hi>甚矣宜用<hi rend="bracketed">レ</hi>竹夾<hi rend="bracketed">ハサミ</hi>夾<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c021R04" type="column" n="R04">起<hi rend="bracketed">ヲコシ</hi>眼皮<hi rend="bracketed">カハ</hi><hi rend="bracketed">一</hi>露<hi rend="bracketed">レ</hi>睛使<hi rend="bracketed">レ</hi>睫<hi rend="bracketed">マツケ</hi>毛向<hi rend="bracketed">レ</hi>外夾<hi rend="bracketed">ハサミ</hi>起<hi rend="bracketed">ヲコシ</hi>法須<hi rend="bracketed">ヨロシクスヘシ</hi><hi rend="bracketed">レ</hi>刀</ab>
+<ab xml:id="c021R01" type="column" n="R01">睫毛翻<hi rend="bracketed">ヒルカヘル</hi><hi rend="bracketed">レ</hi>裡<hi rend="bracketed">面ノウラニ</hi>面而刺<hi rend="bracketed">ツク</hi><hi rend="bracketed">レ</hi>眼中碍<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>渋腫睛<hi rend="bracketed">一</hi>經<hi rend="bracketed">レ</hi>日</ab>
+<ab xml:id="c021R02" type="column" n="R02">而漸々血凝而生<hi rend="bracketed">レ</hi>瞖膜側<hi rend="bracketed">ソク｜カタ</hi>視<hi rend="bracketed">シ｜ハラニテ</hi>而不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>正<hi rend="bracketed">ヲモ</hi>觀<hi rend="bracketed">テニ見</hi><hi rend="bracketed">一</hi>以<hi rend="bracketed"><unclear>手</unclear></hi><hi rend="bracketed">テノメ｜<unclear>牛</unclear></hi></ab>
+<ab xml:id="c021R03" type="column" n="R03">摩擦<hi rend="bracketed">レ</hi>之則倒<hi rend="bracketed">二</hi>睫<hi rend="bracketed">マツケ</hi>刺<hi rend="bracketed">ツク</hi><hi rend="bracketed">二</hi>眼中<hi rend="bracketed">一</hi>甚矣宜<hi rend="bracketed">ク</hi>用<hi rend="bracketed">レ</hi>竹夾<hi rend="bracketed">ハサミ</hi>夾<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c021R04" type="column" n="R04">起<hi rend="bracketed">ヲコシ</hi>眼<hi rend="bracketed">メノ</hi>皮<hi rend="bracketed">カハ</hi><hi rend="bracketed">一</hi>露<hi rend="bracketed">レ</hi>睛使<hi rend="bracketed">レ</hi>睫<hi rend="bracketed">二マツ</hi>毛<hi rend="bracketed">ケ</hi>向<hi rend="bracketed">一レ</hi>外<hi rend="bracketed">ソトヲ</hi>夾<hi rend="bracketed">ハサミ</hi>起<hi rend="bracketed">ヲコシ</hi>法須<hi rend="bracketed">ヨロシク</hi>著<hi rend="bracketed">ツケテ</hi><hi rend="bracketed">レ</hi>刀</ab>
 <ab xml:id="c021R05" type="column" n="R05">急<hi rend="bracketed">ニ</hi>緊<hi rend="bracketed">二</hi>其肉<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>脱落者可<hi rend="bracketed">レ</hi>灸<hi rend="bracketed">二</hi>其肉上<hi rend="bracketed">一</hi>毎日二</ab>
-<ab xml:id="c021R06" type="column" n="R06">十壯与<hi rend="bracketed">二</hi>防風湯<hi rend="bracketed">一</hi>主之怪<hi rend="bracketed">カルキ</hi>症者洗肝湯主之</ab>
-<ab xml:id="c021R07" type="column" n="R07">則經<hi rend="bracketed">二</hi>十余日<hi rend="bracketed">一</hi>而竹夾自落而累年之痼<hi rend="bracketed">コ</hi>患<hi rend="bracketed">クワン</hi>如<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c021R06" type="column" n="R06">十壯与<hi rend="bracketed">二</hi>防風湯<hi rend="bracketed">一</hi>主之怪<hi rend="bracketed">カロキ</hi>症者洗肝湯主之</ab>
+<ab xml:id="c021R07" type="column" n="R07">則經<hi rend="bracketed">二</hi>十余日<hi rend="bracketed">一</hi>而竹夾自落而累年之痼<hi rend="bracketed">コ</hi>患<hi rend="bracketed">クハン</hi>如<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c021R08" type="column" n="R08">失而頓<hi rend="bracketed">ニ</hi>愈矣然其術不<hi rend="bracketed">レ</hi>口訣不<hi rend="bracketed">レ</hi>安<hi rend="bracketed">レ</hi>得焉若</ab>
-<ab xml:id="c021R09" type="column" n="R09">有<hi rend="bracketed">二</hi>其疤<hi rend="bracketed">アト</hi>痕<hi rend="bracketed">一</hi>者則傳<hi rend="bracketed">二</hi>白粉軽粉二味<hi rend="bracketed">一</hi>肉色一</ab>
-<ab xml:id="c021L01" type="column" n="L01">般而如<hi rend="bracketed">レ</hi>舊也後從<hi rend="bracketed">二</hi>翳膜之淺深<hi rend="bracketed">一</hi>而可治之有<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c021R09" type="column" n="R09">有<hi rend="bracketed">二</hi>其疤<hi rend="bracketed">ア</hi>痕<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>者則<unclear>傳</unclear><hi rend="bracketed">二</hi>白粉軽粉二味<hi rend="bracketed">一</hi>肉色一</ab>
+<ab xml:id="c021L01" type="column" n="L01">般而如<hi rend="bracketed">レ</hi>舊也後從<hi rend="bracketed">二</hi>瞖膜之淺深<hi rend="bracketed">一</hi>而可治之有<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c021L02" type="column" n="L02">胞瞼於血<hi rend="bracketed">一</hi>者放<hi rend="bracketed">レ</hi>之去<hi rend="bracketed">二</hi>於血<hi rend="bracketed">一</hi>而後行<hi rend="bracketed">二</hi>竹夾<hi rend="bracketed">一</hi>也支</ab>
-<ab xml:id="c021L03" type="column" n="L03">稟賊倒睫者命也不<hi rend="bracketed">レ</hi>曽<hi rend="bracketed">二</hi>此術<hi rend="bracketed">一</hi>而徒<hi rend="bracketed">イタツラニ</hi>服<hi rend="bracketed">二</hi>之<hi rend="bracketed">カ</hi></ab>
-<ab xml:id="c021L04" type="column" n="L04">藥劑<hi rend="bracketed">一</hi>施<hi rend="bracketed">二</hi>之鍼灸<hi rend="bracketed">一</hi>或用<hi rend="bracketed">レ</hi>鑷<hi rend="bracketed">ケヌキ</hi>以<hi rend="bracketed">二</hi>去<hi rend="bracketed">一</hi>倒<hi rend="bracketed">カヘリ</hi>毛<hi rend="bracketed">一</hi>是援<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c021L05" type="column" n="L05">草<hi rend="bracketed">ヲ</hi>春園<hi rend="bracketed">一</hi>也豈<hi rend="bracketed">二</hi>盡乎<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>思之甚矣悉皆至<hi rend="bracketed">レ</hi>盲<hi rend="bracketed">ウシナフ</hi></ab>
-<ab xml:id="c021L06" type="column" n="L06">明矣不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>明<hi rend="bracketed">二</hi>於術<hi rend="bracketed">一</hi>也又豈非<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>用<hi rend="bracketed">ル</hi><hi rend="bracketed">レ</hi>竹夾</ab>
+<ab xml:id="c021L03" type="column" n="L03">稟賊倒睫者命也不<hi rend="bracketed">レ</hi><unclear>諳</unclear><hi rend="bracketed">二</hi>此術<hi rend="bracketed">一</hi>而徒<hi rend="bracketed">イタツラニ</hi>服<hi rend="bracketed">二</hi>之<hi rend="bracketed">カ</hi></ab>
+<ab xml:id="c021L04" type="column" n="L04">藥劑<hi rend="bracketed">一</hi>施<hi rend="bracketed">二</hi>之鍼灸<hi rend="bracketed">一</hi>或用<hi rend="bracketed">レ</hi>鑷<hi rend="bracketed">ケヌキ</hi>々<hi rend="bracketed">ヌキ｜二</hi>去<hi rend="bracketed">一</hi>倒<hi rend="bracketed">カヘラ</hi>毛<hi rend="bracketed">ケ｜一</hi>是拔<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c021L05" type="column" n="L05">草<hi rend="bracketed">ヲ</hi>春園<hi rend="bracketed">ニ｜一</hi>也豈<hi rend="bracketed">二</hi>盡乎<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>思之甚矣悉皆至<hi rend="bracketed">レ</hi><unclear>喪</unclear><hi rend="bracketed">ウシナフ</hi></ab>
+<ab xml:id="c021L06" type="column" n="L06">明矣不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>明<hi rend="bracketed">二</hi>於術<hi rend="bracketed">一</hi>也又豈<hi rend="bracketed">二</hi>非<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>用<hi rend="bracketed">ル<unclear>ヲ</unclear></hi><hi rend="bracketed">レ</hi>竹夾</ab>
 <ab xml:id="c021L07" type="column" n="L07">間<hi rend="bracketed">ニハ</hi>有<hi rend="bracketed">レ</hi>之學者可<hi rend="bracketed">レ</hi>祥<hi rend="bracketed">二</hi>審證<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c021L08" type="column" n="L08">洗肝湯　在赤肉翳</ab>
+<ab xml:id="c021L08" type="column" n="L08">洗肝湯　在赤肉瞖</ab>
 <ab xml:id="c021L09" type="column" n="L09">防風湯　在青盲内障</ab>
 <pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/21"/>
-<ab xml:id="c022R01" type="label" n="R01">暴<hi rend="bracketed">ニハ</hi>發<hi rend="bracketed">カニ</hi>生翳　十四</ab>
-<ab xml:id="c022R02" type="column" n="R02">暴然黑睛生<hi rend="bracketed">レ</hi>白翳白<hi rend="bracketed">シラ</hi>仁紅赤腫痛漸</ab>
+<ab xml:id="c022R01" type="label" n="R01">暴<hi rend="bracketed">ニハ</hi>發<hi rend="bracketed">カニ</hi>生瞖　十四</ab>
+<ab xml:id="c022R02" type="column" n="R02">暴然黒睛生<hi rend="bracketed">レ</hi>白瞖白<hi rend="bracketed">シラタ</hi>仁紅赤腫痛漸</ab>
 <ab xml:id="c022R03" type="column" n="R03">漸成長而疼痛難<hi rend="bracketed">レ</hi>當<hi rend="bracketed">惡</hi>寒發熱頭<hi rend="bracketed">痛</hi>涙出<hi rend="bracketed">テ</hi>如<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c022R04" type="column" n="R04">湯<hi rend="bracketed">ユノ</hi>又此證别<hi rend="bracketed">二</hi>生<hi rend="bracketed">二</hi>月輪翳<hi rend="bracketed">一</hi>而至<hi rend="bracketed">レ</hi>白盲<hi rend="bracketed">カスミニ</hi>爲<hi rend="bracketed">コト</hi>一欲<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c022R04" type="column" n="R04">湯<hi rend="bracketed">ユノ</hi>又此證别<hi rend="bracketed">二</hi>生<hi rend="bracketed">二レ</hi>月輪瞖<hi rend="bracketed">一</hi>而至<hi rend="bracketed">レ</hi>白瞖<hi rend="bracketed">ニ｜ク<unclear>モ</unclear>リモノ</hi>爲<hi rend="bracketed">シト<unclear>タ</unclear>ニ</hi>一欲</ab>
 <ab xml:id="c022R05" type="column" n="R05">及<hi rend="bracketed">二</hi>盲瞽<hi rend="bracketed">一</hi>者其急変<hi rend="bracketed">ヘン</hi>如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">レ</hi>掌大青竜湯麻黄</ab>
 <ab xml:id="c022R06" type="column" n="R06">湯葛根湯主之服之濕々汗出者可<hi rend="bracketed">レ</hi>免<hi rend="bracketed">二</hi>爲</ab>
-<ab xml:id="c022R07" type="column" n="R07">盲<hi rend="bracketed">ナル</hi>人<hi rend="bracketed">一</hi>也甚而不<hi rend="bracketed">レ</hi>治者風防湯大黄硝石湯主</ab>
+<ab xml:id="c022R07" type="column" n="R07">盲<hi rend="bracketed">ナルヲ</hi>人<hi rend="bracketed">一</hi>也甚而不<hi rend="bracketed">レ</hi>治者風防湯大黄硝石湯主</ab>
 <ab xml:id="c022R08" type="column" n="R08">之劇者兼<hi rend="bracketed">二</hi>用紫円<hi rend="bracketed">一</hi>屢下<hi rend="bracketed">レ</hi>之効<hi rend="bracketed">アリ</hi>此證最<hi rend="bracketed">トモ</hi>急</ab>
 <ab xml:id="c022R09" type="column" n="R09">変證不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>測也世醫不<hi rend="bracketed">レ</hi>識<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">二</hi>急證<hi rend="bracketed">一</hi>而失<hi rend="bracketed">レ</hi>治</ab>
 <ab xml:id="c022L01" type="column" n="L01">法不<hi rend="bracketed">レ</hi>時盲瞽定矣世所<hi rend="bracketed">レ</hi>謂<hi rend="bracketed">二</hi>風眼<hi rend="bracketed">一</hi>者是證也</ab>
-<ab xml:id="c022L02" type="column" n="L02">此證縱<hi rend="bracketed">タトヒ</hi>有<hi rend="bracketed">トモ</hi><hi rend="bracketed">二</hi>於血<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>開<hi rend="bracketed">キリ</hi>洗<hi rend="bracketed">ハラフ</hi>之也</ab>
-<ab xml:id="c022L03" type="column" n="L03">患<hi rend="bracketed">二</hi>痳<hi rend="bracketed">リン</hi>疾<hi rend="bracketed">シツ</hi>帶下<hi rend="bracketed">一</hi>者忽然<hi rend="bracketed">ト</hi>疾<hi rend="bracketed">ヤミ</hi>帶下愈<hi rend="bracketed">ヘ</hi>毒氣上<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c022L02" type="column" n="L02">此證縱<hi rend="bracketed">タトヒ</hi>有<hi rend="bracketed">トモ</hi><hi rend="bracketed">二</hi>於血<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi><unclear>剪</unclear><hi rend="bracketed"><unclear>ト</unclear>ン｜キリ</hi>洗<hi rend="bracketed">ハラフ｜<unclear>カラス</unclear></hi><hi rend="bracketed">二</hi>之也</ab>
+<ab xml:id="c022L03" type="column" n="L03">患<hi rend="bracketed">二</hi>痳<hi rend="bracketed">リン</hi>疾<hi rend="bracketed">シツ</hi>帶下<hi rend="bracketed">一</hi>者忽然<hi rend="bracketed">トメ</hi>疾<hi rend="bracketed">ヤミ</hi>帶下愈<hi rend="bracketed">ヘ</hi>毒氣上<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c022L04" type="column" n="L04">攻眼中<hi rend="bracketed">一</hi>而患<hi rend="bracketed">二</hi>此症<hi rend="bracketed">一</hi>者大急症也朝<hi rend="bracketed">アシタニ</hi>發<hi rend="bracketed">シ</hi>夕<hi rend="bracketed">ニ</hi>盲</ab>
 <ab xml:id="c022L05" type="column" n="L05">夕<hi rend="bracketed">ニ</hi>發<hi rend="bracketed">シ</hi>朝<hi rend="bracketed">ニ</hi>瞽<hi rend="bracketed">コス</hi>謹不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>怠<hi rend="bracketed">レ</hi>治此一證不<hi rend="bracketed">レ</hi>用<hi rend="bracketed">二</hi>發汗</ab>
-<ab xml:id="c022L06" type="column" n="L06">劑<hi rend="bracketed">一</hi>但<hi rend="bracketed">タ</hi>一<hi rend="bracketed">レ</hi>下<hi rend="bracketed">クタシヲ</hi>而已矣<hi rend="bracketed">大黄野薔薇根湯主之</hi></ab>
+<ab xml:id="c022L06" type="column" n="L06">劑<hi rend="bracketed">一</hi>但<hi rend="bracketed">メ</hi>一<hi rend="bracketed">レ</hi>下<hi rend="bracketed">クタシヲ</hi>而已矣　<hi rend="bracketed">大黄野薔薇<unclear>根</unclear>湯主之</hi></ab>
 <ab xml:id="c022L07" type="column" n="L07">麻黄湯</ab>
 <ab xml:id="c022L08" type="column" n="L08">麻黄　桂枝　甘草　杏仁</ab>
 <ab xml:id="c022L09" type="column" n="L09">大青龍湯</ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/22"/>
-<ab xml:id="c023R01" type="column" n="R01">麻黄　<unclear>桂</unclear>支　甘草　杏仁　生姜</ab>
+<ab xml:id="c023R01" type="column" n="R01">麻黄　圭<unclear>支</unclear>支　甘草　杏仁　生姜</ab>
 <ab xml:id="c023R02" type="column" n="R02">大棗　石膏</ab>
 <ab xml:id="c023R03" type="column" n="R03">葛根湯</ab>
 <ab xml:id="c023R04" type="column" n="R04">葛根　麻黄　生姜　甘草　芍藥</ab>
@@ -361,85 +361,85 @@
 <ab xml:id="c023R06" type="column" n="R06">右三方水煎服之</ab>
 <ab xml:id="c023R07" type="column" n="R07">大黄消石湯</ab>
 <ab xml:id="c023R08" type="column" n="R08">防風湯　二　在青盲</ab>
-<ab xml:id="c023R09" type="label" n="R09">黑翳　十五</ab>
-<ab xml:id="c023L01" type="column" n="L01">赤渋腫痛難<hi rend="bracketed">レ</hi>開疼痛甚<hi rend="bracketed">シ</hi>烏睛<hi rend="bracketed">ト</hi>与瞳人<hi rend="bracketed">ト</hi>之</ab>
-<ab xml:id="c023L02" type="column" n="L02">間綻<hi rend="bracketed">ホコロヒ</hi>壞<hi rend="bracketed">ヤフレテ</hi>而生<hi rend="bracketed">レ</hi>黑翳其形如<hi rend="bracketed">レ</hi>蟹<hi rend="bracketed">カイ｜カニ</hi>睛大<hi rend="bracketed">ナル</hi>者如<hi rend="bracketed">レ</hi>黑豆漸</ab>
-<ab xml:id="c023L03" type="column" n="L03">漸吐<hi rend="bracketed">ト</hi><hi rend="bracketed">二</hi>出<hi rend="bracketed">シ</hi>精<hi rend="bracketed">メノタマノ</hi>水<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>時盲瞽定<hi rend="bracketed">ル</hi>矣急防風湯</ab>
+<ab xml:id="c023R09" type="label" n="R09">黒瞖　十五</ab>
+<ab xml:id="c023L01" type="column" n="L01">赤渋腫痛難<hi rend="bracketed">レ</hi>開疼痛甚<hi rend="bracketed">シリ</hi>烏睛<hi rend="bracketed">ト</hi>与瞳人<hi rend="bracketed">ト</hi>之</ab>
+<ab xml:id="c023L02" type="column" n="L02">間綻<hi rend="bracketed">ホコロヒ</hi>壊<hi rend="bracketed">ヤフレテ</hi>而生<hi rend="bracketed">レ</hi>黒瞖其形如<hi rend="bracketed">レ</hi>蟹<hi rend="bracketed">カイ｜カラ</hi>睛<hi rend="bracketed">ノ</hi>大<hi rend="bracketed">ナル者</hi>如<hi rend="bracketed">レ</hi>黒豆漸</ab>
+<ab xml:id="c023L03" type="column" n="L03">漸吐<hi rend="bracketed">ト</hi><hi rend="bracketed">二</hi>出<hi rend="bracketed">メ</hi>精<hi rend="bracketed"><unclear>イノメメキヲ</unclear></hi>水<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>時盲瞽定<hi rend="bracketed"><unclear>ニ</unclear>ル</hi>矣急防風湯</ab>
 <ab xml:id="c023L04" type="column" n="L04">大黄硝石湯主之甚者紫円下<hi rend="bracketed">レ</hi>之又時々</ab>
-<ab xml:id="c023L05" type="column" n="L05">刺<hi rend="bracketed">サシ</hi><hi rend="bracketed">二</hi>黑翳<hi rend="bracketed">エイ｜カスミ</hi><hi rend="bracketed">一</hi>而出<hi rend="bracketed">二</hi>惡水<hi rend="bracketed">一</hi>可也其法用<hi rend="bracketed">二</hi>小鋒<hi rend="bracketed">ホウ｜サキ</hi>鍼<hi rend="bracketed">一</hi>横<hi rend="bracketed">ニ</hi>穿<hi rend="bracketed">ウカチ</hi></ab>
-<ab xml:id="c023L06" type="column" n="L06">破<hi rend="bracketed">ヤフル</hi>其黑翳<hi rend="bracketed">一</hi>以<hi rend="bracketed">二</hi>惡水去<hi rend="bracketed">リ</hi>盡<hi rend="bracketed">キ</hi>黑翳退<hi rend="bracketed">ヲ</hi><hi rend="bracketed">一</hi>爲<hi rend="bracketed">レ</hi>度然日<hi rend="bracketed">ヒニ</hi></ab>
-<ab xml:id="c023L07" type="column" n="L07">二不<hi rend="bracketed">レ</hi>刺<hi rend="bracketed">レ</hi>之此證雖<hi rend="bracketed">レ</hi>治瞳人或細<hi rend="bracketed">イ｜ホソク</hi>或小<hi rend="bracketed">チイサク</hi>或如<hi rend="bracketed">二</hi>猫<hi rend="bracketed">ネコ</hi></ab>
-<ab xml:id="c023L08" type="column" n="L08">眼<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>正圓<hi rend="bracketed">タヽシクマロカラズ</hi>也</ab>
+<ab xml:id="c023L05" type="column" n="L05">刺<hi rend="bracketed">サシ</hi><hi rend="bracketed">二</hi>黒瞖<hi rend="bracketed">エイ｜ク<unclear>モ</unclear>リモノ</hi><hi rend="bracketed">一</hi>而出<hi rend="bracketed">二</hi>惡水<hi rend="bracketed">一</hi>可也其法用<hi rend="bracketed">二</hi>小鋒<hi rend="bracketed">ホウ｜サキノ</hi>鍼<hi rend="bracketed">一</hi>横<hi rend="bracketed">ニ</hi>穿<hi rend="bracketed">ウカチ</hi></ab>
+<ab xml:id="c023L06" type="column" n="L06">破<hi rend="bracketed">ヤフル</hi>其黒瞖<hi rend="bracketed">一</hi>以<hi rend="bracketed">二</hi>惡水去<hi rend="bracketed">リ</hi>盡<hi rend="bracketed">キ</hi>黒瞖退<hi rend="bracketed">一</hi><hi rend="bracketed">ヲ</hi>爲<hi rend="bracketed">レ</hi>度然日<hi rend="bracketed">ヒニ</hi></ab>
+<ab xml:id="c023L07" type="column" n="L07">二不<hi rend="bracketed">レ</hi>刺<hi rend="bracketed">レ</hi>之此證雖<hi rend="bracketed">レ</hi>治瞳人或細<hi rend="bracketed">イ｜ホソク</hi>或少<hi rend="bracketed">チイサク</hi>或如<hi rend="bracketed">二</hi>猫<hi rend="bracketed">ネコノ</hi></ab>
+<ab xml:id="c023L08" type="column" n="L08">眼<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>正圓<hi rend="bracketed">タヽシ<unclear>マ</unclear>ロカラス</hi>也</ab>
 <ab xml:id="c023L09" type="column" n="L09">防風湯　大黄硝石湯　在青盲</ab>
 <pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/23"/>
 <ab xml:id="c024R01" type="label" n="R01">熱病後患眼　十六</ab>
-<ab xml:id="c024R02" type="column" n="R02">熱病全<hi rend="bracketed">ク</hi>愈<hi rend="bracketed">テ</hi>後經<hi rend="bracketed">二</hi>數日<hi rend="bracketed">一</hi>忽然眼中紅赤渋痛<hi rend="bracketed">ニ</hi>然</ab>
-<ab xml:id="c024R03" type="column" n="R03">無<hi rend="bracketed">レ</hi>翳膜疼痛不<hi rend="bracketed">レ</hi>甚但見<hi rend="bracketed">レ</hi>物朧々如<hi rend="bracketed">二</hi>雲霧中<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c024R04" type="column" n="R04">不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>人物<hi rend="bracketed">一</hi>甚者瞽而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見也或黑花</ab>
+<ab xml:id="c024R02" type="column" n="R02">熱病全<hi rend="bracketed">ク</hi>愈<hi rend="bracketed">テ</hi>後經<hi rend="bracketed">二</hi>數日<hi rend="bracketed">一</hi>忽然眼中紅赤渋<hi rend="bracketed">リ</hi>痛<hi rend="bracketed">ミ</hi>然</ab>
+<ab xml:id="c024R03" type="column" n="R03">無<hi rend="bracketed">レ</hi>瞖膜疼痛不<hi rend="bracketed">レ</hi>甚但見<hi rend="bracketed">レ</hi>物<unclear>朧</unclear>々如<hi rend="bracketed">二</hi>雲霧中<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c024R04" type="column" n="R04">不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>人物<hi rend="bracketed">一</hi>甚者瞽而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見也或黒花</ab>
 <ab xml:id="c024R05" type="column" n="R05">散乱者怪者洗肝散重者防風湯是證雖<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c024R06" type="column" n="R06">卒<hi rend="bracketed">ハ</hi>治<hi rend="bracketed">シ</hi>赤渋退<hi rend="bracketed">ト</hi>然黑花散乱或矇々如<hi rend="bracketed">二</hi>雲霧之</ab>
-<ab xml:id="c024R07" type="column" n="R07">證<hi rend="bracketed">一</hi>在焉而急<hi rend="bracketed">ニ</hi>難<hi rend="bracketed">レ</hi>治者也猪苓湯之類主之緩</ab>
-<ab xml:id="c024R08" type="column" n="R08">緩可<hi rend="bracketed">レ</hi>治之也</ab>
-<ab xml:id="c024R09" type="column" n="R09">又不<hi rend="bracketed">二</hi>赤渋腫痛<hi rend="bracketed">一</hi>但矇々不<hi rend="bracketed">レ</hi>明或黑花散乱者</ab>
+<ab xml:id="c024R06" type="column" n="R06"><unclear>午</unclear><hi rend="bracketed">ハ</hi>治<hi rend="bracketed">シ</hi>赤渋退<hi rend="bracketed">一</hi><hi rend="bracketed">ト</hi>然黒花散乱或朦々如<hi rend="bracketed">二</hi>雲霧之</ab>
+<ab xml:id="c024R07" type="column" n="R07">證<hi rend="bracketed">一</hi><unclear>在焉</unclear>而急<hi rend="bracketed">ニ</hi>難<hi rend="bracketed">レ</hi>治者也猪苓湯之類主之緩<hi rend="bracketed"><unclear>ク</unclear></hi></ab>
+<ab xml:id="c024R08" type="column" n="R08">緩可<hi rend="bracketed">レ</hi>治<hi rend="bracketed"><unclear>レ</unclear></hi>之也</ab>
+<ab xml:id="c024R09" type="column" n="R09">又不<hi rend="bracketed">二</hi>赤渋腫痛<hi rend="bracketed">一</hi>但朦々不<hi rend="bracketed">レ</hi>明或黒花散乱者</ab>
 <ab xml:id="c024L01" type="column" n="L01">猪苓湯防風湯洗肝散六味泻心湯之類</ab>
-<ab xml:id="c024L02" type="column" n="L02">詳<hi rend="bracketed">二</hi>證<hi rend="bracketed">ノ</hi>淺<hi rend="bracketed">セン</hi>深<hi rend="bracketed">シン</hi>怪重<hi rend="bracketed">ヲ</hi><hi rend="bracketed">一</hi>而可<hi rend="bracketed">レ</hi>用<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c024L03" type="column" n="L03">又有<hi rend="bracketed">二</hi>生月翳<hi rend="bracketed">一</hi>者翳及<hi rend="bracketed">二</hi>半月以上<hi rend="bracketed">一</hi>者尤劇證也</ab>
+<ab xml:id="c024L02" type="column" n="L02">詳<hi rend="bracketed">二</hi>證<hi rend="bracketed">ノ</hi>浅<hi rend="bracketed"><unclear>ン</unclear></hi>深<hi rend="bracketed">シン</hi>怪重<hi rend="bracketed">一</hi><hi rend="bracketed">ヲ</hi>而可<hi rend="bracketed">レ</hi>用<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c024L03" type="column" n="L03">又有<hi rend="bracketed">二</hi>生月瞖<hi rend="bracketed">一</hi>者瞖及<hi rend="bracketed">二</hi>半月以上<hi rend="bracketed">一</hi>者尤劇證也</ab>
 <ab xml:id="c024L04" type="column" n="L04">大黄硝石湯主<hi rend="bracketed">レ</hi>之或防風湯旣欲<hi rend="bracketed">レ</hi>瞽者紫円</ab>
 <ab xml:id="c024L05" type="column" n="L05">下之</ab>
-<ab xml:id="c024L06" type="column" n="L06">是證有下熱病後直<hi rend="bracketed">ニ</hi>發者<hi rend="bracketed">上</hi>有下經<hi rend="bracketed">二</hi>一月二月<hi rend="bracketed">一</hi>發者<hi rend="bracketed">上</hi>有<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c024L07" type="column" n="L07">一年二年發者<hi rend="bracketed">一</hi>隨<hi rend="bracketed">レ</hi>證治<hi rend="bracketed">レ</hi>之長仲景之治法也</ab>
+<ab xml:id="c024L06" type="column" n="L06">是證有<hi rend="bracketed"><unclear>下</unclear></hi>熱病後直<hi rend="bracketed">ニ</hi>發者<hi rend="bracketed">上</hi>有<hi rend="bracketed">下</hi>經<hi rend="bracketed">二</hi>一月二月<hi rend="bracketed">一</hi>發者<hi rend="bracketed">上</hi>有<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c024L07" type="column" n="L07">一年二年發者<hi rend="bracketed">一</hi>隨<hi rend="bracketed">レ</hi>證治<hi rend="bracketed">レ</hi>之長中景之治法也</ab>
 <ab xml:id="c024L08" type="column" n="L08">是證後変<hi rend="bracketed">二</hi>白内障<hi rend="bracketed">一</hi>者金鍼術治<hi rend="bracketed">レ</hi>之</ab>
 <ab xml:id="c024L09" type="column" n="L09">防風湯　六味泻心湯　在青盲</ab>
 <pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/24"/>
-<ab xml:id="c025R01" type="column" n="R01">洗肝湯　在肉翳　大黄硝石湯　在月輪</ab>
-<ab xml:id="c025R02" type="column" n="R02">猪苓湯　在白膜内障</ab>
-<ab xml:id="c025R03" type="label" n="R03">涙<hi rend="bracketed">ルイ｜ナミダ</hi>膿<hi rend="bracketed">ノウ｜ウミ</hi>眼　十七</ab>
-<ab xml:id="c025R04" type="column" n="R04">眼中流<hi rend="bracketed">二</hi>出涙涕<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>止外無<hi rend="bracketed">二</hi>他證<hi rend="bracketed">一</hi>者是證</ab>
-<ab xml:id="c025R05" type="column" n="R05">新<hi rend="bracketed">ニ</hi>發者易<hi rend="bracketed">レ</hi>治也累日累年出<hi rend="bracketed">二</hi>流涙涕<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c025R06" type="column" n="R06">止<hi rend="bracketed">ヤミ</hi>漸々四圍腐爛者雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>害然亦<hi rend="bracketed">タ</hi>難治症</ab>
+<ab xml:id="c025R01" type="column" n="R01">洗肝湯　在肉瞖　大黄硝石湯　在月輪</ab>
+<ab xml:id="c025R02" type="column" n="R02">猪苓湯　在白膿内障</ab>
+<ab xml:id="c025R03" type="label" n="R03">涙<hi rend="bracketed">ルイ｜ナミタ</hi>膿<hi rend="bracketed">ノウ｜ウミ</hi>眼　十七</ab>
+<ab xml:id="c025R04" type="column" n="R04">眼中流<hi rend="bracketed">二</hi>出涙<unclear>涕</unclear><hi rend="bracketed"><unclear>ウミ</unclear>一</hi>而不<hi rend="bracketed">レ</hi>止外無<hi rend="bracketed">二</hi>他證<hi rend="bracketed">一</hi>者是證</ab>
+<ab xml:id="c025R05" type="column" n="R05">新<hi rend="bracketed">ニ</hi>發者易<hi rend="bracketed">レ</hi>治也累日累年出<hi rend="bracketed">二</hi>流涙<unclear>涕</unclear><hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06">止<hi rend="bracketed">ヤミ</hi>漸々四圍腐爛者雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>害然亦<hi rend="bracketed">メ</hi>難治症</ab>
 <ab xml:id="c025R07" type="column" n="R07">也解毒湯主<hi rend="bracketed">レ</hi>之洗肝散主<hi rend="bracketed">レ</hi>之防風湯主<hi rend="bracketed">レ</hi>之</ab>
 <ab xml:id="c025R08" type="column" n="R08">又有<hi rend="bracketed">二</hi>痘後是證<hi rend="bracketed">一</hi>五六十日之内易<hi rend="bracketed">レ</hi>治過<hi rend="bracketed">レハ</hi><hi rend="bracketed">二</hi>百余日<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c025R09" type="column" n="R09">者難<hi rend="bracketed">レ</hi>治痘毒塞<hi rend="bracketed">フサキ</hi><hi rend="bracketed">二</hi>涙道<hi rend="bracketed">一</hi>故也終身不<hi rend="bracketed">レ</hi>治者間</ab>
 <ab xml:id="c025L01" type="column" n="L01">有<hi rend="bracketed">レ</hi>之是證治法同</ab>
 <ab xml:id="c025L02" type="column" n="L02">依<hi rend="bracketed">二</hi>胎毒<hi rend="bracketed">一</hi>患<hi rend="bracketed">二</hi>此症<hi rend="bracketed">一</hi>者有<hi rend="bracketed">レ</hi>之同證故治又同</ab>
 <ab xml:id="c025L03" type="column" n="L03">是涙膿之證雖<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治其功少也又雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治自</ab>
-<ab xml:id="c025L04" type="column" n="L04">然愈者<hi rend="bracketed">有</hi><hi rend="bracketed">レ</hi>之又雖<hi rend="bracketed">二</hi>終身不<hi rend="bracketed">レ</hi>治膿涙而已而無<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c025L05" type="column" n="L05">大患<hi rend="bracketed">クワン</hi><hi rend="bracketed">一</hi>者也　洗肝散　在肉翳</ab>
+<ab xml:id="c025L04" type="column" n="L04">然愈者<hi rend="bracketed">有</hi><hi rend="bracketed">レ</hi>之又雖<hi rend="bracketed">二</hi>終身不<hi rend="bracketed">レ</hi>治<hi rend="bracketed">一</hi>膿涙而已而無<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c025L05" type="column" n="L05">大患<hi rend="bracketed">クハン</hi><hi rend="bracketed">一</hi>者也　洗肝散　在肉瞖</ab>
 <ab xml:id="c025L06" type="column" n="L06">解毒湯</ab>
 <ab xml:id="c025L07" type="column" n="L07">木通　大黄　忍冬　川芎　土茯</ab>
 <ab xml:id="c025L08" type="column" n="L08">茯苓　車前</ab>
-<ab xml:id="c025L09" type="column" n="L09">胞瞼腐爛　十八</ab>
+<ab xml:id="c025L09" type="column" n="L09">胞瞼腐爛<hi rend="bracketed">血｜チメノ<unclear>丁</unclear>也</hi>　十八</ab>
 <pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/25"/>
-<ab xml:id="c026R01" type="column" n="R01">胞瞼濕爛眵<hi rend="bracketed">シ</hi>涙<hi rend="bracketed">ルイ</hi>含<hi rend="bracketed">二</hi>粘四眥<hi rend="bracketed">メノフチ</hi><hi rend="bracketed">一</hi>夜睡<hi rend="bracketed">ネムレハ</hi>上下胞瞼膠</ab>
+<ab xml:id="c026R01" type="column" n="R01">胞瞼濕<hi rend="bracketed"><unclear>シ</unclear>メ</hi>爛<hi rend="bracketed">レ</hi>眵<hi rend="bracketed">シ｜<unclear>メ</unclear></hi>涙<hi rend="bracketed">ルイ｜ヲ二</hi>合<hi rend="bracketed">二</hi>粘四眥<hi rend="bracketed">メノフチ</hi><hi rend="bracketed">一</hi>夜睡<hi rend="bracketed">ネムレハ</hi>上下胞瞼膠</ab>
 <ab xml:id="c026R02" type="column" n="R02">凝<hi rend="bracketed">トメ</hi>粘緊血滯<hi rend="bracketed">テ</hi>不<hi rend="bracketed">レ</hi>散者大黄當帰湯或八正</ab>
-<ab xml:id="c026R03" type="column" n="R03">散或解毒湯主<hi rend="bracketed">レ</hi>之久而漸々生<hi rend="bracketed">二</hi>翳膜朦眛<hi rend="bracketed">ウスカスミ</hi></ab>
+<ab xml:id="c026R03" type="column" n="R03">散或解毒湯主<hi rend="bracketed">レ</hi>之久而漸々生<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>曚<hi rend="bracketed">ウスカスミ</hi>昧</ab>
 <ab xml:id="c026R04" type="column" n="R04">而不<hi rend="bracketed">レ</hi>明者泻肝散主<hi rend="bracketed">レ</hi>之甚者紫円下之此證</ab>
-<ab xml:id="c026R05" type="column" n="R05">發<hi rend="bracketed">ワツ</hi>歇<hi rend="bracketed">ケツ</hi>無<hi rend="bracketed">レ</hi>時或治而當<hi rend="bracketed">二</hi>其年月日<hi rend="bracketed">一</hi>而發或依<hi rend="bracketed">二</hi>夜</ab>
+<ab xml:id="c026R05" type="column" n="R05">發<hi rend="bracketed">ヲ<unclear>コリ</unclear></hi>歇<hi rend="bracketed">ヤミ</hi>無<hi rend="bracketed">レ</hi>時或治而當<hi rend="bracketed">二</hi>其年月日<hi rend="bracketed">一</hi>而發或依<hi rend="bracketed">二</hi>夜</ab>
 <ab xml:id="c026R06" type="column" n="R06">學雕<hi rend="bracketed">ホリモノ</hi>鏤<hi rend="bracketed">一</hi>而發或平生腐爛而無<hi rend="bracketed">二</hi>治時<hi rend="bracketed">一</hi>而引<hi rend="bracketed">二</hi>久</ab>
 <ab xml:id="c026R07" type="column" n="R07">年<hi rend="bracketed">一</hi>者難治之症也雖<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治其功少也雖<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c026R08" type="column" n="R08">治法然終身無<hi rend="bracketed">レ</hi>害者有<hi rend="bracketed">レ</hi>之新發者易<hi rend="bracketed">レ</hi>治經<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c026R09" type="column" n="R09">久<hi rend="bracketed">シキ</hi>年日<hi rend="bracketed">一</hi>者難<hi rend="bracketed">レ</hi>治</ab>
-<ab xml:id="c026L01" type="column" n="L01">此症胞瞼内温<hi rend="bracketed">ウン</hi><hi rend="bracketed">二</hi>蓄<hi rend="bracketed">チク</hi>瘀血<hi rend="bracketed">一</hi>而連片跎<hi rend="bracketed">コウ</hi>蹉<hi rend="bracketed">トウ</hi>高<hi rend="bracketed">ク</hi>或</ab>
-<ab xml:id="c026L02" type="column" n="L02">生<hi rend="bracketed">レ</hi>粟瘡粒々如<hi rend="bracketed">二</hi>金砂<hi rend="bracketed">一</hi>擦摩<hi rend="bracketed">シ</hi>低不<hi rend="bracketed">レ</hi>平者頻<hi rend="bracketed">ニ</hi>宜<hi rend="bracketed">二</hi>放</ab>
-<ab xml:id="c026L03" type="column" n="L03">血<hi rend="bracketed">一</hi>之雖<hi rend="bracketed">二</hi>粟瘡之證無<hi rend="bracketed">レ</hi>之然瘀血凝滞<hi rend="bracketed">コホリ</hi>而不<hi rend="bracketed">レ</hi>散者</ab>
-<ab xml:id="c026L04" type="column" n="L04">皆宜<hi rend="bracketed">レ</hi>放血<hi rend="bracketed">レ</hi>之於血退則證諸<hi rend="bracketed">下｜上</hi>從<hi rend="bracketed">レ</hi>之愈矣如<hi rend="bracketed">二</hi>軍</ab>
+<ab xml:id="c026R09" type="column" n="R09">久<hi rend="bracketed">シク</hi>年日<hi rend="bracketed">一</hi>者難<hi rend="bracketed">レ</hi>治</ab>
+<ab xml:id="c026L01" type="column" n="L01">此症胞瞼内<hi rend="bracketed">ニ</hi>温<hi rend="bracketed">ウン｜<unclear>タ</unclear>二</hi>畜<hi rend="bracketed">チク｜クハヘテ</hi>瘀血<hi rend="bracketed">一</hi>而連片<unclear>趷</unclear><hi rend="bracketed">コツ</hi><unclear>跲</unclear><hi rend="bracketed">トウメ</hi>高<hi rend="bracketed">ク</hi>或</ab>
+<ab xml:id="c026L02" type="column" n="L02">生<hi rend="bracketed">レ</hi>粟瘡粒々如<hi rend="bracketed">二</hi>金砂<hi rend="bracketed">一</hi><unclear>瘰</unclear><hi rend="bracketed">メウ</hi>低<hi rend="bracketed">キ</hi>不<hi rend="bracketed">レ</hi>平者頻<hi rend="bracketed">ニ</hi>宜<hi rend="bracketed">二</hi>放</ab>
+<ab xml:id="c026L03" type="column" n="L03">血<hi rend="bracketed">一</hi>之雖<hi rend="bracketed">二</hi>粟瘡之證無<hi rend="bracketed">レ一</hi>之然瘀血凝<hi rend="bracketed">ト<unclear>ヾ</unclear></hi>滯<hi rend="bracketed">コホリ</hi>而不<hi rend="bracketed">レ</hi>散者</ab>
+<ab xml:id="c026L04" type="column" n="L04">皆宜<hi rend="bracketed">レ</hi>放血<hi rend="bracketed">レ</hi>之於血退則證<hi rend="bracketed">下</hi>諸<hi rend="bracketed">上</hi>從<hi rend="bracketed">レ</hi>之愈矣如<hi rend="bracketed">二</hi>軍</ab>
 <ab xml:id="c026L05" type="column" n="L05">將見<hi rend="bracketed">レ</hi>討諸卒散乱<hi rend="bracketed">一</hi>矣世醫偏<hi rend="bracketed">ニ</hi>從<hi rend="bracketed">テ</hi><hi rend="bracketed">二</hi>己<hi rend="bracketed">カ</hi>見<hi rend="bracketed">一</hi>而</ab>
-<ab xml:id="c026L06" type="column" n="L06">不<hi rend="bracketed">レ</hi>行<hi rend="bracketed">二</hi>此術<hi rend="bracketed">一</hi>故変證蜂<hi rend="bracketed">ハチノ</hi>如<hi rend="bracketed">キニ</hi>起而其目必壞<hi rend="bracketed">ヤフル</hi>矣花</ab>
+<ab xml:id="c026L06" type="column" n="L06">不<hi rend="bracketed">レ</hi>行<hi rend="bracketed">二</hi>此術<hi rend="bracketed">一</hi>故変證蜂<hi rend="bracketed">ハチノ</hi><hi rend="bracketed">如<unclear>ク</unclear>シテ</hi>起而其目必壞<hi rend="bracketed">ヤフル</hi>矣花</ab>
 <ab xml:id="c026L07" type="column" n="L07">佗立<hi rend="bracketed">二</hi>眼科<hi rend="bracketed">一</hi>而妻<hi rend="bracketed">二</hi>後世之盲瞽<hi rend="bracketed">一</hi>也亦不<hi rend="bracketed">レ</hi>宜乎昔</ab>
-<ab xml:id="c026L08" type="column" n="L08">唐高宗皇帝有<hi rend="bracketed">レ</hi>目疾鳴鶴刺<hi rend="bracketed">レ</hi>之而愈矣晏<hi rend="bracketed">二</hi>天</ab>
+<ab xml:id="c026L08" type="column" n="L08">唐高宗皇帝有<hi rend="bracketed">レ</hi>目疾鳴鶴刺<hi rend="bracketed">レ</hi>之而愈矣<unclear>雖</unclear><hi rend="bracketed">二</hi>天</ab>
 <ab xml:id="c026L09" type="column" n="L09">子<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>有<hi rend="bracketed">レハ</hi><hi rend="bracketed">レ</hi>其證則行<hi rend="bracketed">二</hi>其術<hi rend="bracketed">一</hi>可<hi rend="bracketed">二</hi>以見<hi rend="bracketed">ノミ</hi><hi rend="bracketed">一</hi>又患<hi rend="bracketed">二</hi>癩瘡<hi rend="bracketed">一</hi></ab>
 <pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/26"/>
 <ab xml:id="c027R01" type="column" n="R01">之人面部所<hi rend="bracketed">レ</hi>牽而下瞼翻<hi rend="bracketed">ムケカヘリ</hi>出而不<hi rend="bracketed">レ</hi>收或濕</ab>
-<ab xml:id="c027R02" type="column" n="R02">爛而不<hi rend="bracketed">レ</hi>治者從<hi rend="bracketed">二</hi>癩瘡之治法<hi rend="bracketed">一</hi>而可<hi rend="bracketed">レ</hi>治之矣</ab>
-<ab xml:id="c027R03" type="column" n="R03">必不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">カ</hi>ヽ<hi rend="bracketed">ハラ</hi><hi rend="bracketed">二</hi>眼疾<hi rend="bracketed">ニ</hi><hi rend="bracketed">一</hi>也</ab>
-<ab xml:id="c027R04" type="column" n="R04">又下瞼翻<hi rend="bracketed">ムケカヘリ</hi>出皮緊<hi rend="bracketed">ヒキツリ</hi>肉壅久不<hi rend="bracketed">レ</hi>收如<hi rend="bracketed">二</hi>舌<hi rend="bracketed">シタ</hi>舐<hi rend="bracketed">ナメ</hi><hi rend="bracketed">レ</hi>唇<hi rend="bracketed">クチヒルカ</hi>之</ab>
+<ab xml:id="c027R02" type="column" n="R02">爛而不<hi rend="bracketed">レ</hi>治者從<hi rend="bracketed">二</hi>癩瘡之治法<hi rend="bracketed">一</hi>而可<hi rend="bracketed">レ</hi>治<hi rend="bracketed">レ</hi>之矣</ab>
+<ab xml:id="c027R03" type="column" n="R03">必不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">カヽハラ</hi><hi rend="bracketed">二</hi>眼疾<hi rend="bracketed">ニ</hi><hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c027R04" type="column" n="R04">又下瞼翻<hi rend="bracketed">ムケカヘリ</hi>出皮緊<hi rend="bracketed">ヒキツリ</hi><hi rend="bracketed">ニ</hi>肉壅久不<hi rend="bracketed">レ</hi>收如<hi rend="bracketed">二</hi>舌<hi rend="bracketed">シタ</hi>舐<hi rend="bracketed"><unclear>ク</unclear>ナメ</hi><hi rend="bracketed">レ</hi>唇<hi rend="bracketed">ク<unclear>チ</unclear>ヒルカ</hi>之</ab>
 <ab xml:id="c027R05" type="column" n="R05">狀<hi rend="bracketed">一</hi>涙出汪々者此症宜<hi rend="bracketed">二</hi>放血<hi rend="bracketed">一</hi>之治法同<hi rend="bracketed">シ</hi>年久而</ab>
-<ab xml:id="c027R06" type="column" n="R06">肉堅<hi rend="bracketed">カタ</hi>剛<hi rend="bracketed">キ</hi>者難<hi rend="bracketed">レ</hi>治然内無<hi rend="bracketed">二</hi>翳障之患<hi rend="bracketed">一</hi>者也</ab>
+<ab xml:id="c027R06" type="column" n="R06">肉堅<hi rend="bracketed">カタ</hi>剛<hi rend="bracketed">キ</hi>者難<hi rend="bracketed">レ</hi>治然内無<hi rend="bracketed">二</hi>瞖障之患<hi rend="bracketed">一</hi>者也</ab>
 <ab xml:id="c027R07" type="column" n="R07">大黄當帰湯　當菊大柏荊紅牡</ab>
 <ab xml:id="c027R08" type="column" n="R08">八正散　木梔滑車防忍大甘</ab>
 <ab xml:id="c027R09" type="column" n="R09">解毒湯　在涙膿眼</ab>
-<ab xml:id="c027L01" type="column" n="L01">泻肝散　在肉翳</ab>
-<ab xml:id="c027L02" type="label" n="L02">胞瞼肉閏<hi rend="bracketed">口ハク</hi>　十九</ab>
+<ab xml:id="c027L01" type="column" n="L01">泻肝散　在肉瞖</ab>
+<ab xml:id="c027L02" type="label" n="L02">胞瞼肉瞤<hi rend="bracketed"><unclear>ロ</unclear>リク</hi>　十九</ab>
 <ab xml:id="c027L03" type="column" n="L03">胞瞼不<hi rend="bracketed">レ</hi>待<hi rend="bracketed">二</hi>人之開合<hi rend="bracketed">一</hi>而自牽<hi rend="bracketed">レ</hi>引振<hi rend="bracketed">シン</hi>跳<hi rend="bracketed">トウ</hi>者此</ab>
 <ab xml:id="c027L04" type="column" n="L04">證軽證者不<hi rend="bracketed">レ</hi>藥可也甚者真武湯或苓</ab>
 <ab xml:id="c027L05" type="column" n="L05">桂朮甘湯主之</ab>
@@ -448,72 +448,72 @@
 <ab xml:id="c027L08" type="column" n="L08">右水煎服之</ab>
 <ab xml:id="c027L09" type="column" n="L09">苓桂朮甘湯　在白内障</ab>
 <pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/27"/>
-<ab xml:id="c028R01" type="column" n="R01">赤<hi rend="bracketed">シヤク</hi>膜<hi rend="bracketed">マク</hi>侵<hi rend="bracketed">シン｜ヲカス</hi>睛<hi rend="bracketed">セイ</hi>　二十</ab>
-<ab xml:id="c028R02" type="column" n="R02">赤脉起<hi rend="bracketed">二</hi>於眥中<hi rend="bracketed">一</hi>而漸々灌<hi rend="bracketed">二</hi><hi rend="bracketed">引</hi>白睛<hi rend="bracketed">一</hi>縱横麁<hi rend="bracketed">フトキ</hi>細<hi rend="bracketed">ホソキ</hi></ab>
-<ab xml:id="c028R03" type="column" n="R03">不<hi rend="bracketed">レ</hi>等痛渋而蔓<hi rend="bracketed">二</hi>延黑睛貫<hi rend="bracketed">二</hi>通瞳上<hi rend="bracketed">一</hi>者八正散</ab>
+<ab xml:id="c028R01" type="column" n="R01">赤<hi rend="bracketed">シヤク</hi>膜<hi rend="bracketed">マク｜イトスヂ</hi>侵<hi rend="bracketed">シン｜<unclear>ヲカス</unclear></hi>睛<hi rend="bracketed">セイ｜メノ<unclear>タマ</unclear></hi>　二十</ab>
+<ab xml:id="c028R02" type="column" n="R02">赤脉起<hi rend="bracketed">二</hi>於眥中<hi rend="bracketed">一</hi>而漸々灌<hi rend="bracketed">引</hi><hi rend="bracketed">二</hi>白睛<hi rend="bracketed">一</hi>縱横麁<hi rend="bracketed">ソ｜フトキ</hi>細<hi rend="bracketed">ホソキ</hi></ab>
+<ab xml:id="c028R03" type="column" n="R03">不<hi rend="bracketed">レ</hi>等痛渋而蔓<hi rend="bracketed">二</hi>延黒睛<hi rend="bracketed">一</hi>貫<hi rend="bracketed">二</hi>通瞳上<hi rend="bracketed">一</hi>者八正散</ab>
 <ab xml:id="c028R04" type="column" n="R04">洗肝散主<hi rend="bracketed">レ</hi>之又胞瞼有<hi rend="bracketed">二</hi>凝血<hi rend="bracketed">一</hi>者宜<hi rend="bracketed">レ</hi>放<hi rend="bracketed">レ</hi>之也必</ab>
-<ab xml:id="c028R05" type="column" n="R05"><hi rend="bracketed">不</hi>可<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">カ</hi>ヽ<hi rend="bracketed">ハラ</hi><hi rend="bracketed">二</hi>眼疾<hi rend="bracketed">ニ</hi><hi rend="bracketed">一</hi>也</ab>
-<ab xml:id="c028R06" type="column" n="R06">八正散　洗肝散　在肉翳</ab>
+<ab xml:id="c028R05" type="column" n="R05"><hi rend="bracketed">不</hi>可<hi rend="bracketed">レ</hi>割<hi rend="bracketed">二</hi>赤脉<hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c028R06" type="column" n="R06">八正散　洗肝散　在肉瞖</ab>
 <ab xml:id="c028R07" type="column" n="R07">胞胞瘤癭　二十一</ab>
-<ab xml:id="c028R08" type="column" n="R08">眼胞中生<hi rend="bracketed">二</hi>出一小核<hi rend="bracketed">一</hi>初起時但如<hi rend="bracketed">レ</hi>豆許<hi rend="bracketed">ハカリ</hi>堅白<hi rend="bracketed">ク</hi></ab>
-<ab xml:id="c028R09" type="column" n="R09">不<hi rend="bracketed">レ</hi>疼不<hi rend="bracketed">レ</hi>破<hi rend="bracketed">ヤフレテ</hi>漸々凝結而久不<hi rend="bracketed">レ</hi>止則如<hi rend="bracketed">レ</hi>桃核<hi rend="bracketed">サネ</hi>如</ab>
+<ab xml:id="c028R08" type="column" n="R08">眼胞中生<hi rend="bracketed">二</hi>出一小核<hi rend="bracketed">一</hi>初起時但如<hi rend="bracketed">レ</hi>豆許<hi rend="bracketed">ハカリ</hi>堅白<hi rend="bracketed">メ</hi></ab>
+<ab xml:id="c028R09" type="column" n="R09">不<hi rend="bracketed">レ</hi>疼不<hi rend="bracketed">レ</hi>破<hi rend="bracketed">ヤフレテ</hi>漸々凝結而久不<hi rend="bracketed">レ</hi>止則如<hi rend="bracketed">レ</hi>桃核<hi rend="bracketed">サネノ</hi>如</ab>
 <ab xml:id="c028L01" type="column" n="L01">雞卵<hi rend="bracketed">一</hi>毒氣裏者遂<hi rend="bracketed">ツイニ</hi>止而復不<hi rend="bracketed">レ</hi>長毒盛者漸</ab>
-<ab xml:id="c028L02" type="column" n="L02">長而不<hi rend="bracketed">レ</hi>止皆自<hi rend="bracketed">レ</hi>豆許致也其核軟柔<hi rend="bracketed">ヤハラカ</hi>者易<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c028L03" type="column" n="L03">治堅<hi rend="bracketed">カタキ</hi>硬者難<hi rend="bracketed">レ</hi>治々法用<hi rend="bracketed">レ</hi>鍼割<hi rend="bracketed">二</hi>刺<hi rend="bracketed">ス</hi>之則白脂</ab>
-<ab xml:id="c028L04" type="column" n="L04">出而治或其始小核之時傅<hi rend="bracketed">二</hi>天南星<hi rend="bracketed">一</hi>則自消</ab>
+<ab xml:id="c028L02" type="column" n="L02">長而不<hi rend="bracketed">レ</hi>止皆自<hi rend="bracketed">レ</hi>豆許致也其核軟<hi rend="bracketed">ヤハラカ</hi>柔者易<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c028L03" type="column" n="L03">治堅<hi rend="bracketed">カタキ</hi>硬者難<hi rend="bracketed">レ</hi>治々法用<hi rend="bracketed">レ</hi>鍼割<hi rend="bracketed">シ</hi>刺<hi rend="bracketed">ス</hi>之則白脂</ab>
+<ab xml:id="c028L04" type="column" n="L04">出而治或其始小核之時傳<hi rend="bracketed">二</hi>天南星<hi rend="bracketed">一</hi>則自消</ab>
 <ab xml:id="c028L05" type="column" n="L05">散者有<hi rend="bracketed">レ</hi>之防風湯解毒湯主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c028L06" type="column" n="L06">天南星生傅核上</ab>
+<ab xml:id="c028L06" type="column" n="L06">天南星生傳核上</ab>
 <ab xml:id="c028L07" type="column" n="L07">防風湯解毒湯　在涙膿眼</ab>
-<ab xml:id="c028L08" type="label" n="L08">眼<hi rend="bracketed">カン｜メノ</hi>胞<hi rend="bracketed">ハウ｜カハ</hi>腫<hi rend="bracketed">シュ</hi>痛<hi rend="bracketed">ツウ</hi>　二十二</ab>
-<ab xml:id="c028L09" type="column" n="L09">忽然眼胞腫痛而如<hi rend="bracketed">二</hi>桶<hi rend="bracketed">ブラツ</hi>覆<hi rend="bracketed">一</hi>合而爲<hi rend="bracketed">ヒトツト</hi><hi rend="bracketed">レ</hi>一不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開内</ab>
-<ab xml:id="c028L10" type="column" n="L10">無<hi rend="bracketed">二</hi>翳膜之患<hi rend="bracketed">一</hi>者洗肝湯主<hi rend="bracketed">レ</hi>之或防風湯主<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c028L08" type="label" n="L08">眼<hi rend="bracketed">カン｜メノマ</hi>胞<hi rend="bracketed">ハウ｜<unclear>ブ</unclear>タ</hi>腫<hi rend="bracketed">シユ｜ハレ</hi>痛<hi rend="bracketed">ツウ｜イタミ</hi>　二十二</ab>
+<ab xml:id="c028L09" type="column" n="L09">忽然眼胞腫痛而如<hi rend="bracketed">二</hi>盃<hi rend="bracketed">サカヅキヲ</hi>覆<hi rend="bracketed">一</hi>合而爲<hi rend="bracketed">ヒトツト</hi><hi rend="bracketed">レ</hi>一不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開内</ab>
+<ab xml:id="c028L10" type="column" n="L10">無<hi rend="bracketed">二</hi>瞖膜之患<hi rend="bracketed">一</hi>者洗肝湯主<hi rend="bracketed">レ</hi>之或防風湯主<hi rend="bracketed">レ</hi>之</ab>
 <pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/28"/>
-<ab xml:id="c029R01" type="column" n="R01">易<hi rend="bracketed">レ</hi>治之症也<hi rend="bracketed">又有二眼胞生瘡者一治法同多自潰爛｜而愈者有レ之</hi></ab>
+<ab xml:id="c029R01" type="column" n="R01">易<hi rend="bracketed">レ</hi>治之症也<hi rend="bracketed">又有<hi rend="bracketed">二</hi>眼胞生瘡者<hi rend="bracketed">一</hi>治法同多<hi rend="bracketed">シ</hi>自潰<hi rend="bracketed"><unclear>イ</unclear></hi>爛｜而愈者有<hi rend="bracketed">レ</hi>之</hi></ab>
 <ab xml:id="c029R02" type="column" n="R02">防風湯　洗肝湯　水煎</ab>
-<ab xml:id="c029R03" type="column" n="R03">終夜不明　廿三</ab>
-<ab xml:id="c029R04" type="column" n="R04">至<hi rend="bracketed">二</hi>日落西之時<hi rend="bracketed">一</hi>漸々昏朦<hi rend="bracketed">ウスグラシ</hi>而至<hi rend="bracketed">レ</hi>夜全不<hi rend="bracketed">レ</hi>見或有<hi rend="bracketed">下</hi></ab>
-<ab xml:id="c029R05" type="column" n="R05">黄昏<hi rend="bracketed">タソカレ</hi>朦朧而至<hi rend="bracketed">二</hi>点<hi rend="bracketed">レ</hi>燈時<hi rend="bracketed">一</hi>則復<hi rend="bracketed">レ</hi>常者<hi rend="bracketed">上</hi>或黄昏</ab>
+<ab xml:id="c029R03" type="column" n="R03">終<hi rend="bracketed"><unclear>ヨ</unclear></hi>夜不明　二十三</ab>
+<ab xml:id="c029R04" type="column" n="R04">至<hi rend="bracketed">二</hi>日落西之時<hi rend="bracketed">一</hi>漸々昏曚<hi rend="bracketed">ウス<unclear>リ</unclear>ト</hi>而至<hi rend="bracketed">レ</hi>夜全不<hi rend="bracketed">レ</hi>見或有<hi rend="bracketed">下</hi></ab>
+<ab xml:id="c029R05" type="column" n="R05">黄昏<hi rend="bracketed">タソカレトキ</hi>曚朧<hi rend="bracketed">カスミ</hi>而至<hi rend="bracketed">二</hi>点<hi rend="bracketed">レ</hi>燈時<hi rend="bracketed">一</hi>則復<hi rend="bracketed">レ</hi>常者<hi rend="bracketed">上</hi>或黄昏</ab>
 <ab xml:id="c029R06" type="column" n="R06">如<hi rend="bracketed">レ</hi>常而至<hi rend="bracketed">レ</hi>夜全不<hi rend="bracketed">レ</hi>見者有<hi rend="bracketed">レ</hi>之治法皆同大柴胡</ab>
-<ab xml:id="c029R07" type="column" n="R07">湯小柴胡主<hi rend="bracketed">レ</hi>之或兼<hi rend="bracketed">二</hi>眩運<hi rend="bracketed">一</hi>或下利者四苓散</ab>
+<ab xml:id="c029R07" type="column" n="R07">湯小柴胡主<hi rend="bracketed">レ</hi>之或兼<hi rend="bracketed">二</hi><unclear>服</unclear>運<hi rend="bracketed">一</hi>或下利者四苓散</ab>
 <ab xml:id="c029R08" type="column" n="R08">主<hi rend="bracketed">レ</hi>之雀目丸兼<hi rend="bracketed">レ</hi>之無<hi rend="bracketed">レ</hi>有<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>治矣</ab>
-<ab xml:id="c029R09" type="column" n="R09">大柴胡湯　在縮小　小柴胡湯　在白膜</ab>
+<ab xml:id="c029R09" type="column" n="R09">大柴胡湯　在縮小　小柴胡湯　在白膿</ab>
 <ab xml:id="c029R10" type="column" n="R10">四苓散　茯苓　猪苓　朮　沢泻　水煎</ab>
-<ab xml:id="c029L01" type="label" n="L01">天行<hi rend="bracketed">ヤミ</hi>赤眼　二十四</ab>
+<ab xml:id="c029L01" type="label" n="L01">天行<hi rend="bracketed">ヤ<unclear>ミ</unclear></hi>赤眼　二十四</ab>
 <ab xml:id="c029L02" type="column" n="L02">因<hi rend="bracketed">二</hi>天時流行之毒氣<hi rend="bracketed">一</hi>而患<hi rend="bracketed">レ</hi>赤眼能傳<hi rend="bracketed">ウツル</hi><hi rend="bracketed">二</hi>染於人<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c029L03" type="column" n="L03">一家之内一里<hi rend="bracketed">サト</hi>之内往々老幼相傳然<hi rend="bracketed">トモ</hi>因<hi rend="bracketed">レ</hi>人而</ab>
-<ab xml:id="c029L04" type="column" n="L04">軽重不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>既言也其證腫痛沙<hi rend="bracketed">スナ</hi>渋漸<hi rend="bracketed">ニ</hi>生<hi rend="bracketed">二</hi>翳</ab>
+<ab xml:id="c029L04" type="column" n="L04">軽重不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>槩言也其證腫痛沙<hi rend="bracketed">スナノ</hi>渋<hi rend="bracketed"><unclear>サ</unclear>ラ〱</hi>漸<hi rend="bracketed">ニ</hi>生<hi rend="bracketed">二</hi>瞖</ab>
 <ab xml:id="c029L05" type="column" n="L05">膜<hi rend="bracketed">一</hi>而疼痛甚者洗肝散主<hi rend="bracketed">レ</hi>之或泻肝散主<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c029L06" type="column" n="L06">之其尤甚者防風湯主<hi rend="bracketed">レ</hi>之</ab>
 <ab xml:id="c029L07" type="column" n="L07">諸眼書曰天行眼雖<hi rend="bracketed">レ</hi>甚然經<hi rend="bracketed">二</hi>一七日<hi rend="bracketed">一</hi>則不<hi rend="bracketed">レ</hi>治</ab>
 <ab xml:id="c029L08" type="column" n="L08">而自愈矣妄哉妄哉此言一出而人多罹<hi rend="bracketed">二</hi>其</ab>
-<ab xml:id="c029L09" type="column" n="L09">災<hi rend="bracketed">一</hi>而瞎<hi rend="bracketed">メクラ</hi>者不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>勝計<hi rend="bracketed">一</hi>也仁人不<hi rend="bracketed">レ</hi>憂<hi rend="bracketed">ウレヘサル</hi>之哉非<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c029L09" type="column" n="L09">災<hi rend="bracketed">一</hi>而瞎<hi rend="bracketed">メクラ</hi>者不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>勝<hi rend="bracketed">二</hi>計<hi rend="bracketed">一</hi>也仁人不<hi rend="bracketed">レ</hi>憂<hi rend="bracketed">ウレヘサル</hi>之哉非<hi rend="bracketed"><unclear>一</unclear></hi></ab>
 <pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/29"/>
 <ab xml:id="c030R01" type="column" n="R01">天行赤眼<hi rend="bracketed">一</hi>而患<hi rend="bracketed">二</hi>赤眼<hi rend="bracketed">一</hi>者有之治法同</ab>
-<ab xml:id="c030R02" type="column" n="R02">洗肝散　在肉翳　泻肝散　在雲翳</ab>
+<ab xml:id="c030R02" type="column" n="R02">洗肝散　在肉瞖　泻肝散　在雲瞖</ab>
 <ab xml:id="c030R03" type="column" n="R03">防風湯　在青盲　水煎服之</ab>
-<ab xml:id="c030R04" type="label" n="R04">眼中黃色　二十五</ab>
-<ab xml:id="c030R05" type="column" n="R05">無<hi rend="bracketed">二</hi>翳膜<hi rend="bracketed">一</hi>又無<hi rend="bracketed">二</hi>終痛<hi rend="bracketed">一</hi>但眼中黃色者是也患<hi rend="bracketed">二</hi>黄</ab>
+<ab xml:id="c030R04" type="label" n="R04">眼中黄色　二十五</ab>
+<ab xml:id="c030R05" type="column" n="R05">無<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>又無<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>但眼中黄色者是也患<hi rend="bracketed">二</hi>黄</ab>
 <ab xml:id="c030R06" type="column" n="R06">胖<hi rend="bracketed">ハン</hi><hi rend="bracketed">一</hi>或黄疸<hi rend="bracketed">タン</hi><hi rend="bracketed">一</hi>者多有<hi rend="bracketed">レ</hi>是症審<hi rend="bracketed">ツマヒラカニ</hi><hi rend="bracketed">二</hi>本症<hi rend="bracketed">一</hi>而可治之必</ab>
-<ab xml:id="c030R07" type="column" n="R07">不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">カ</hi>ヽ<hi rend="bracketed">ハル</hi><hi rend="bracketed">二</hi>於眼部<hi rend="bracketed">一</hi>也三黄湯大黄硝石湯茵</ab>
-<ab xml:id="c030R08" type="column" n="R08">陳蒿湯主<hi rend="bracketed">レ</hi>之胸<hi rend="bracketed">キヨウ</hi>腹<hi rend="bracketed">フク</hi>痞<hi rend="bracketed">ヒ</hi>堅者大柴胡湯而兼<hi rend="bracketed">二</hi>鉄</ab>
+<ab xml:id="c030R07" type="column" n="R07">不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>拘<hi rend="bracketed">カヽハル</hi><hi rend="bracketed">二</hi>於眼部<hi rend="bracketed">一</hi>也三黄湯大黄硝石湯茵</ab>
+<ab xml:id="c030R08" type="column" n="R08">陳蒿湯主<hi rend="bracketed">レ</hi>之胸<hi rend="bracketed">キヨ</hi>腹<hi rend="bracketed">フク</hi>痞<hi rend="bracketed">ヒ</hi>堅者大柴胡湯而兼<hi rend="bracketed">二</hi>鉄</ab>
 <ab xml:id="c030R09" type="column" n="R09">平丸<hi rend="bracketed">一</hi>治<hi rend="bracketed">レ</hi>之　茵陳蒿湯</ab>
 <ab xml:id="c030L01" type="column" n="L01">茵陳蒿　大黄　梔子　水煎</ab>
 <ab xml:id="c030L02" type="column" n="L02">鉄平丸　平胃散加鉄粉少許丸之</ab>
 <ab xml:id="c030L03" type="label" n="L03">頭痛攻目　二十六</ab>
-<ab xml:id="c030L04" type="column" n="L04">患<hi rend="bracketed">二</hi>頭痛<hi rend="bracketed">一</hi>甚則痛極而<hi rend="bracketed">不</hi>可<hi rend="bracketed">レ</hi>忍或右<hi rend="bracketed">左</hi>邊<hi rend="bracketed">ヘン</hi>頭痛或</ab>
-<ab xml:id="c030L05" type="column" n="L05">右邊頭痛或眉<hi rend="bracketed">マユ</hi>稜<hi rend="bracketed">リヨウ</hi>骨痛或眼眶<hi rend="bracketed">メノマハリ</hi>痛或目<hi rend="bracketed">メ</hi>如<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">患<hi rend="bracketed">二</hi>頭痛<hi rend="bracketed">一</hi>甚則痛極而<hi rend="bracketed">不レ</hi>可<hi rend="bracketed">レ</hi>忍或右<hi rend="bracketed">左</hi>邊<hi rend="bracketed">ヘン</hi>頭痛或</ab>
+<ab xml:id="c030L05" type="column" n="L05">右邊頭痛或眉<hi rend="bracketed">マユゲ</hi>稜<hi rend="bracketed">ノアタリ</hi>骨<hi rend="bracketed">ホネ</hi>痛或眼<hi rend="bracketed">メノ</hi>眶<hi rend="bracketed"><unclear>ア</unclear>タリ</hi>痛或目<hi rend="bracketed">メ</hi>如<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c030L06" type="column" n="L06">錐<hi rend="bracketed">キリ</hi>刺<hi rend="bracketed">テサス</hi><hi rend="bracketed">一</hi>痛々劇則眼不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開也是後世之俗</ab>
-<ab xml:id="c030L07" type="column" n="L07">所<hi rend="bracketed">イハユル</hi>謂痰濕頭風者也久痛<hi rend="bracketed">テ</hi>不<hi rend="bracketed">レ</hi>已則攻<hi rend="bracketed">二</hi>害眼目<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c030L08" type="column" n="L08">而不<hi rend="bracketed">レ</hi>時瞳子開大<hi rend="bracketed">シ</hi>爲<hi rend="bracketed">二</hi>盲<hi rend="bracketed">メクラ</hi>人<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>矣然頭痛劇如<hi rend="bracketed">レ</hi>刺<hi rend="bracketed">サス</hi></ab>
+<ab xml:id="c030L07" type="column" n="L07">所<hi rend="bracketed">イハユル</hi>謂痰濕頭風者也久痛<hi rend="bracketed">ミ</hi>不<hi rend="bracketed">レ</hi>已則攻<hi rend="bracketed">二</hi>害眼目<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c030L08" type="column" n="L08">而不<hi rend="bracketed">レ</hi>時瞳子開大<hi rend="bracketed">メ</hi>爲<hi rend="bracketed">二</hi>盲<hi rend="bracketed">メクラ</hi>人<hi rend="bracketed">ト</hi><hi rend="bracketed">一</hi>矣然頭痛劇如<hi rend="bracketed">レ</hi>刺<hi rend="bracketed">サス</hi></ab>
 <ab xml:id="c030L09" type="column" n="L09">而不<hi rend="bracketed">レ</hi>覺<hi rend="bracketed">二</hi>自瞎<hi rend="bracketed">メクラ</hi><hi rend="bracketed">一</hi>者也俗呼爲<hi rend="bracketed">二</hi>雷頭風内障<hi rend="bracketed">一</hi>者</ab>
 <pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/30"/>
-<ab xml:id="c031R01" type="column" n="R01">是也是症眼疾中之急症也<hi rend="bracketed">不</hi><hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>審之也</ab>
+<ab xml:id="c031R01" type="column" n="R01">是也是症眼疾中之急症也<hi rend="bracketed">不レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>審之也</ab>
 <ab xml:id="c031R02" type="column" n="R02">旣開大而無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>見者决然不治也急防風湯</ab>
-<ab xml:id="c031R03" type="column" n="R03">或導痰湯青黛飲主<hi rend="bracketed">レ</hi>之大便結者大黄硝</ab>
+<ab xml:id="c031R03" type="column" n="R03">或道痰湯青黛飲主<hi rend="bracketed">レ</hi>之大便結者大黄硝</ab>
 <ab xml:id="c031R04" type="column" n="R04">石湯主之或紫円兼<hi rend="bracketed">レ</hi>之心下痞硬嘔吐之</ab>
-<ab xml:id="c031R05" type="column" n="R05">證有<hi rend="bracketed">レ</hi>之則瓜蒂散<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c031R06" type="column" n="R06">又上衝甚者盡可下刺<hi rend="bracketed">二</hi>上星顖會前頂百會<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c031R07" type="column" n="R07">等諸穴<hi rend="bracketed">一</hi>而出<hi rend="bracketed">レ</hi>血<hi rend="bracketed">上</hi>其痛頓<hi rend="bracketed">ニ</hi>如<hi rend="bracketed">レ</hi>失矣子和曰内經</ab>
+<ab xml:id="c031R05" type="column" n="R05">證有<hi rend="bracketed">レ</hi>之則瓜蔕散<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c031R06" type="column" n="R06">又上衝甚者盡可<hi rend="bracketed">下</hi>刺<hi rend="bracketed">二</hi>上星<hi rend="bracketed"><unclear>頭</unclear></hi>顖<hi rend="bracketed">是ハ頭ノ所名<unclear>ニ</unclear>｜イタヽキニハリス<unclear>ヘシ</unclear></hi>會前頂<hi rend="bracketed"><gap reason="illegible"/></hi>百會<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c031R07" type="column" n="R07">等諸穴<hi rend="bracketed">一</hi>而出<hi rend="bracketed">レ</hi>血<hi rend="bracketed">上</hi>其痛頓<hi rend="bracketed">シキリニ</hi>如<hi rend="bracketed">レ</hi>失矣子和曰内經</ab>
 <ab xml:id="c031R08" type="column" n="R08">曰目得<hi rend="bracketed">レ</hi>血而能視此乃聖人論<hi rend="bracketed">二</hi>人<hi rend="bracketed">ノ</hi>氣血<hi rend="bracketed">一</hi>之</ab>
 <ab xml:id="c031R09" type="column" n="R09">常也後世之醫不<hi rend="bracketed">レ</hi>達<hi rend="bracketed">二</hi>其旨<hi rend="bracketed">一</hi>遂<hi rend="bracketed">ニ</hi>有<hi rend="bracketed">二</hi>惜<hi rend="bracketed">レ</hi>血如<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c031L01" type="column" n="L01">金之説<hi rend="bracketed">一</hi>自<hi rend="bracketed">二</hi>此説起<hi rend="bracketed">一</hi>目疾頭風諸證不<hi rend="bracketed">二</hi>得<hi rend="bracketed">テ</hi></ab>
@@ -522,248 +522,248 @@
 <ab xml:id="c031L04" type="column" n="L04">防風湯</ab>
 <ab xml:id="c031L05" type="column" n="L05">大黄硝石湯</ab>
 <ab xml:id="c031L06" type="column" n="L06">青黛飲子</ab>
-<ab xml:id="c031L07" type="column" n="L07">導痰湯　在童開大</ab>
+<ab xml:id="c031L07" type="column" n="L07">道痰湯　在童開大</ab>
 <ab xml:id="c031L08" type="column" n="L08">陳皮　半夏　枳實　茯苓</ab>
 <ab xml:id="c031L09" type="column" n="L09">天南　白芥　甘草　梔子</ab>
 <ab xml:id="c031L10" type="column" n="L10">右水煎服之</ab>
 <pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/31"/>
-<ab xml:id="c032R01" type="label" n="R01">眼目喎<hi rend="bracketed">キツ</hi>斜　二十七</ab>
-<ab xml:id="c032R02" type="column" n="R02">眼目喎斜視<hi rend="bracketed">レ</hi>物朦々者是仲景子之所</ab>
+<ab xml:id="c032R01" type="label" n="R01">眼目喎<hi rend="bracketed">ヒキツリ</hi>斜　二十七</ab>
+<ab xml:id="c032R02" type="column" n="R02">眼目喎斜視<hi rend="bracketed">レ</hi>物曚々者是仲景子之所</ab>
 <ab xml:id="c032R03" type="column" n="R03">謂附子之證也葛根加附子湯桂枝</ab>
-<ab xml:id="c032R04" type="column" n="R04">加附湯主<hi rend="bracketed">レ</hi>之世<hi rend="bracketed">ニ</hi>謂中風<hi rend="bracketed">ナル</hi>者有<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>甚</ab>
-<ab xml:id="c032R05" type="column" n="R05">至<hi rend="bracketed">二</hi>半身不仁言語渋滯<hi rend="bracketed">一</hi>也審<hi rend="bracketed">レ</hi>證可<hi rend="bracketed">レ</hi>治之</ab>
-<ab xml:id="c032R06" type="column" n="R06">因<hi rend="bracketed">二</hi>癖積<hi rend="bracketed">一</hi>而口眼喎斜者大小柴胡主<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c032R04" type="column" n="R04">加附湯主<hi rend="bracketed">レ</hi>之世<hi rend="bracketed">ニ</hi>謂所中風<hi rend="bracketed">ナル</hi>者有<hi rend="bracketed">二</hi>此證<hi rend="bracketed">一</hi>甚</ab>
+<ab xml:id="c032R05" type="column" n="R05">至<hi rend="bracketed">二</hi>半身不仁言語渋滯<hi rend="bracketed">一</hi>也審<hi rend="bracketed">レ</hi>證可<hi rend="bracketed">レ</hi>治<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c032R06" type="column" n="R06">因<hi rend="bracketed">二</hi>癖積<hi rend="bracketed"><unclear>シ</unclear>ク</hi><hi rend="bracketed">一</hi>而口眼喎斜者大小柴胡主<hi rend="bracketed">レ</hi>之</ab>
 <ab xml:id="c032R07" type="column" n="R07">灸<hi rend="bracketed">二</hi>章門<hi rend="bracketed">一</hi>以<hi rend="bracketed">レ</hi>治爲<hi rend="bracketed">レ</hi>度矣</ab>
 <ab xml:id="c032R08" type="column" n="R08">葛根加附子湯</ab>
 <ab xml:id="c032R09" type="column" n="R09">桂支加附子湯　桂支　芍藥</ab>
 <ab xml:id="c032R10" type="column" n="R10">大棗　生姜　附子　甘草</ab>
 <ab xml:id="c032L01" type="label" n="L01">黴<hi rend="bracketed">ハイ｜カサ</hi>毒<hi rend="bracketed">トク</hi>眼　二十八</ab>
 <ab xml:id="c032L02" type="column" n="L02">患<hi rend="bracketed">二</hi>黴瘡<hi rend="bracketed">一</hi>筋骨疼痛或頭痛<hi rend="bracketed">ツウ</hi>如<hi rend="bracketed">レ</hi>割或</ab>
-<ab xml:id="c032L03" type="column" n="L03">壞<hi rend="bracketed">レ</hi>肌傷<hi rend="bracketed">レ</hi>骨或玉莖口鼻俱潰爛眼自生<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c032L04" type="column" n="L04">翳膜<hi rend="bracketed">一</hi>者或黴毒既<hi rend="bracketed">ニ</hi>愈經<hi rend="bracketed">レ</hi>數年而毒氣</ab>
-<ab xml:id="c032L05" type="column" n="L05">未<hi rend="bracketed">タ</hi><hi rend="bracketed">レ</hi>盡終攻<hi rend="bracketed">二</hi>亢眼目<hi rend="bracketed">一</hi>或腫痛或赤爛或生<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c032L06" type="column" n="L06">翳<hi rend="bracketed">一</hi>者解毒湯或返風湯主<hi rend="bracketed">レ</hi>之兼<hi rend="bracketed">二</hi>七宝丸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c032L03" type="column" n="L03">壞<hi rend="bracketed">レ</hi>肌傷<hi rend="bracketed">レ</hi>骨或玉莖口鼻俱潰<hi rend="bracketed">タヽレ</hi>爛眼自生<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c032L04" type="column" n="L04">瞖膜<hi rend="bracketed">一</hi>者或黴毒既<hi rend="bracketed">ニ</hi>愈經<hi rend="bracketed">レ</hi>數年而毒気</ab>
+<ab xml:id="c032L05" type="column" n="L05">未<hi rend="bracketed">タ</hi><hi rend="bracketed">レ</hi>盡終攻<hi rend="bracketed">二</hi>充眼目<hi rend="bracketed">一</hi>或腫痛或赤爛或生<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c032L06" type="column" n="L06">瞖<hi rend="bracketed">一</hi>者解毒湯或返風湯主<hi rend="bracketed">レ</hi>之兼<hi rend="bracketed">二</hi>七宝丸<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c032L07" type="column" n="L07">治<hi rend="bracketed">レ</hi>之或紫丹時々下<hi rend="bracketed">レ</hi>之或薫藥主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c032L08" type="column" n="L08">又濕氣上攻而頭痛經<hi rend="bracketed">二</hi>數年<hi rend="bracketed">一</hi>毒不<hi rend="bracketed">レ</hi>去上<hi rend="bracketed">二</hi>攻</ab>
-<ab xml:id="c032L09" type="column" n="L09">眼目<hi rend="bracketed">一</hi>外無<hi rend="bracketed">二</hi>赤腫疼痛翳膜等之外障<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c032L08" type="column" n="L08">又濕氣上攻而頭痛經<hi rend="bracketed">二</hi>數年<hi rend="bracketed">一</hi>毒不<hi rend="bracketed">レ</hi>去<hi rend="bracketed">二</hi>上攻</ab>
+<ab xml:id="c032L09" type="column" n="L09">眼目<hi rend="bracketed">一</hi>外無<hi rend="bracketed">二</hi>赤腫疼痛瞖膜等之外障<hi rend="bracketed">一</hi></ab>
 <pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/32"/>
-<ab xml:id="c033R01" type="column" n="R01">之證<hi rend="bracketed">一</hi>又口鼻玉莖潰爛之證<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>之但瞳人</ab>
-<ab xml:id="c033R02" type="column" n="R02">淅々縮小而不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>三光<hi rend="bracketed">一</hi>者不治之症也治法</ab>
-<ab xml:id="c033R03" type="column" n="R03">同<hi rend="bracketed">シ</hi>又黴瘡之重證者不<hi rend="bracketed">レ</hi>在<hi rend="bracketed">二</hi>七宝薫藥<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>治<hi rend="bracketed">能</hi><hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c033R04" type="column" n="R04">治矣然劇劑故非<hi rend="bracketed">二</hi>信仞之人<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>用也</ab>
-<ab xml:id="c033R05" type="column" n="R05">瞑<hi rend="bracketed">メン</hi>眩<hi rend="bracketed">ケン</hi>甚故也古語曰藥不<hi rend="bracketed">レ</hi>瞑眩其病不<hi rend="bracketed">レ</hi>瘳</ab>
+<ab xml:id="c033R01" type="column" n="R01">之證<hi rend="bracketed">一</hi>又<hi rend="bracketed">無</hi>口鼻玉莖潰爛之證<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>之但瞳人</ab>
+<ab xml:id="c033R02" type="column" n="R02"><unclear>淅</unclear>々縮少而不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>三光<hi rend="bracketed">一</hi>者不治之症也治法</ab>
+<ab xml:id="c033R03" type="column" n="R03">同<hi rend="bracketed">シ</hi>又黴瘡之車語者不<hi rend="bracketed">レ</hi>在<hi rend="bracketed">二</hi>七宝<unclear>董</unclear>藥<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>治<hi rend="bracketed">能レ</hi></ab>
+<ab xml:id="c033R04" type="column" n="R04">治矣然劇<hi rend="bracketed">ハ<unclear>ゲ</unclear>シキ<unclear>クスリ</unclear>ハ</hi>劑故非<hi rend="bracketed">二</hi>信切之人<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>用也</ab>
+<ab xml:id="c033R05" type="column" n="R05">瞑<hi rend="bracketed">メン</hi>眩<hi rend="bracketed">ケン</hi>甚故也古語曰藥不<hi rend="bracketed">レ</hi>瞑眩其病不<hi rend="bracketed">レ</hi>愈</ab>
 <ab xml:id="c033R06" type="column" n="R06">古人之言信而有<hi rend="bracketed">レ</hi>徴<hi rend="bracketed">シルシ</hi>矣</ab>
 <ab xml:id="c033R07" type="column" n="R07">解毒湯　在涙膿　防風湯　在青盲</ab>
-<ab xml:id="c033R08" type="column" n="R08">七宝丸　在奇方書略之薫藥上下同同</ab>
+<ab xml:id="c033R08" type="column" n="R08">七宝丸　在奇方書略之薫藥上下同<unclear>同</unclear></ab>
 <ab xml:id="c033R09" type="label" n="R09">頭瘡攻目　二十九</ab>
-<ab xml:id="c033L01" type="column" n="L01">患<hi rend="bracketed">二</hi>頭瘡<hi rend="bracketed">一</hi>久而瘡毒攻<hi rend="bracketed">二</hi>于眼目<hi rend="bracketed">一</hi>胞瞼<hi rend="bracketed">マフタ</hi>赤爛忽</ab>
-<ab xml:id="c033L02" type="column" n="L02">然生<hi rend="bracketed">二</hi>白翳<hi rend="bracketed">一</hi>渋痛不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開者大急症也解毒</ab>
-<ab xml:id="c033L03" type="column" n="L03">湯防風湯主<hi rend="bracketed">レ</hi>之白翳厚長而壅<hi rend="bracketed">二</hi>蔽瞳上<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c033L04" type="column" n="L04">或生<hi rend="bracketed">二</hi>月翳<hi rend="bracketed">一</hi>者紫円下<hi rend="bracketed">レ</hi>之<hi rend="bracketed">又</hi>胞瞼赤爛而無<hi rend="bracketed">二</hi>翳</ab>
-<ab xml:id="c033L05" type="column" n="L05">膜<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害又緩<hi rend="bracketed">ニハ</hi>至<hi rend="bracketed">テハ</hi><hi rend="bracketed">レ</hi>生<hi rend="bracketed">二</hi>暴翳或月翳<hi rend="bracketed">一</hi>其害<hi rend="bracketed">ガイ</hi></ab>
-<ab xml:id="c033L06" type="column" n="L06">如<hi rend="bracketed">二</hi>荒<hi rend="bracketed">カイ</hi>虫之食<hi rend="bracketed">二</hi>桑<hi rend="bracketed">クハ</hi>葉<hi rend="bracketed">ハ</hi><hi rend="bracketed">一</hi>也急治則翳膜朦<hi rend="bracketed">二</hi>蔽睛</ab>
+<ab xml:id="c033L01" type="column" n="L01">患<hi rend="bracketed">二</hi>頭瘡<hi rend="bracketed">一</hi>久而癰毒攻<hi rend="bracketed">二</hi><unclear>奔</unclear>眼目<hi rend="bracketed">一</hi>胞瞼<hi rend="bracketed"><unclear>マ</unclear>フタ</hi>赤爛<hi rend="bracketed"><unclear>タヽレ</unclear></hi>忽</ab>
+<ab xml:id="c033L02" type="column" n="L02">然生<hi rend="bracketed">二</hi>白瞖<hi rend="bracketed">一</hi>渋痛不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開者大急症也解毒</ab>
+<ab xml:id="c033L03" type="column" n="L03">湯防風湯主<hi rend="bracketed">レ</hi>之白瞖厚長而壅<hi rend="bracketed">二</hi>蔽<hi rend="bracketed"><unclear>カ</unclear>クス</hi>腫上<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c033L04" type="column" n="L04">或生<hi rend="bracketed">二</hi>月瞖<hi rend="bracketed">一</hi>者紫円下<hi rend="bracketed">レ</hi>之<hi rend="bracketed">又</hi>胞瞼赤爛<hi rend="bracketed"><unclear>タ</unclear>ヽレ</hi>而無<hi rend="bracketed">二</hi>瞖</ab>
+<ab xml:id="c033L05" type="column" n="L05">膜<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害又緩<hi rend="bracketed"><unclear>ニ</unclear>ハ</hi>至<hi rend="bracketed">テハ</hi><hi rend="bracketed">レ</hi>生<hi rend="bracketed">二</hi>暴瞖或月瞖<hi rend="bracketed">一</hi>其害<hi rend="bracketed">カイ</hi></ab>
+<ab xml:id="c033L06" type="column" n="L06">如<hi rend="bracketed">三</hi><unclear>兟</unclear><hi rend="bracketed">カイコノ</hi>虫之食<hi rend="bracketed">二</hi>桑<hi rend="bracketed">クハノ</hi>葉<hi rend="bracketed">ハヲ</hi><hi rend="bracketed">一</hi>也急治則瞖膜曚<hi rend="bracketed">二</hi>蔽睛</ab>
 <ab xml:id="c033L07" type="column" n="L07">瞳<hi rend="bracketed">一</hi>而変爲<hi rend="bracketed">二</hi>青白色<hi rend="bracketed">一</hi>瞎矣不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>察也是</ab>
-<ab xml:id="c033L08" type="column" n="L08">症小兒多有<hi rend="bracketed">レ</hi>之　解毒湯</ab>
+<ab xml:id="c033L08" type="column" n="L08">症小児多有<hi rend="bracketed">レ</hi>之　解毒湯</ab>
 <ab xml:id="c033L09" type="column" n="L09">防風湯　紫円　在別書</ab>
 <pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/33"/>
 <ab xml:id="c034R01" type="label" n="R01">痘毒攻目　三十</ab>
-<ab xml:id="c034R02" type="column" n="R02">痘疹爲<hi rend="bracketed">レ</hi>毒最<hi rend="bracketed">モツトモ</hi>重<hi rend="bracketed">シ</hi>矣其證有<hi rend="bracketed">レ</hi>二<unclear>證</unclear><hi rend="bracketed">痘</hi>瘡見<hi rend="bracketed">三</hi>点</ab>
-<ab xml:id="c034R03" type="column" n="R03">出<hi rend="bracketed">六日</hi>齊之時眼中又生<hi rend="bracketed">レ</hi>痘赤渋<hi rend="bracketed">コハ</hi>ヽ<hi rend="bracketed">リ</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開者痘</ab>
-<ab xml:id="c034R04" type="column" n="R04">疹結<hi rend="bracketed">カサブタニ</hi>加而愈眼中之痘亦隨而愈矣多不<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c034R02" type="column" n="R02">痘疹為<hi rend="bracketed">レ</hi>毒最<hi rend="bracketed">モツトモ</hi>重<hi rend="bracketed">シ</hi>矣其證有<hi rend="bracketed">レ</hi>二<unclear>種</unclear><hi rend="bracketed">痘｜<unclear>證</unclear></hi>瘡見<hi rend="bracketed">三日</hi>点</ab>
+<ab xml:id="c034R03" type="column" n="R03">出<hi rend="bracketed">六日</hi>齊之時眼中又生<hi rend="bracketed">レ</hi>痘赤渋<hi rend="bracketed">コ<unclear>ラ</unclear>ツリ</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開者痘</ab>
+<ab xml:id="c034R04" type="column" n="R04">疹結<hi rend="bracketed">カサブタニテ</hi>加而愈眼中之痘亦隨而愈矣多不</ab>
 <ab xml:id="c034R05" type="column" n="R05">及<hi rend="bracketed">レ</hi>害<hi rend="bracketed">レ</hi>眼也</ab>
-<ab xml:id="c034R06" type="column" n="R06">又痘後經<hi rend="bracketed">二</hi>十有余日<hi rend="bracketed">一</hi>而痘瘡結加旣脱落<hi rend="bracketed">コボレテ</hi></ab>
-<ab xml:id="c034R07" type="column" n="R07">而愈<hi rend="bracketed">テ</hi>後忽然余毒上<hi rend="bracketed">二</hi>攻眼目<hi rend="bracketed">一</hi>赤腫碍<hi rend="bracketed">スカヘ</hi>渋漸<hi rend="bracketed">ゼンニ</hi></ab>
-<ab xml:id="c034R08" type="column" n="R08">生<hi rend="bracketed">レ</hi>白翳者大連尭飲主<hi rend="bracketed">レ</hi>之甚者涼膈散主</ab>
-<ab xml:id="c034R09" type="column" n="R09">之白翳長大而不<hi rend="bracketed">レ</hi>退或生<hi rend="bracketed">二</hi>月翳<hi rend="bracketed">一</hi>者急症也</ab>
+<ab xml:id="c034R06" type="column" n="R06">又痘後經<hi rend="bracketed">二</hi>十有余日<hi rend="bracketed">一</hi>而痘瘡結加既脱<hi rend="bracketed">カハ</hi>落<hi rend="bracketed"><unclear>ヲ</unclear>チテ</hi></ab>
+<ab xml:id="c034R07" type="column" n="R07">而愈<hi rend="bracketed">テ</hi>後忽然余毒上<hi rend="bracketed">二</hi>攻眼目<hi rend="bracketed">一</hi>赤腫碍<hi rend="bracketed"><unclear>ツ</unclear>カヘ</hi>渋<hi rend="bracketed">シブ<unclear>ク</unclear></hi>漸<hi rend="bracketed">ゼンニ</hi></ab>
+<ab xml:id="c034R08" type="column" n="R08">生<hi rend="bracketed">レ</hi>白瞖者大連<unclear>尭</unclear>飲主<hi rend="bracketed">レ</hi>之甚者涼膈散主</ab>
+<ab xml:id="c034R09" type="column" n="R09">之白瞖長大而不<hi rend="bracketed">レ</hi>退或生<hi rend="bracketed">二</hi>月瞖<hi rend="bracketed">一</hi>者急症也</ab>
 <ab xml:id="c034L01" type="column" n="L01">防風湯大黄<hi rend="bracketed">硝石</hi>湯主之此失<hi rend="bracketed">レ</hi>治則瞳人突<hi rend="bracketed">トツ</hi>出</ab>
-<ab xml:id="c034L02" type="column" n="L02">或翳膜障<hi rend="bracketed">二</hi>故瞳人<hi rend="bracketed">一</hi>而爲<hi rend="bracketed">二</hi>終身之患<hi rend="bracketed">一</hi>又結</ab>
-<ab xml:id="c034L03" type="column" n="L03">痂之時賊閉<hi rend="bracketed">ヘイ</hi>而不<hi rend="bracketed">レ</hi>開者世醫不<hi rend="bracketed">レ</hi>察而用<hi rend="bracketed">二</hi>平</ab>
-<ab xml:id="c034L04" type="column" n="L04">常之藥<hi rend="bracketed">一</hi>至<hi rend="bracketed">二</hi>盲瞽<hi rend="bracketed">一</hi>而始<hi rend="bracketed">テ</hi>覺忽然束<hi rend="bracketed">レ</hi>手窮<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c034L05" type="column" n="L05">於治法<hi rend="bracketed">一</hi>也瞑眛特<hi rend="bracketed">ニ</hi>甚矣</ab>
+<ab xml:id="c034L02" type="column" n="L02">或瞖膜障<hi rend="bracketed">二</hi>故瞳人<hi rend="bracketed">一</hi>而為<hi rend="bracketed">二</hi>終身之患<hi rend="bracketed">一</hi>又結</ab>
+<ab xml:id="c034L03" type="column" n="L03">痂之時睫<hi rend="bracketed">マツゲ</hi>閉<hi rend="bracketed">ヘイ｜<unclear>トチ</unclear></hi>而不<hi rend="bracketed">レ</hi>開者世医不<hi rend="bracketed">レ</hi>察而用<hi rend="bracketed">二</hi>平</ab>
+<ab xml:id="c034L04" type="column" n="L04">常之藥<hi rend="bracketed">一</hi>至<hi rend="bracketed">二</hi>盲瞽<hi rend="bracketed">一</hi>而始<hi rend="bracketed">テ</hi>覺<hi rend="bracketed">ル</hi><unclear>鄂</unclear>然束<hi rend="bracketed">レ</hi>手窮<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c034L05" type="column" n="L05">於治法<hi rend="bracketed">一</hi>也<unclear>曚</unclear><hi rend="bracketed">メクラ</hi><unclear>昧</unclear>特<hi rend="bracketed">ニ</hi>甚矣</ab>
 <ab xml:id="c034L06" type="column" n="L06">又有<hi rend="bracketed">レ</hi>一證痘後眼中涙膿出流而不<hi rend="bracketed">レ</hi>愈無<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c034L07" type="column" n="L07">余證<hi rend="bracketed">一</hi>者新發者易<hi rend="bracketed">レ</hi>治久而不<hi rend="bracketed">レ</hi>治者不治也</ab>
-<ab xml:id="c034L08" type="column" n="L08">急可<hi rend="bracketed">レ</hi>治之解毒湯主<hi rend="bracketed">レ</hi>之久不<hi rend="bracketed">レ</hi>治者雖<hi rend="bracketed">レ</hi>無<hi rend="bracketed">レ</hi>害<hi rend="bracketed">レ</hi></ab>
-<ab xml:id="c034L09" type="column" n="L09">睛瞳然難治之症也是症与膿涙出流之</ab>
+<ab xml:id="c034L08" type="column" n="L08">急可<hi rend="bracketed">レ</hi>治之解毒湯主<hi rend="bracketed">レ</hi>之久不<hi rend="bracketed">レ</hi>治者雖<hi rend="bracketed">レ</hi>無<hi rend="bracketed">レ</hi>害</ab>
+<ab xml:id="c034L09" type="column" n="L09"><hi rend="bracketed">レ</hi>睛瞳然難治之症也是症与膿涙出流之</ab>
 <ab xml:id="c034L10" type="column" n="L10">症<hi rend="bracketed">ト</hi>可<hi rend="bracketed">レ</hi>考合也麻疹後水痘後之涙膿治同</ab>
 <pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/34"/>
-<ab xml:id="c035R01" type="column" n="R01">大連翹飲</ab>
-<ab xml:id="c035R02" type="column" n="R02">連翹　防風　荊芥　木通</ab>
+<ab xml:id="c035R01" type="column" n="R01">大連<unclear>尭</unclear>飲</ab>
+<ab xml:id="c035R02" type="column" n="R02">連<unclear>尭</unclear>　防風　荊芥　木通</ab>
 <ab xml:id="c035R03" type="column" n="R03">黄芩　梔子　車前　牛房</ab>
-<ab xml:id="c035R04" type="column" n="R04">當歸　滑石　大黄　甘草</ab>
+<ab xml:id="c035R04" type="column" n="R04">當帰　滑石　大黄　甘草</ab>
 <ab xml:id="c035R05" type="column" n="R05">右水煎服之</ab>
 <ab xml:id="c035R06" type="column" n="R06">凉膈散</ab>
 <ab xml:id="c035R07" type="column" n="R07">黄連　黄柏　黄芩　梔子</ab>
-<ab xml:id="c035R08" type="column" n="R08">連翹　芒硝　薄荷　甘草</ab>
-<ab xml:id="c035R09" type="column" n="R09">加大黄八</ab>
+<ab xml:id="c035R08" type="column" n="R08">連<unclear>尭</unclear>　芒硝　薄荷　甘草</ab>
+<ab xml:id="c035R09" type="column" n="R09">加大黄</ab>
 <ab xml:id="c035R10" type="column" n="R10">右水煎服之</ab>
 <ab xml:id="c035L01" type="label" n="L01">疳眼　三十一</ab>
-<ab xml:id="c035L02" type="column" n="L02">世所<hi rend="bracketed">レ</hi>謂疳眼者其證者<hi rend="bracketed">有</hi><hi rend="bracketed">レ</hi>二其一者形體羸瘦</ab>
-<ab xml:id="c035L03" type="column" n="L03">腹脹滿如<hi rend="bracketed">二</hi>鼓狀<hi rend="bracketed">一</hi>乳食不<hi rend="bracketed">レ</hi>收<hi rend="bracketed">ヲサメ</hi>經<hi rend="bracketed">レ</hi>日頭髮稀疎</ab>
-<ab xml:id="c035L04" type="column" n="L04">轉作<hi rend="bracketed">二</hi>泄瀉<hi rend="bracketed">一</hi>日三行或十行忽然反<hi rend="bracketed">二</hi>忌眼目<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c035L05" type="column" n="L05">但見白珠先帶<hi rend="bracketed">レ</hi>黄兼<hi rend="bracketed">二</hi>白色<hi rend="bracketed">一</hi>皺起後微紅</ab>
-<ab xml:id="c035L06" type="column" n="L06">生<hi rend="bracketed">レ</hi>眵上下胞臉頻振動而不<hi rend="bracketed">レ</hi>定黑珠上有<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c035L07" type="column" n="L07">白膜<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>散粉<hi rend="bracketed">一</hi>羞<hi rend="bracketed">レ</hi>明怕<hi rend="bracketed">レ</hi>日慘澁不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開漸々</ab>
-<ab xml:id="c035L08" type="column" n="L08">生<hi rend="bracketed">二</hi>翳膜<hi rend="bracketed">一</hi>甚者生<hi rend="bracketed">二</hi>月輪<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi>蔽黑珠<hi rend="bracketed">一</hi>者</ab>
-<ab xml:id="c035L09" type="column" n="L09">其急如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">レ</hi>掌消疳湯加<hi rend="bracketed">二</hi>雞肝<hi rend="bracketed">一</hi>梔仁主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c035L10" type="column" n="L10">兼<hi rend="bracketed">二</hi>雞肝丸<hi rend="bracketed">一</hi>治之或其兒壯堅者宜<hi rend="bracketed">レ</hi>兼<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c035L02" type="column" n="L02">世所<hi rend="bracketed">レ</hi>謂疳眼者其證者<hi rend="bracketed">有</hi><hi rend="bracketed">レ</hi>二其一者形<hi rend="bracketed">カタチ</hi>体<unclear>羸</unclear><hi rend="bracketed">ヤセ</hi></ab>
+<ab xml:id="c035L03" type="column" n="L03">瘦<hi rend="bracketed">テ</hi>腹脹<hi rend="bracketed">フク</hi>滿<hi rend="bracketed"><unclear>レ</unclear>シ</hi>如<hi rend="bracketed">二</hi>鼓狀<hi rend="bracketed">一</hi>乳食不<hi rend="bracketed">レ</hi>收<hi rend="bracketed">ヲサメ<unclear>テ</unclear></hi>經<hi rend="bracketed">レ</hi>日頭髮<hi rend="bracketed"><unclear>ケ</unclear></hi>稀疎</ab>
+<ab xml:id="c035L04" type="column" n="L04">轉作<hi rend="bracketed">二</hi>泄<hi rend="bracketed"><unclear>ク</unclear>タリ</hi>泻<hi rend="bracketed">一</hi>日三行或十行<unclear>欲</unclear>然反<hi rend="bracketed">二</hi>充眼目<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c035L05" type="column" n="L05">但見白珠先帶<hi rend="bracketed">レ</hi>黄兼<hi rend="bracketed">二</hi>白色<hi rend="bracketed">一</hi>皺<hi rend="bracketed">シハ</hi>起<hi rend="bracketed">リ</hi>後微紅</ab>
+<ab xml:id="c035L06" type="column" n="L06">生<hi rend="bracketed">レ</hi>眵上下胞臉頻<hi rend="bracketed">ニ</hi>振動而不<hi rend="bracketed">レ</hi>定黑珠上<hi rend="bracketed">二</hi>有<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c035L07" type="column" n="L07">白膜<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>散粉<hi rend="bracketed">一</hi>羞<hi rend="bracketed">レ</hi>明怕<hi rend="bracketed">レ</hi>日慘<hi rend="bracketed"><unclear>コ</unclear>ラツク</hi>渋不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>開漸々</ab>
+<ab xml:id="c035L08" type="column" n="L08">生<hi rend="bracketed">二</hi>瞖膜<hi rend="bracketed">一</hi>甚者生<hi rend="bracketed">二</hi>月輪<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi>蔽黑珠<hi rend="bracketed">一</hi>者</ab>
+<ab xml:id="c035L09" type="column" n="L09">其急如<hi rend="bracketed">レ</hi>反<hi rend="bracketed">レ</hi>掌消疳湯加<hi rend="bracketed">二</hi>雞肝<hi rend="bracketed">一</hi>梔仁<hi rend="bracketed">一</hi>主<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c035L10" type="column" n="L10">兼<hi rend="bracketed">二</hi>雞肝丸<hi rend="bracketed">一</hi>治之或其児壮堅者宜<hi rend="bracketed">レ</hi>兼<hi rend="bracketed">二</hi></ab>
 <pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/35"/>
 <ab xml:id="c036R01" type="column" n="R01">下利之症<hi rend="bracketed">一</hi>大柴加梔子雞肝湯主之或</ab>
 <ab xml:id="c036R02" type="column" n="R02">清穀日<hi rend="bracketed">ヒニ</hi>數十行既欲<hi rend="bracketed">レ</hi>斃者真武加梔子雞</ab>
 <ab xml:id="c036R03" type="column" n="R03">肝主<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c036R04" type="column" n="R04">其一者無<hi rend="bracketed">二</hi>泄瀉<hi rend="bracketed">一</hi>而見<hi rend="bracketed">二</hi>此症<hi rend="bracketed">一</hi>者不<hi rend="bracketed">レ</hi>倫<hi rend="bracketed">二</hi>体<hi rend="bracketed">ノ</hi>肥</ab>
+<ab xml:id="c036R04" type="column" n="R04">其一者無<hi rend="bracketed">二</hi>泄泻<hi rend="bracketed">一</hi>而見<hi rend="bracketed">二</hi>此症<hi rend="bracketed">一</hi>者不<hi rend="bracketed">レ</hi>倫<hi rend="bracketed">二</hi>体<hi rend="bracketed">ノ</hi>肥</ab>
 <ab xml:id="c036R05" type="column" n="R05">痩<hi rend="bracketed">一</hi>小柴故或大柴胡或三黄加石加梔子雞</ab>
-<ab xml:id="c036R06" type="column" n="R06">肝主之大戎丸兼之</ab>
+<ab xml:id="c036R06" type="column" n="R06">肝主之大戒丸兼之</ab>
 <ab xml:id="c036R07" type="column" n="R07">疳眼之症甚急也失<hi rend="bracketed">レ</hi>治則睛珠突出而如<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c036R08" type="column" n="R08">黑豆<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>香蕈之狀<hi rend="bracketed">一</hi>或黑珠變<hi rend="bracketed">二</hi>青白<hi rend="bracketed">一</hi>者雖<hi rend="bracketed">下</hi>處<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c036R09" type="column" n="R09">仲景之方<hi rend="bracketed">一</hi>行<hi rend="bracketed">二</hi>化佗之術<hi rend="bracketed">一</hi>然決然不<hi rend="bracketed">レ</hi>治矣故</ab>
-<ab xml:id="c036R10" type="column" n="R10">患<hi rend="bracketed">二</hi>疳證之兒<hi rend="bracketed">一</hi>暴然睫閉<hi rend="bracketed">トヂテ</hi>而不<hi rend="bracketed">レ</hi>開者朝開<hi rend="bracketed">トヂテ</hi></ab>
-<ab xml:id="c036L01" type="column" n="L01">而夕瞽矣夕開<hi rend="bracketed">トヂ</hi>而朝瞎<hi rend="bracketed">メシテ</hi>矣其害如<hi rend="bracketed">二</hi>蠶虫食<hi rend="bracketed">一</hi>也</ab>
-<ab xml:id="c036L02" type="column" n="L02">養<hi rend="bracketed">二</hi>育兒<hi rend="bracketed">一</hi>之人不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>察也</ab>
+<ab xml:id="c036R08" type="column" n="R08">黒豆<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>香<unclear>苽</unclear>之狀<hi rend="bracketed">一</hi>或黒珠変<hi rend="bracketed">二</hi>青白<hi rend="bracketed">一</hi>者雖<hi rend="bracketed">下</hi>處<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c036R09" type="column" n="R09">仲景之方<hi rend="bracketed">一</hi>行<hi rend="bracketed">二</hi>化佗之術<hi rend="bracketed">一</hi>然决然不<hi rend="bracketed">レ</hi>治矣故</ab>
+<ab xml:id="c036R10" type="column" n="R10">患<hi rend="bracketed">二</hi>疳證之児<hi rend="bracketed">一</hi>暴然睫閉<hi rend="bracketed">トヂテ</hi>而不<hi rend="bracketed">レ</hi>開者朝開<hi rend="bracketed">トヂテ</hi></ab>
+<ab xml:id="c036L01" type="column" n="L01">而夕瞽矣夕開<hi rend="bracketed">ト<unclear>ツ</unclear></hi>而朝瞎<hi rend="bracketed">メシイ</hi>矣其害如<hi rend="bracketed">二</hi><unclear>蠶</unclear>食<hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c036L02" type="column" n="L02">養<hi rend="bracketed">二</hi>育児<hi rend="bracketed">一</hi>之人不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>察也</ab>
 <ab xml:id="c036L03" type="column" n="L03">消疳湯</ab>
-<ab xml:id="c036L04" type="column" n="L04">陳皮　黄連　茯苓　木沢瀉</ab>
-<ab xml:id="c036L05" type="column" n="L05">蒼子　甘草　芍藥　加梔子雞肝</ab>
+<ab xml:id="c036L04" type="column" n="L04">陳皮　黄連　茯苓　木　沢泻</ab>
+<ab xml:id="c036L05" type="column" n="L05"><unclear>查</unclear>子　甘草　芍藥　加梔子雞肝</ab>
 <ab xml:id="c036L06" type="column" n="L06">右水煎服之</ab>
-<ab xml:id="c036L07" type="column" n="L07">真武湯　在胞臉肉爛</ab>
+<ab xml:id="c036L07" type="column" n="L07">真武湯　在胞<unclear>腹</unclear>肉爛</ab>
 <ab xml:id="c036L08" type="column" n="L08">大柴胡湯　在縮少内障</ab>
-<ab xml:id="c036L09" type="column" n="L09">小柴胡湯　在内膿内障</ab>
+<ab xml:id="c036L09" type="column" n="L09">小柴胡湯　在円膿内障</ab>
 <ab xml:id="c036L10" type="column" n="L10">三黄湯　在簾膜</ab>
 <pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/36"/>
-<ab xml:id="c037R01" type="column" n="R01">大戎丸</ab>
+<ab xml:id="c037R01" type="column" n="R01">大戒丸</ab>
 <ab xml:id="c037R02" type="column" n="R02">雞肝丸</ab>
 <ab xml:id="c037R03" type="label" n="R03">胎毒眼　三十二</ab>
-<ab xml:id="c037R04" type="column" n="R04">嬰兒生而不<hi rend="bracketed">レ</hi>日兩眼壅腫<hi rend="bracketed">シユ</hi>不<hi rend="bracketed">レ</hi>開者胎毒上</ab>
+<ab xml:id="c037R04" type="column" n="R04">嬰児生而不<hi rend="bracketed">レ</hi>日兩眼壅腫<hi rend="bracketed">シユ</hi>不<hi rend="bracketed">レ</hi>開者胎毒上</ab>
 <ab xml:id="c037R05" type="column" n="R05">攻之所<hi rend="bracketed">レ</hi>致也急與<hi rend="bracketed">二</hi>甘連大黄紅花湯<hi rend="bracketed">一</hi>下<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c037R06" type="column" n="R06">有<hi rend="bracketed">レ</hi>功患<hi rend="bracketed">二</hi>是症<hi rend="bracketed">一</hi>赤子多易<hi rend="bracketed">レ</hi>斃也不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>知也</ab>
-<ab xml:id="c037R07" type="column" n="R07">或經<hi rend="bracketed">二</hi>數月<hi rend="bracketed">一</hi>而腫壅而不<hi rend="bracketed">レ</hi>開生<hi rend="bracketed">レ</hi>翳漸々厚大</ab>
+<ab xml:id="c037R06" type="column" n="R06">有<hi rend="bracketed">レ</hi>功患<hi rend="bracketed">二</hi>是症<hi rend="bracketed">一</hi>赤子多易<hi rend="bracketed">レ</hi>斃<hi rend="bracketed">シニ</hi>也不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>知也</ab>
+<ab xml:id="c037R07" type="column" n="R07">或經<hi rend="bracketed">二</hi>數月<hi rend="bracketed">一</hi>而腫壅而不<hi rend="bracketed">レ</hi>開生<hi rend="bracketed">レ</hi>瞖漸々厚大</ab>
 <ab xml:id="c037R08" type="column" n="R08">者又大急症也甘連大黄湯主之紫円</ab>
-<ab xml:id="c037R09" type="column" n="R09">兼之翳障甚而蔽<hi rend="bracketed">レ</hi>瞳或及<hi rend="bracketed">二</hi>突起<hi rend="bracketed">一</hi>者不</ab>
+<ab xml:id="c037R09" type="column" n="R09">兼之瞖障甚而蔽<hi rend="bracketed">レ</hi>瞳或及<hi rend="bracketed">二</hi>突起<hi rend="bracketed">一</hi>者不</ab>
 <ab xml:id="c037R10" type="column" n="R10">治矣</ab>
 <ab xml:id="c037L01" type="column" n="L01">甘連大黄湯</ab>
 <ab xml:id="c037L02" type="column" n="L02">甘草　黄連　大黄　加梔子</ab>
 <ab xml:id="c037L03" type="column" n="L03">右水煎服之</ab>
-<ab xml:id="c037L04" type="label" n="L04">撞刺眼目　三十三</ab>
-<ab xml:id="c037L05" type="column" n="L05">誤被<hi rend="bracketed">レ</hi>物撞刺<hi rend="bracketed">二</hi>眼目<hi rend="bracketed">一</hi>者是也其傷<hi rend="bracketed">ヤフレハ</hi><hi rend="bracketed">二</hi>胞臉</ab>
-<ab xml:id="c037L06" type="column" n="L06">白珠<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害淺也傷<hi rend="bracketed">二</hi>烏睛瞳人<hi rend="bracketed">一</hi>者爲<hi rend="bracketed">レ</hi>害已</ab>
-<ab xml:id="c037L07" type="column" n="L07">深矣刺痕<hi rend="bracketed">アト</hi>變成<hi rend="bracketed">レ</hi>白翳腫澁淚出紅筋滿<hi rend="bracketed">レ</hi>目</ab>
-<ab xml:id="c037L08" type="column" n="L08">疼痛甚者防風湯主之是症別生<hi rend="bracketed">二</hi>月翳<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c037L09" type="column" n="L09">者多也尤急劇之證也刺痕厚長月翳</ab>
+<ab xml:id="c037L04" type="label" n="L04">撞<hi rend="bracketed">ツキ</hi>刺<hi rend="bracketed">サス</hi>眼目　三十三</ab>
+<ab xml:id="c037L05" type="column" n="L05">誤被<hi rend="bracketed">レ</hi>物<hi rend="bracketed"><unclear>三</unclear></hi>撞刺<hi rend="bracketed">二</hi>眼目<hi rend="bracketed">一</hi>者是也其傷<hi rend="bracketed">ヤフレハ</hi><hi rend="bracketed">二</hi>胞臉</ab>
+<ab xml:id="c037L06" type="column" n="L06">白珠<hi rend="bracketed">一</hi>者為<hi rend="bracketed">レ</hi>害浅也傷<hi rend="bracketed">二</hi>烏睛瞳人<hi rend="bracketed">一</hi>者為<hi rend="bracketed">レ</hi>害已</ab>
+<ab xml:id="c037L07" type="column" n="L07">深矣刺痕<hi rend="bracketed">コン｜<unclear>ア</unclear>ト</hi>変成<hi rend="bracketed">レ</hi>白瞖腫渋涙出紅筋滿<hi rend="bracketed">レ</hi>目</ab>
+<ab xml:id="c037L08" type="column" n="L08">疼痛甚者防風湯主之是症別生<hi rend="bracketed">二</hi>月瞖<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c037L09" type="column" n="L09">者多也尤急劇之證也刺痕厚長月瞖</ab>
 <pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/37"/>
 <ab xml:id="c038R01" type="column" n="R01">漸々盛大者大黄硝石湯主之用紫円下</ab>
 <ab xml:id="c038R02" type="column" n="R02">之數功</ab>
-<ab xml:id="c038R03" type="column" n="R03">人多爲<hi rend="bracketed">二</hi>輕症<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治而至<hi rend="bracketed">レ</hi>瞎者多矣世醫</ab>
-<ab xml:id="c038R04" type="column" n="R04">又不<hi rend="bracketed">レ</hi>察<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">二</hi>急症<hi rend="bracketed">一</hi>而怠<hi rend="bracketed">二</hi>治法<hi rend="bracketed">一</hi>至不治者多有之</ab>
+<ab xml:id="c038R03" type="column" n="R03">人多為<hi rend="bracketed">二</hi>輕症<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治而至<hi rend="bracketed">レ</hi>瞎者多矣世医</ab>
+<ab xml:id="c038R04" type="column" n="R04">又不<hi rend="bracketed">レ</hi>察<hi rend="bracketed">レ</hi>為<hi rend="bracketed">二</hi>急症<hi rend="bracketed">一</hi>而怠<hi rend="bracketed">二</hi>治法<hi rend="bracketed">一</hi>至不治者多有之</ab>
 <ab xml:id="c038R05" type="column" n="R05">不可不明術也</ab>
-<ab xml:id="c038R06" type="column" n="R06">刺痕直<hi rend="bracketed">タチニ</hi>引<hi rend="bracketed">二</hi>付童人<hi rend="bracketed">一</hi>有<hi rend="bracketed">二</hi>大小欹側之患<hi rend="bracketed">一</hi>者有</ab>
+<ab xml:id="c038R06" type="column" n="R06">刺痕直<hi rend="bracketed">タチニ</hi>引<hi rend="bracketed">二</hi>付童人<hi rend="bracketed">一</hi>有<hi rend="bracketed">二</hi>大小<unclear>歆</unclear>側之患<hi rend="bracketed">一</hi>者有</ab>
 <ab xml:id="c038R07" type="column" n="R07">之治法同</ab>
 <ab xml:id="c038R08" type="column" n="R08">又刺痕者不<hi rend="bracketed">レ</hi>甚直瞳中<hi rend="bracketed">中</hi>結<hi rend="bracketed">二</hi>白膿<hi rend="bracketed">一</hi>者有之服</ab>
 <ab xml:id="c038R09" type="column" n="R09">藥日久而其白膿自然消<hi rend="bracketed">キヘ</hi>散而有復本</ab>
 <ab xml:id="c038R10" type="column" n="R10">者也</ab>
 <ab xml:id="c038L01" type="column" n="L01">又或打着或跌著之後眼痛全<hi rend="bracketed">ク</hi>退後久</ab>
-<ab xml:id="c038L02" type="column" n="L02">而變<hi rend="bracketed">二</hi>白内障<hi rend="bracketed">一</hi>者用<hi rend="bracketed">二</hi>金鍼<hi rend="bracketed">一</hi>開<hi rend="bracketed">レ</hi>之</ab>
-<ab xml:id="c038L03" type="column" n="L03">又砂石或竹木之細尖者刺<hi rend="bracketed">二</hi>入睛瞳<hi rend="bracketed">一</hi>而不</ab>
-<ab xml:id="c038L04" type="column" n="L04">出者急宜<hi rend="bracketed">二</hi>用<hi rend="bracketed">レ</hi>鍼出<hi rend="bracketed">レ</hi>之其法勿<hi rend="bracketed">下</hi>使<hi rend="bracketed">中</hi>睛瞳<hi rend="bracketed">一</hi>轉動<hi rend="bracketed">上</hi></ab>
+<ab xml:id="c038L02" type="column" n="L02">而変<hi rend="bracketed">二</hi>白内障<hi rend="bracketed">一</hi>者用<hi rend="bracketed">二</hi>金鍼<hi rend="bracketed">一</hi>開<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c038L03" type="column" n="L03">又砂石或竹木之細<unclear>尖</unclear>者刺<hi rend="bracketed">二</hi>入睛瞳<hi rend="bracketed">一</hi>而不</ab>
+<ab xml:id="c038L04" type="column" n="L04">出者急宜<hi rend="bracketed">二</hi>用<hi rend="bracketed">レ</hi>鍼出<hi rend="bracketed">レ一</hi>之其法勿<hi rend="bracketed">下</hi>使<hi rend="bracketed">二<unclear>甲</unclear></hi>睛瞳<hi rend="bracketed">一</hi>轉動<hi rend="bracketed">上</hi></ab>
 <ab xml:id="c038L05" type="column" n="L05">之冝戒之也</ab>
-<ab xml:id="c038L06" type="column" n="L06">防風湯　在毒盲</ab>
-<ab xml:id="c038L07" type="column" n="L07">大黄硝石湯　在毒盲</ab>
+<ab xml:id="c038L06" type="column" n="L06">防風湯　在<unclear>毒</unclear>盲</ab>
+<ab xml:id="c038L07" type="column" n="L07">大黄硝石湯　在<unclear>毒</unclear>盲</ab>
 <pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/38"/>
-<ab xml:id="c039R01" type="column" n="R01">又諸塵飛<hi rend="bracketed">二</hi>入眼中<hi rend="bracketed">一</hi>粘着<hi rend="bracketed">二</hi>胞臉之内<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>出</ab>
+<ab xml:id="c039R01" type="column" n="R01">又諸塵飛<hi rend="bracketed">二</hi>入眼中<hi rend="bracketed">一</hi>粘有<hi rend="bracketed">二</hi>胞臉之内<hi rend="bracketed">一</hi>而不<hi rend="bracketed">レ</hi>出</ab>
 <ab xml:id="c039R02" type="column" n="R02">有<hi rend="bracketed">二</hi>砂渋難<hi rend="bracketed">レ</hi>當者<hi rend="bracketed">一</hi>翻<hi rend="bracketed">二</hi>轉胞臉<hi rend="bracketed">一</hi>而出<hi rend="bracketed">二</hi>眯物<hi rend="bracketed">一</hi>則平</ab>
 <ab xml:id="c039R03" type="column" n="R03">也若初時不<hi rend="bracketed">レ</hi>諳<hi rend="bracketed">二</hi>是術<hi rend="bracketed">一</hi>經日則赤腫必至<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c039R04" type="column" n="R04">生翳<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi>瞞瞳人<hi rend="bracketed">一</hi>須<hi rend="bracketed">ベシ</hi><hi rend="bracketed">下</hi>翻<hi rend="bracketed">ヒルカヘシ</hi>看<hi rend="bracketed">二</hi>胞臉<hi rend="bracketed">一</hi>而去<hi rend="bracketed">上</hi>勿</ab>
-<ab xml:id="c039R05" type="column" n="R05">失<hi rend="bracketed">二</hi>其術<hi rend="bracketed">一</hi>矣既生<hi rend="bracketed">レ</hi>翳者從<hi rend="bracketed">二</hi>翳之輕重<hi rend="bracketed">一</hi>而治之</ab>
+<ab xml:id="c039R04" type="column" n="R04">生瞖<hi rend="bracketed">一</hi>而遮<hi rend="bracketed">二</hi><unclear>瞞</unclear>瞳人<hi rend="bracketed">一</hi>須<hi rend="bracketed">ヘシ</hi><hi rend="bracketed">下</hi>翻<hi rend="bracketed">ヒルカヘ<unclear>メ</unclear></hi>看<hi rend="bracketed">二</hi>胞臉<hi rend="bracketed">一</hi>而去<hi rend="bracketed">上</hi>勿</ab>
+<ab xml:id="c039R05" type="column" n="R05">失<hi rend="bracketed">二</hi>其術<hi rend="bracketed">一</hi>矣既生<hi rend="bracketed">レ</hi>瞖者從<hi rend="bracketed">二</hi>瞖之軽重<hi rend="bracketed">一</hi>而治之</ab>
 <ab xml:id="c039R06" type="column" n="R06">眯物不<hi rend="bracketed">レ</hi>見而不<hi rend="bracketed">レ</hi>出者洗眼湯洗<hi rend="bracketed">レ</hi>之則自</ab>
 <ab xml:id="c039R07" type="column" n="R07">然出也</ab>
 <ab xml:id="c039L01" type="label" n="L01">金鍼之手法</ab>
-<ab xml:id="c039L02" type="column" n="L02">白睛<hi rend="bracketed">ト</hi>與<hi rend="bracketed">二</hi>烏睛<hi rend="bracketed">一</hi>黑白中撚<hi rend="bracketed">ヒネリ</hi><hi rend="bracketed">二</hi>下鍼<hi rend="bracketed">一</hi>使<hi rend="bracketed">二</hi>鍼首斜<hi rend="bracketed">ニ</hi>向<hi rend="bracketed">上</hi>瞳</ab>
-<ab xml:id="c039L03" type="column" n="L03">而烏睛皮<hi rend="bracketed">ト</hi>與<hi rend="bracketed">レ</hi>肉之間下進而至<hi rend="bracketed">二</hi>瞳上<hi rend="bracketed">一</hi>投<hi rend="bracketed">トウシ</hi><hi rend="bracketed">二</hi>其鍼<hi rend="bracketed">ヲ</hi>於</ab>
-<ab xml:id="c039L04" type="column" n="L04">白膿<hi rend="bracketed">一</hi>依<gap reason="illegible"/>法一運<hi rend="bracketed">レ</hi>鍼其翳片々散退則矣</ab>
+<ab xml:id="c039L02" type="column" n="L02">白睛<hi rend="bracketed">ト</hi>与<hi rend="bracketed">二</hi>烏睛<hi rend="bracketed">一</hi>黒白中撚<hi rend="bracketed">ヒネリ</hi><hi rend="bracketed">二</hi>下鍼<hi rend="bracketed">一</hi>使<hi rend="bracketed">二</hi>鍼首<hi rend="bracketed">一</hi>斜<hi rend="bracketed">ニ</hi>向<hi rend="bracketed">上</hi>瞳</ab>
+<ab xml:id="c039L03" type="column" n="L03">而烏睛皮<hi rend="bracketed">ト</hi>与<hi rend="bracketed">レ</hi>肉之間下進而至<hi rend="bracketed">二</hi>瞳上<hi rend="bracketed">一</hi>投<hi rend="bracketed">トフシ</hi><hi rend="bracketed">二</hi>其鍼<hi rend="bracketed">ヲ</hi>於</ab>
+<ab xml:id="c039L04" type="column" n="L04">白膿<hi rend="bracketed">一</hi>依<gap reason="illegible"/>法一運<hi rend="bracketed">レ</hi>鍼其医<hi rend="bracketed">エイ｜目</hi>片々散退則<unclear>矣</unclear><hi rend="bracketed">二</hi></ab>
 <ab xml:id="c039L05" type="column" n="L05">久年之盲瞽<hi rend="bracketed">一</hi>一時光明復<hi rend="bracketed">レ</hi>本矣</ab>
 <ab xml:id="c039L06" type="column" n="L06">又内障始<hi rend="bracketed">テ</hi>行<hi rend="bracketed">レ</hi>鍼則一投<hi rend="bracketed">二</hi>鍼<hi rend="bracketed">ヲ</hi>於障中内障<hi rend="bracketed">一</hi>而</ab>
-<ab xml:id="c039L07" type="column" n="L07">直<hi rend="bracketed">タチニ</hi>可<hi rend="bracketed">レ</hi>出<hi rend="bracketed">レ</hi>鍼久不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>留<hi rend="bracketed">レ</hi>鍼也久留<hi rend="bracketed">レ</hi>鍼強<hi rend="bracketed">テ</hi>撥<hi rend="bracketed">レ</hi>之則</ab>
-<ab xml:id="c039L08" type="column" n="L08">必疼痛大發而瞳子開大而終身不<hi rend="bracketed">レ</hi>治矣戒</ab>
+<ab xml:id="c039L07" type="column" n="L07">直<hi rend="bracketed">タチニ</hi>可<hi rend="bracketed">レ</hi>出<hi rend="bracketed">レ</hi>鍼久不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>留<hi rend="bracketed">レ</hi>鍼也久留<hi rend="bracketed">レ</hi>鍼強<hi rend="bracketed">テ</hi><unclear>撥</unclear><hi rend="bracketed">レ</hi>之則</ab>
+<ab xml:id="c039L08" type="column" n="L08">必疼痛大発而瞳子開大而終身不<hi rend="bracketed">レ</hi>治矣戒</ab>
 <ab xml:id="c039L09" type="column" n="L09">之謹<hi rend="bracketed">レ</hi>之</ab>
 <pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/39"/>
-<ab xml:id="c040R01" type="column" n="R01">三四鍼之後雖<hi rend="bracketed">二</hi>少々留<hi rend="bracketed">レ</hi>鍼二三搖<hi rend="bracketed">レ</hi>之無<hi rend="bracketed">レ</hi>害也初度</ab>
-<ab xml:id="c040R02" type="column" n="R02">動<hi rend="bracketed">レ</hi>鍼一度二度目者動<hi rend="bracketed">レ</hi>鍼二度三度目三度四度目<hi rend="bracketed">ハ</hi></ab>
-<ab xml:id="c040R03" type="column" n="R03">四<hi rend="bracketed">ト</hi>五度六<hi rend="bracketed">ト</hi>七<hi rend="bracketed">ト</hi>是<hi rend="bracketed">ヨリ</hi>後<hi rend="bracketed">ハ</hi>動鍼五度不<hi rend="bracketed">レ</hi>然有<hi rend="bracketed">レ</hi>害</ab>
+<ab xml:id="c040R01" type="column" n="R01">三四鍼之後雖<hi rend="bracketed">二</hi>少々留<hi rend="bracketed">レ一</hi>鍼二三揺<hi rend="bracketed">レ</hi>之無<hi rend="bracketed">レ</hi>害也初度</ab>
+<ab xml:id="c040R02" type="column" n="R02">動<hi rend="bracketed">レ</hi>鍼一度二度目者動<hi rend="bracketed">レ</hi>鍼二度三度目三度四度目ハ</ab>
+<ab xml:id="c040R03" type="column" n="R03">四ト五度六ト七ト是ヨリ後ハ動鍼五度不<hi rend="bracketed">レ</hi>然有<hi rend="bracketed">レ</hi><unclear>害</unclear></ab>
 <ab xml:id="c040R04" type="column" n="R04">一鍼而内障不<hi rend="bracketed">レ</hi>退者經<hi rend="bracketed">二</hi>十日以上<hi rend="bracketed">一</hi>而又行</ab>
-<ab xml:id="c040R05" type="column" n="R05">鍼内障以<hi rend="bracketed">レ</hi>退爲<hi rend="bracketed">レ</hi>度鍼數無<hi rend="bracketed">レ</hi>限也</ab>
-<ab xml:id="c040R06" type="column" n="R06">投<hi rend="bracketed">レ</hi>鍼直如<hi rend="bracketed">二</hi>白水<hi rend="bracketed">一</hi>者溢<hi rend="bracketed">ヲハレ</hi>出者急可<hi rend="bracketed">レ</hi>出<hi rend="bracketed">レ</hi>鍼發<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>而開大</ab>
-<ab xml:id="c040R07" type="column" n="R07">是惡膿也然不<hi rend="bracketed">レ</hi>開大者輕々行<hi rend="bracketed">二</hi>數鍼<hi rend="bracketed">一</hi>則可<hi rend="bracketed">レ</hi>治</ab>
-<ab xml:id="c040R08" type="column" n="R08">也又開大而自然膿退發明者有之</ab>
+<ab xml:id="c040R05" type="column" n="R05">鍼内障以<hi rend="bracketed">レ</hi>退為<hi rend="bracketed">レ</hi>度鍼數無<hi rend="bracketed">レ</hi>限也</ab>
+<ab xml:id="c040R06" type="column" n="R06">投<hi rend="bracketed">レ</hi>鍼直如<hi rend="bracketed">二</hi>白水<hi rend="bracketed">一</hi>者溢<hi rend="bracketed">ヲホレ<unclear>ル</unclear></hi>出者急可<hi rend="bracketed">レ</hi>出<hi rend="bracketed">レ</hi>鍼発<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>而開大</ab>
+<ab xml:id="c040R07" type="column" n="R07">是惡膿也然不<hi rend="bracketed">レ</hi>開大者軽々行<hi rend="bracketed">二</hi>數鍼<hi rend="bracketed">一</hi>則可<hi rend="bracketed">レ</hi>治</ab>
+<ab xml:id="c040R08" type="column" n="R08">也又開大而自然膿退発明者有之</ab>
 <ab xml:id="c040R09" type="column" n="R09">生而有<hi rend="bracketed">二</hi>白内障<hi rend="bracketed">一</hi>者世所<hi rend="bracketed">レ</hi>謂胎内内障者也</ab>
-<ab xml:id="c040L01" type="column" n="L01">是證行<hi rend="bracketed">レ</hi>鍼必然發<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>開大矣而其效少</ab>
+<ab xml:id="c040L01" type="column" n="L01">是證行<hi rend="bracketed">レ</hi>鍼必然発<hi rend="bracketed">二</hi>疼痛<hi rend="bracketed">一</hi>開大矣而其効少</ab>
 <ab xml:id="c040L02" type="column" n="L02">也可<hi rend="bracketed">レ</hi>考也行<hi rend="bracketed">レ</hi>鍼直其膿片々散退者</ab>
 <ab xml:id="c040L03" type="column" n="L03">有<hi rend="bracketed">レ</hi>之鍼後經<hi rend="bracketed">二</hi>二三月<hi rend="bracketed">一</hi>而退者又有<hi rend="bracketed">レ</hi>之半年</ab>
 <ab xml:id="c040L04" type="column" n="L04">一年而退者有<hi rend="bracketed">レ</hi>之可<hi rend="bracketed">レ</hi>依<hi rend="bracketed">レ</hi>證也</ab>
 <ab xml:id="c040L05" type="label" n="L05">察眼疾之法　三十五</ab>
-<ab xml:id="c040L06" type="column" n="L06">凡診<hi rend="bracketed">二</hi>眼目<hi rend="bracketed">一</hi>之法先察<hi rend="bracketed">二</hi>瞳人<hi rend="bracketed">一</hi>若有<hi rend="bracketed">二</hi>神光<hi rend="bracketed">一</hi>而</ab>
+<ab xml:id="c040L06" type="column" n="L06">凡診<hi rend="bracketed">二</hi>眼目<hi rend="bracketed">一</hi>之法先察<hi rend="bracketed">二</hi>瞳人<hi rend="bracketed">一</hi>若有<hi rend="bracketed">テ二</hi>神光<hi rend="bracketed">一</hi>而</ab>
 <ab xml:id="c040L07" type="column" n="L07">開合猛烈者於<hi rend="bracketed">二</hi>瞳子<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>疾也次察<hi rend="bracketed">二</hi>烏睛<hi rend="bracketed">一</hi>展</ab>
-<ab xml:id="c040L08" type="column" n="L08">縮雄健者於<hi rend="bracketed">二</hi>烏睛<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>疾也三察<hi rend="bracketed">二</hi>白睛二眥<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c040L09" type="column" n="L09">沢潤光滑而不<hi rend="bracketed">二</hi>壅赤<hi rend="bracketed">一</hi>者於<hi rend="bracketed">二</hi>白睛二眥<hi rend="bracketed">一</hi>無</ab>
+<ab xml:id="c040L08" type="column" n="L08">縮雄健者於<hi rend="bracketed">二</hi>烏睛<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>疾也三察<hi rend="bracketed">二</hi>白睛二眥<hi rend="bracketed"><unclear>メ</unclear>ノフチ</hi><hi rend="bracketed">一</hi></ab>
+<ab xml:id="c040L09" type="column" n="L09">沢潤光滑而不<hi rend="bracketed">二</hi>壅赤<hi rend="bracketed">一</hi>者於<hi rend="bracketed">二</hi>白睛<hi rend="bracketed">一</hi>二眥無</ab>
 <pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/40"/>
 <ab xml:id="c041R01" type="column" n="R01">疾也四察<hi rend="bracketed">二</hi>胞臉<hi rend="bracketed">一</hi>健壯運動者於<hi rend="bracketed">二</hi>胞臉<hi rend="bracketed">一</hi>無</ab>
-<ab xml:id="c041R02" type="column" n="R02">疾也反<hi rend="bracketed">レ</hi>是者皆疾病也審<hi rend="bracketed">レ</hi>證而可治之矣</ab>
+<ab xml:id="c041R02" type="column" n="R02">疾<hi rend="bracketed">レ</hi>也反<hi rend="bracketed">レ</hi>是者皆疾病也審<hi rend="bracketed">レ</hi>證而可治<hi rend="bracketed">レ</hi>之矣</ab>
 <ab xml:id="c041R03" type="label" n="R03">灸治者不<hi rend="bracketed">二</hi>專用<hi rend="bracketed">一</hi>然隨<hi rend="bracketed">レ</hi>證兼行<hi rend="bracketed">レ</hi>之　三十六</ab>
 <ab xml:id="c041R04" type="column" n="R04">肩井　<hi rend="bracketed">三行</hi>盲膏<hi rend="bracketed">四椎｜之下</hi>　<hi rend="bracketed">二行</hi>肺俞<hi rend="bracketed">三椎｜之下</hi>　<hi rend="bracketed">二行</hi>肝俞<hi rend="bracketed">九椎｜之下</hi></ab>
 <ab xml:id="c041R05" type="column" n="R05"><hi rend="bracketed">二行</hi>脾俞<hi rend="bracketed">十一椎｜之下</hi>　<hi rend="bracketed">三行</hi>風池<hi rend="bracketed">二椎｜之下</hi>　三里　三陰交</ab>
 <ab xml:id="c041R06" type="column" n="R06">風市<hi rend="bracketed">以上三穴｜足部也</hi>　章門　<hi rend="bracketed">二行</hi>膽俞　腎俞<hi rend="bracketed">十四椎｜之下</hi></ab>
-<ab xml:id="c041L01" type="column" n="L01">洗眼湯　當皈　川弓　皂子</ab>
+<ab xml:id="c041L01" type="column" n="L01">洗眼湯　當皈　川弓　<unclear>皂</unclear>子</ab>
 <ab xml:id="c041L02" type="column" n="L02">薄荷　荊芥　黄柏　白芷</ab>
-<ab xml:id="c041L03" type="column" n="L03">水一盃半　入八分煎之　温而度々　薫洗眼也</ab>
+<ab xml:id="c041L03" type="column" n="L03">水一盃半　入八分煎之　温而度々　蒸洗眼也</ab>
 <ab xml:id="c041L04" type="column" n="L04">洗眼湯　艾葉　黄連　薄荷</ab>
 <ab xml:id="c041L05" type="column" n="L05">桃仁　大黄　紅花　黄柏</ab>
 <ab xml:id="c041L06" type="column" n="L06">赤爛甚　者加枯礬緑青　有切水煎法　洗法同前</ab>
-<ab xml:id="c041L07" type="column" n="L07">黄芩<hi rend="bracketed">金</hi>膏　竜腦<hi rend="bracketed">三朱</hi>射香<hi rend="bracketed">一朱</hi>　生腦<hi rend="bracketed">一朱</hi>蓬砂<hi rend="bracketed">二分</hi>　貝石<hi rend="bracketed">二朱</hi>丹砂<hi rend="bracketed">二分</hi></ab>
-<ab xml:id="c041L08" type="column" n="L08">牡蛎<hi rend="bracketed">一朱</hi>寒　水<hi rend="bracketed">二朱</hi>石膏<hi rend="bracketed">一分</hi>　白礬<hi rend="bracketed">一分</hi>白竜<hi rend="bracketed">二分</hi>　塩硝<hi rend="bracketed">一分</hi>蘆甘<hi rend="bracketed">二分</hi><hi rend="bracketed"><gap reason="illegible"/><gap reason="illegible"/></hi></ab>
-<ab xml:id="c041L09" type="column" n="L09">辰砂<hi rend="bracketed">三分</hi>　<hi rend="bracketed">ト</hi></ab>
+<ab xml:id="c041L07" type="column" n="L07">黄<unclear>芩</unclear><hi rend="bracketed">金</hi>膏　竜腦<hi rend="bracketed">三朱</hi>射香<hi rend="bracketed">一朱</hi>　生腦<hi rend="bracketed">一朱</hi>蓬砂<hi rend="bracketed">二分</hi>　貝石<hi rend="bracketed">二朱</hi>丹砂<hi rend="bracketed">二分</hi></ab>
+<ab xml:id="c041L08" type="column" n="L08">牡蛎<hi rend="bracketed">一朱</hi>寒　水<hi rend="bracketed">二朱</hi>石膏<hi rend="bracketed">一分</hi>　白礬<hi rend="bracketed">一分</hi>白竜<hi rend="bracketed">二分</hi>　塩硝<hi rend="bracketed">二分</hi>蘆甘<hi rend="bracketed">二分｜<unclear>今</unclear><gap reason="illegible"/><gap reason="illegible"/></hi></ab>
+<ab xml:id="c041L09" type="column" n="L09">辰砂<hi rend="bracketed">三分</hi>　<hi rend="bracketed"><unclear>ト</unclear></hi></ab>
 <pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/41"/>
-<ab xml:id="c042R01" type="column" n="R01">竜腦膏　石决<hi rend="bracketed">三ト</hi>　雀貝<hi rend="bracketed">一朱</hi>　貝子<hi rend="bracketed">半朱</hi></ab>
-<ab xml:id="c042R02" type="column" n="R02">竜腦<hi rend="bracketed">一朱</hi>　用砂<hi rend="bracketed">一朱</hi>　硇硝<hi rend="bracketed">一朱</hi>　光明朱<hi rend="bracketed">半朱</hi></ab>
+<ab xml:id="c042R01" type="column" n="R01">竜腦膏　石决<hi rend="bracketed">三<unclear>卜</unclear></hi>　雀貝<hi rend="bracketed">一朱</hi>　貝子<hi rend="bracketed">半朱</hi></ab>
+<ab xml:id="c042R02" type="column" n="R02">竜腦<hi rend="bracketed">一朱</hi>　用砂<hi rend="bracketed">一朱</hi>　<unclear>磠</unclear>硝<hi rend="bracketed">一朱</hi>　光明朱<hi rend="bracketed">半朱</hi></ab>
 <ab xml:id="c042R03" type="column" n="R03">射香<hi rend="bracketed">一朱</hi>　右蜜爛爲膏　点眼中而愈</ab>
-<ab xml:id="c042R04" type="column" n="R04">撞眼藥　茗根汁<hi rend="bracketed">大</hi>　生姜汁<hi rend="bracketed">小</hi>　好白菱汁<hi rend="bracketed">小</hi></ab>
+<ab xml:id="c042R04" type="column" n="R04">撞眼藥　茗根汁<hi rend="bracketed">大</hi>　生姜汁<hi rend="bracketed">小</hi>　好白芨汁<hi rend="bracketed">小</hi></ab>
 <ab xml:id="c042R05" type="column" n="R05">苦酒<hi rend="bracketed">大</hi>　右点撞　眼而効</ab>
 <ab xml:id="c042R06" type="column" n="R06">痘眼奇方　經血浸　紙貯置乳　汁解点痘。</ab>
 <ab xml:id="c042R07" type="column" n="R07">又方　水銀点痘眼　數効　。眼効</ab>
-<ab xml:id="c042R08" type="column" n="R08">又方　蛣虫摺碎　取汁点眼　中</ab>
-<ab xml:id="c042R09" type="column" n="R09">黄柏膏　蘖膏水　解点眼中</ab>
+<ab xml:id="c042R08" type="column" n="R08">又方　蛇虫摺碎　取汁点眼　中</ab>
+<ab xml:id="c042R09" type="column" n="R09">黄柏膏　蘗膏水　解点眼中</ab>
 <ab xml:id="c042L01" type="column" n="L01">白明膏</ab>
 <ab xml:id="c042L02" type="column" n="L02">白粉<hi rend="bracketed">三両</hi>　枯礬<hi rend="bracketed">一分</hi>　片腦<hi rend="bracketed">七分</hi>　竜腦<hi rend="bracketed">八分</hi>　射香<hi rend="bracketed">五リ</hi></ab>
-<ab xml:id="c042L03" type="column" n="L03">右<gap reason="illegible"/>蜜調点眼中夏煮蜜爲膏</ab>
+<ab xml:id="c042L03" type="column" n="L03">右<gap reason="illegible"/>蜜爛点眼中夏煮蜜爲膏</ab>
 <ab xml:id="c042L04" type="column" n="L04">雀目丸</ab>
-<ab xml:id="c042L05" type="column" n="L05">鰻<hi rend="bracketed">ウナギ</hi>鱺<hi rend="bracketed">ハラ</hi>腸<hi rend="bracketed">ハタ</hi>　夜明砂</ab>
+<ab xml:id="c042L05" type="column" n="L05">鰻<hi rend="bracketed">ウナキ</hi>鱺<hi rend="bracketed"><unclear>ノ</unclear>ハラ</hi>腸<hi rend="bracketed"><unclear>ワ</unclear>タ</hi>　夜明砂</ab>
 <ab xml:id="c042L06" type="column" n="L06">右二味末而爲丸早朝空心服一戔不知翌朝</ab>
 <ab xml:id="c042L07" type="column" n="L07">又服一戔無不治矣</ab>
 <ab xml:id="c042L08" type="column" n="L08">真珠白粉散</ab>
 <ab xml:id="c042L09" type="column" n="L09">右二味末而点眼中</ab>
 <pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/42"/>
-<ab xml:id="c043R01" type="column" n="R01">玉目芙真珠膏</ab>
+<ab xml:id="c043R01" type="column" n="R01">玉目<unclear>茶</unclear>真珠膏</ab>
 <ab xml:id="c043R02" type="column" n="R02">白粉<hi rend="bracketed">二十五両</hi>　辰砂<hi rend="bracketed">壹両</hi>　麝香<hi rend="bracketed">三分</hi></ab>
-<ab xml:id="c043R03" type="column" n="R03">光明丹<hi rend="bracketed">五匁</hi>　生腦<hi rend="bracketed">五両</hi>　枯礬<hi rend="bracketed">三リ</hi></ab>
+<ab xml:id="c043R03" type="column" n="R03">光明丹<hi rend="bracketed"><unclear>壹</unclear>両</hi>　生腦<hi rend="bracketed">五両</hi>　枯礬<hi rend="bracketed">三リ</hi></ab>
 <ab xml:id="c043R04" type="column" n="R04">右四味能スリテ煮タル蜜三十四戔ニ能スリテ辰砂</ab>
-<ab xml:id="c043R05" type="column" n="R05">衣ニシテ○是ホドニ丸貝ニ入ニヨク封シ水又ハ乳汁</ab>
+<ab xml:id="c043R05" type="column" n="R05">衣ニシテ○是ホドニ丸貝ニ入ニヨク封シ水又乳汁</ab>
 <ab xml:id="c043R06" type="column" n="R06">ニテトキヤワラケテ眼中ニ入ルヽ也</ab>
 <ab xml:id="c043R07" type="column" n="R07">痘眼奇方</ab>
-<ab xml:id="c043R08" type="column" n="R08">蛣虫摺碎取汁点眼中</ab>
+<ab xml:id="c043R08" type="column" n="R08"><unclear>蛇</unclear>虫摺碎取汁点眼中</ab>
 <ab xml:id="c043R09" type="column" n="R09">又方　水銀点痘眼數効</ab>
-<ab xml:id="c043L01" type="column" n="L01">赤明膏　白粉<hi rend="bracketed">三両</hi>　龍腦<hi rend="bracketed">五分</hi>　片腦<hi rend="bracketed">三戔｜五ト</hi></ab>
+<ab xml:id="c043L01" type="column" n="L01">赤明膏　白粉<hi rend="bracketed">三両</hi>　龍腦<hi rend="bracketed">五分</hi>　片腦<hi rend="bracketed">一戔｜五<unclear>卜</unclear></hi></ab>
 <ab xml:id="c043L02" type="column" n="L02">射香<hi rend="bracketed">五リ</hi>　辰砂<hi rend="bracketed">二両</hi>　光丹<hi rend="bracketed">二戔</hi>　枯礬<hi rend="bracketed">三分</hi></ab>
-<ab xml:id="c043L03" type="column" n="L03">肝鰻鱺　大切</ab>
+<ab xml:id="c043L03" type="column" n="L03">肝　鰻鱺　大効</ab>
 <ab xml:id="c043L04" type="column" n="L04">疳眼々睛見綱文者及雀目有者奇方</ab>
 <ab xml:id="c043L05" type="column" n="L05">味噌藥</ab>
-<ab xml:id="c043L06" type="column" n="L06">緋和亭肝　八目鰻鱺　乾柿肉<hi rend="bracketed">經｜年</hi></ab>
+<ab xml:id="c043L06" type="column" n="L06">緋和<unclear>宁</unclear>肝　八目鰻鱺　乾柿肉<hi rend="bracketed">經｜年</hi></ab>
 <ab xml:id="c043L07" type="column" n="L07">赤蝦蟆　雞膽<hi rend="bracketed">五分</hi>黑焼</ab>
 <ab xml:id="c043L08" type="column" n="L08">右沸味噌汁於土鍋中入黑焼相和</ab>
 <ab xml:id="c043L09" type="column" n="L09">用之</ab>
 <pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/43"/>
 <ab xml:id="c044R01" type="column" n="R01">没藥散　治内外障　疼痛甚　或鍼後</ab>
 <ab xml:id="c044R02" type="column" n="R02">疼痛不　可忍者</ab>
-<ab xml:id="c044R03" type="column" n="R03">没藥　血竭　乳香　右爲末酒服之</ab>
-<ab xml:id="c044R04" type="column" n="R04">龍腦膏　備前國エヨニ富　田氏傳　効</ab>
+<ab xml:id="c044R03" type="column" n="R03">没<unclear>薬</unclear>　血竭　乳香　右爲末酒服之</ab>
+<ab xml:id="c044R04" type="column" n="R04">龍腦膏　備前國エヨ<unclear>ミ</unclear>富　田氏傳　効</ab>
 <ab xml:id="c044R05" type="column" n="R05">芦眼石<hi rend="bracketed">五戔</hi>　寒水<hi rend="bracketed">四戔</hi>　滑石<hi rend="bracketed">各焼｜三戔</hi></ab>
-<ab xml:id="c044R06" type="column" n="R06">辰砂<hi rend="bracketed">五戔</hi>　竜脳<hi rend="bracketed">一分半</hi>　片脳<hi rend="bracketed">一戔｜五ト</hi>　金家加茗石<hi rend="bracketed">二戔</hi></ab>
-<ab xml:id="c044R07" type="column" n="R07">蓬砂<hi rend="bracketed">三分</hi>　<hi rend="bracketed">二両ヲヤキ｜一両二九</hi>　枯ハン<hi rend="bracketed">二分</hi>　右蜜ニテ煉ハシ</ab>
-<ab xml:id="c044R08" type="column" n="R08">夏ハ蜜ヲヨク煮ルコ</ab>
+<ab xml:id="c044R06" type="column" n="R06">辰砂<hi rend="bracketed">五戔</hi>　竜脳<hi rend="bracketed">一分｜半</hi>　片脳<hi rend="bracketed">一戔｜五<unclear>卜</unclear></hi>　余家加茗石<hi rend="bracketed">二戔</hi></ab>
+<ab xml:id="c044R07" type="column" n="R07">蓬砂<hi rend="bracketed">三分</hi>　<hi rend="bracketed">一両ヲヤキ｜二<unclear>分</unclear>ニナル</hi>　枯ハン<hi rend="bracketed">二分</hi>　右蜜ニテ煉ハシ</ab>
+<ab xml:id="c044R08" type="column" n="R08">夏ハ蜜ヲヨク煮ル<unclear>コ</unclear></ab>
 <ab xml:id="c044L01" type="label" n="L01">青盲内障　一</ab>
 <ab xml:id="c044L02" type="label" n="L02">後変細少者</ab>
 <ab xml:id="c044L03" type="label" n="L03">後変白膿者</ab>
@@ -775,26 +775,26 @@
 <ab xml:id="c046L01" type="label" n="L01">白膿内障　五</ab>
 <ab xml:id="c046L02" type="label" n="L02">膿未結者</ab>
 <pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/46"/>
-<ab xml:id="c047R01" type="label" n="R01"><unclear>月輪翳</unclear>　<unclear>六</unclear></ab>
-<ab xml:id="c047L01" type="label" n="L01">紫赤肉翳　七</ab>
+<ab xml:id="c047R01" type="label" n="R01"><unclear>月輪瞖</unclear>　<unclear>六</unclear></ab>
+<ab xml:id="c047L01" type="label" n="L01">紫赤肉瞖　七</ab>
 <pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/47"/>
-<ab xml:id="c048R01" type="label" n="R01">努肉蔽睛　八</ab>
-<ab xml:id="c048L01" type="label" n="L01">白睛紫翳　九</ab>
+<ab xml:id="c048R01" type="label" n="R01">努肉敝睛　八</ab>
+<ab xml:id="c048L01" type="label" n="L01">白睛紫瞖　九</ab>
 <pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/48"/>
-<ab xml:id="c049R01" type="label" n="R01">簾膜翳　十</ab>
-<ab xml:id="c049L01" type="label" n="L01">白雲緩翳　十一</ab>
+<ab xml:id="c049R01" type="label" n="R01">簾膜瞖　十</ab>
+<ab xml:id="c049L01" type="label" n="L01">白雲<unclear>綾</unclear>瞖　十一</ab>
 <pb n="050" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/49"/>
-<ab xml:id="c050R01" type="label" n="R01">白陷翳　十二</ab>
+<ab xml:id="c050R01" type="label" n="R01">白陷瞖　十二</ab>
 <ab xml:id="c050L01" type="label" n="L01">睫毛刺睛　十三</ab>
 <pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/50"/>
-<ab xml:id="c051R01" type="label" n="R01">暴發生翳　十四</ab>
-<ab xml:id="c051L01" type="label" n="L01">黑翳突起　十五</ab>
+<ab xml:id="c051R01" type="label" n="R01">暴發生瞖　十四</ab>
+<ab xml:id="c051L01" type="label" n="L01">黑瞖突起　十五</ab>
 <pb n="052" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/51"/>
 <ab xml:id="c052R01" type="label" n="R01">熱病後患眼　十六</ab>
-<ab xml:id="c052L01" type="label" n="L01">淚膿眼　十七</ab>
+<ab xml:id="c052L01" type="label" n="L01">涙膿眼　十七</ab>
 <pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/52"/>
 <ab xml:id="c053R01" type="label" n="R01">胞臉腐爛　十八</ab>
-<ab xml:id="c053L01" type="label" n="L01">胞臉肉瞤　十九</ab>
+<ab xml:id="c053L01" type="label" n="L01">胞臉肉<unclear>膶</unclear>　十九</ab>
 <pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/53"/>
 <ab xml:id="c054R01" type="label" n="R01">赤膜侵睛　廿</ab>
 <ab xml:id="c054L01" type="label" n="L01">胞臉瘤瘻　廿一</ab>
@@ -817,12 +817,12 @@
 <ab xml:id="c060R01" type="label" n="R01">胎毒眼　卅二</ab>
 <ab xml:id="c060L01" type="label" n="L01">撞刺眼　卅三</ab>
 <pb n="061" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/60"/>
-<ab xml:id="c061R01" type="label" n="R01">胞臉腐爛中下臉翻出　十八</ab>
+<ab xml:id="c061R01" type="label" n="R01">胞臉腐爛中下臉飜出　十八</ab>
 <ab xml:id="c061L01" type="label" n="L01">眼目解臟之圖</ab>
 <ab xml:id="c061L02" type="label" n="L02">目線</ab>
-<ab xml:id="c061L03" type="label" n="L03">刀目</ab>
+<ab xml:id="c061L03" type="label" n="L03"><unclear>刀</unclear>目</ab>
 <pb n="062" facs="https://kokusho.nijl.ac.jp/biblio/300055639/canvas/61"/>
-<ab xml:id="c062R01" type="label" n="R01">眼ノハリ</ab>
+<ab xml:id="c062R01" type="label" n="R01">眼ノ<unclear>ハ</unclear>リ</ab>
 <ab xml:id="c062R02" type="label" n="R02">鼻ノツリ</ab>
 <ab xml:id="c062R03" type="label" n="R03">目線者心臟</ab>
 <ab xml:id="c062R04" type="label" n="R04">ニ入也</ab>
